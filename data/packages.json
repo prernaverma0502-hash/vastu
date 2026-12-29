@@ -1,0 +1,471 @@
+[
+  {
+    "id": "pkg-1",
+    "number": 1,
+    "slug": "home-shanti-package",
+    "name": "Home Shanti Package",
+    "collection": "Vastu Home Harmony",
+    "collectionSlug": "vastu-home-harmony",
+    "tradition": "VASTU",
+    "goals": [
+      "home-harmony"
+    ],
+    "boxTypes": [
+      "STANDARD",
+      "PREMIUM",
+      "LUXURY"
+    ],
+    "itemCount": 7,
+    "pricePaise": 579900,
+    "compareAtPaise": 719300,
+    "image": {
+      "url": "/images/packages/home-shanti-package.webp",
+      "alt": "Home Shanti Package curated harmony gift set"
+    },
+    "shortDesc": "7 curated pieces, including engraved Brass Tortoise with Plate, pure Copper Vastu Pyramid and crystal Ball, packed in a premium gift box.",
+    "productIds": [
+      "prod-3",
+      "prod-1",
+      "prod-22",
+      "prod-23",
+      "prod-17",
+      "prod-24"
+    ],
+    "isBestseller": true,
+    "draft": true,
+    "alternativeGroup": {
+      "groupId": "focal-piece",
+      "label": "Choose Focal Piece",
+      "optionProductIds": [
+        "prod-2",
+        "prod-5"
+      ]
+    },
+    "images": [
+      {
+        "url": "/images/packages/home-shanti-package.webp",
+        "alt": "Home Shanti Package curated harmony gift set"
+      },
+      {
+        "url": "/images/packages/box-standard.webp",
+        "alt": "Home Shanti Package in standard keepsake gift box"
+      }
+    ]
+  },
+  {
+    "id": "pkg-30",
+    "number": 30,
+    "slug": "retail-shop-vastu-package",
+    "name": "Retail Shop Vastu Package",
+    "collection": "Office & Business",
+    "collectionSlug": "office-business",
+    "tradition": "VASTU",
+    "goals": [
+      "business"
+    ],
+    "boxTypes": [
+      "STANDARD",
+      "PREMIUM",
+      "LUXURY"
+    ],
+    "itemCount": 6,
+    "pricePaise": 349900,
+    "compareAtPaise": 439400,
+    "image": {
+      "url": "/images/packages/retail-shop-vastu-package.webp",
+      "alt": "Retail Shop Vastu Package curated harmony gift set"
+    },
+    "shortDesc": "6 curated pieces, including engraved Brass Tortoise with Plate, pure Copper Vastu Pyramid and lucky Bamboo, packed in a premium gift box.",
+    "productIds": [
+      "prod-3",
+      "prod-1",
+      "prod-98",
+      "prod-121",
+      "prod-122",
+      "prod-17"
+    ],
+    "isBestseller": false,
+    "draft": true,
+    "images": [
+      {
+        "url": "/images/packages/retail-shop-vastu-package.webp",
+        "alt": "Retail Shop Vastu Package curated harmony gift set"
+      },
+      {
+        "url": "/images/packages/box-standard.webp",
+        "alt": "Retail Shop Vastu Package in standard keepsake gift box"
+      }
+    ]
+  },
+  {
+    "id": "pkg-47",
+    "number": 47,
+    "slug": "money-attraction-symbolism-package",
+    "name": "Money Attraction Symbolism Package",
+    "collection": "Wealth & Prosperity",
+    "collectionSlug": "wealth-prosperity",
+    "tradition": "FENG_SHUI",
+    "goals": [
+      "wealth"
+    ],
+    "boxTypes": [
+      "STANDARD",
+      "PREMIUM",
+      "LUXURY"
+    ],
+    "itemCount": 6,
+    "pricePaise": 259900,
+    "compareAtPaise": 324400,
+    "image": {
+      "url": "/images/packages/money-attraction-symbolism-package.webp",
+      "alt": "Money Attraction Symbolism Package curated harmony gift set"
+    },
+    "shortDesc": "6 curated pieces, including citrine Bracelet, chinese Lucky Coins and brass Wealth Bowl, packed in a premium gift box.",
+    "productIds": [
+      "prod-160",
+      "prod-161",
+      "prod-118",
+      "prod-17",
+      "prod-121",
+      "prod-18"
+    ],
+    "isBestseller": false,
+    "draft": true,
+    "images": [
+      {
+        "url": "/images/packages/money-attraction-symbolism-package.webp",
+        "alt": "Money Attraction Symbolism Package curated harmony gift set"
+      },
+      {
+        "url": "/images/packages/box-standard.webp",
+        "alt": "Money Attraction Symbolism Package in standard keepsake gift box"
+      }
+    ]
+  },
+  {
+    "id": "pkg-57",
+    "number": 57,
+    "slug": "lakshmi-ganesh-prosperity-package",
+    "name": "Lakshmi Ganesh Prosperity Package",
+    "collection": "Hindu Sacred Sets",
+    "collectionSlug": "hindu-sacred",
+    "tradition": "HINDU",
+    "goals": [
+      "spiritual-growth",
+      "wealth"
+    ],
+    "boxTypes": [
+      "STANDARD",
+      "PREMIUM",
+      "LUXURY"
+    ],
+    "itemCount": 6,
+    "pricePaise": 219900,
+    "compareAtPaise": 274400,
+    "image": {
+      "url": "/images/packages/lakshmi-ganesh-prosperity-package.webp",
+      "alt": "Lakshmi Ganesh Prosperity Package curated harmony gift set"
+    },
+    "shortDesc": "6 curated pieces, including shri Yantra, minimalist Brass Tea-Light Diya and kamal Gatta Mala, packed in a premium gift box.",
+    "productIds": [
+      "prod-189",
+      "prod-18",
+      "prod-190",
+      "prod-191",
+      "prod-192",
+      "prod-17"
+    ],
+    "isBestseller": true,
+    "draft": true,
+    "images": [
+      {
+        "url": "/images/packages/lakshmi-ganesh-prosperity-package.webp",
+        "alt": "Lakshmi Ganesh Prosperity Package curated harmony gift set"
+      },
+      {
+        "url": "/images/packages/box-standard.webp",
+        "alt": "Lakshmi Ganesh Prosperity Package in standard keepsake gift box"
+      }
+    ]
+  },
+  {
+    "id": "pkg-71",
+    "number": 71,
+    "slug": "jain-navkar-mantra-package",
+    "name": "Jain Navkar Mantra Package",
+    "collection": "Jain & Sikh Heritage",
+    "collectionSlug": "jain-sikh",
+    "tradition": "JAIN",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "boxTypes": [
+      "STANDARD",
+      "PREMIUM",
+      "LUXURY"
+    ],
+    "itemCount": 5,
+    "pricePaise": 399900,
+    "compareAtPaise": 499500,
+    "image": {
+      "url": "/images/packages/jain-navkar-mantra-package.webp",
+      "alt": "Jain Navkar Mantra Package curated harmony gift set"
+    },
+    "shortDesc": "5 curated pieces, including navkar Mantra Frame, jain Prayer Book and sphatik Mala (Jain), packed in a premium gift box.",
+    "productIds": [
+      "prod-237",
+      "prod-238",
+      "prod-239",
+      "prod-240",
+      "prod-242"
+    ],
+    "packaging": [
+      "Premium Storage Box"
+    ],
+    "isBestseller": false,
+    "draft": true,
+    "images": [
+      {
+        "url": "/images/packages/jain-navkar-mantra-package.webp",
+        "alt": "Jain Navkar Mantra Package curated harmony gift set"
+      },
+      {
+        "url": "/images/packages/box-standard.webp",
+        "alt": "Jain Navkar Mantra Package in standard keepsake gift box"
+      }
+    ]
+  },
+  {
+    "id": "pkg-83",
+    "number": 83,
+    "slug": "eid-celebration-package",
+    "name": "Eid Celebration Package",
+    "collection": "Islamic Heritage",
+    "collectionSlug": "islamic-harmony",
+    "tradition": "ISLAMIC",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "boxTypes": [
+      "STANDARD",
+      "PREMIUM",
+      "LUXURY"
+    ],
+    "itemCount": 4,
+    "pricePaise": 389900,
+    "compareAtPaise": 489600,
+    "image": {
+      "url": "/images/packages/eid-celebration-package.webp",
+      "alt": "Eid Celebration Package curated harmony gift set"
+    },
+    "shortDesc": "4 curated pieces, including premium Attar, handcrafted Olive Wood Tasbih (99 Beads) and islamic Greeting Cards, packed in a premium gift box.",
+    "productIds": [
+      "prod-281",
+      "prod-10",
+      "prod-282",
+      "prod-283"
+    ],
+    "packaging": [
+      "Gift Pouch",
+      "Eid Gift Box"
+    ],
+    "isBestseller": false,
+    "draft": true,
+    "images": [
+      {
+        "url": "/images/packages/eid-celebration-package.webp",
+        "alt": "Eid Celebration Package curated harmony gift set"
+      },
+      {
+        "url": "/images/packages/box-standard.webp",
+        "alt": "Eid Celebration Package in standard keepsake gift box"
+      }
+    ]
+  },
+  {
+    "id": "pkg-90",
+    "number": 90,
+    "slug": "tibetan-spiritual-package",
+    "name": "Tibetan Spiritual Package",
+    "collection": "Buddhist & Tibetan",
+    "collectionSlug": "buddhist-mindfulness",
+    "tradition": "BUDDHIST",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "boxTypes": [
+      "STANDARD",
+      "PREMIUM",
+      "LUXURY"
+    ],
+    "itemCount": 5,
+    "pricePaise": 279900,
+    "compareAtPaise": 349500,
+    "image": {
+      "url": "/images/packages/tibetan-spiritual-package.webp",
+      "alt": "Tibetan Spiritual Package curated harmony gift set"
+    },
+    "shortDesc": "5 curated pieces, including prayer Wheel, tibetan Prayer Flags and tibetan Incense, packed in a premium gift box.",
+    "productIds": [
+      "prod-302",
+      "prod-303",
+      "prod-304",
+      "prod-305",
+      "prod-300"
+    ],
+    "packaging": [
+      "Storage Pouch"
+    ],
+    "isBestseller": false,
+    "draft": true,
+    "images": [
+      {
+        "url": "/images/packages/tibetan-spiritual-package.webp",
+        "alt": "Tibetan Spiritual Package curated harmony gift set"
+      },
+      {
+        "url": "/images/packages/box-standard.webp",
+        "alt": "Tibetan Spiritual Package in standard keepsake gift box"
+      }
+    ]
+  },
+  {
+    "id": "pkg-95",
+    "number": 95,
+    "slug": "christian-prayer-package",
+    "name": "Christian Prayer Package",
+    "collection": "Christian, Jewish & Global",
+    "collectionSlug": "christian-jewish-global",
+    "tradition": "CHRISTIAN",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "boxTypes": [
+      "STANDARD",
+      "PREMIUM",
+      "LUXURY"
+    ],
+    "itemCount": 5,
+    "pricePaise": 209900,
+    "compareAtPaise": 259500,
+    "image": {
+      "url": "/images/packages/christian-prayer-package.webp",
+      "alt": "Christian Prayer Package curated harmony gift set"
+    },
+    "shortDesc": "5 curated pieces, including rosary, wooden Cross and prayer Journal (Christian), packed in a premium gift box.",
+    "productIds": [
+      "prod-320",
+      "prod-321",
+      "prod-322",
+      "prod-324",
+      "prod-328"
+    ],
+    "packaging": [
+      "Premium Gift Box"
+    ],
+    "isBestseller": false,
+    "draft": true,
+    "images": [
+      {
+        "url": "/images/packages/christian-prayer-package.webp",
+        "alt": "Christian Prayer Package curated harmony gift set"
+      },
+      {
+        "url": "/images/packages/box-standard.webp",
+        "alt": "Christian Prayer Package in standard keepsake gift box"
+      }
+    ]
+  },
+  {
+    "id": "pkg-102",
+    "number": 102,
+    "slug": "positive-thinking-package",
+    "name": "Positive Thinking Package",
+    "collection": "Wellness & Calm",
+    "collectionSlug": "wellness-calm",
+    "tradition": "UNIVERSAL",
+    "goals": [
+      "peace"
+    ],
+    "boxTypes": [
+      "STANDARD",
+      "PREMIUM",
+      "LUXURY"
+    ],
+    "itemCount": 6,
+    "pricePaise": 439900,
+    "compareAtPaise": 554400,
+    "image": {
+      "url": "/images/packages/positive-thinking-package.webp",
+      "alt": "Positive Thinking Package curated harmony gift set"
+    },
+    "shortDesc": "6 curated pieces, including linen-Bound Daily Gratitude & Intention Journal, 30-Day Positive Living Affirmation Deck and polished Rose Quartz Sphere, packed in a premium gift box.",
+    "productIds": [
+      "prod-14",
+      "prod-17",
+      "prod-7",
+      "prod-18",
+      "prod-5",
+      "prod-324"
+    ],
+    "isBestseller": false,
+    "draft": true,
+    "images": [
+      {
+        "url": "/images/packages/positive-thinking-package.webp",
+        "alt": "Positive Thinking Package curated harmony gift set"
+      },
+      {
+        "url": "/images/packages/box-standard.webp",
+        "alt": "Positive Thinking Package in standard keepsake gift box"
+      }
+    ]
+  },
+  {
+    "id": "pkg-117",
+    "number": 117,
+    "slug": "birthday-blessing-package",
+    "name": "Birthday Blessing Package",
+    "collection": "Relationships & Family",
+    "collectionSlug": "relationships-family",
+    "tradition": "UNIVERSAL",
+    "goals": [
+      "love"
+    ],
+    "boxTypes": [
+      "STANDARD",
+      "PREMIUM",
+      "LUXURY"
+    ],
+    "itemCount": 5,
+    "pricePaise": 319900,
+    "compareAtPaise": 394500,
+    "image": {
+      "url": "/images/packages/birthday-blessing-package.webp",
+      "alt": "Birthday Blessing Package curated harmony gift set"
+    },
+    "shortDesc": "5 curated pieces, including personalized Keepsake, linen-Bound Daily Gratitude & Intention Journal and minimalist Brass Tea-Light Diya, packed in a premium gift box.",
+    "productIds": [
+      "prod-385",
+      "prod-14",
+      "prod-18",
+      "prod-17",
+      "prod-7"
+    ],
+    "packaging": [
+      "Gift Box"
+    ],
+    "isBestseller": false,
+    "draft": true,
+    "images": [
+      {
+        "url": "/images/packages/birthday-blessing-package.webp",
+        "alt": "Birthday Blessing Package curated harmony gift set"
+      },
+      {
+        "url": "/images/packages/box-standard.webp",
+        "alt": "Birthday Blessing Package in standard keepsake gift box"
+      }
+    ]
+  }
+]

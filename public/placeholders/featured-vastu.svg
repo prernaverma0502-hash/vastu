@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" fill="none">
+  <rect width="400" height="280" rx="12" fill="#F7E9E6"/>
+  <circle cx="200" cy="128" r="68" stroke="#D9A44A" stroke-width="1.5"/>
+  <path d="M200 72L248 156H152L200 72Z" stroke="#8A4D54" stroke-width="2" fill="#DCF2EF"/>
+  <circle cx="200" cy="128" r="8" fill="#D9A44A"/>
+  <text x="200" y="232" text-anchor="middle" fill="#8A4D54" font-family="Georgia, serif" font-size="18">Vastu &amp; Home Harmony</text>
+</svg>

@@ -1,0 +1,651 @@
+{
+  "mainMenu": [
+    {
+      "id": "vastu",
+      "label": "Vastu",
+      "href": "/vastu",
+      "columns": [
+        {
+          "heading": "By Space",
+          "links": [
+            {
+              "label": "Home Vastu",
+              "href": "/vastu/home",
+              "image": "/images/spaces/home.webp",
+              "imageAlt": "Bright modern Vastu-aligned living room"
+            },
+            {
+              "label": "Office Vastu",
+              "href": "/vastu/office",
+              "image": "/images/spaces/office.webp",
+              "imageAlt": "Organized sunlit oak office desk"
+            },
+            {
+              "label": "Shop & Business",
+              "href": "/vastu/shop",
+              "image": "/images/spaces/shop.webp",
+              "imageAlt": "Welcoming retail storefront interior"
+            },
+            {
+              "label": "Factory & Industrial",
+              "href": "/vastu/factory",
+              "image": "/images/spaces/factory.webp",
+              "imageAlt": "Clean organized industrial facility"
+            },
+            {
+              "label": "Bedroom",
+              "href": "/vastu/bedroom",
+              "image": "/images/spaces/bedroom.webp",
+              "imageAlt": "Calm harmonious minimalist bedroom"
+            },
+            {
+              "label": "Study Room",
+              "href": "/vastu/study",
+              "image": "/images/spaces/study.webp",
+              "imageAlt": "Peaceful study room with warm books"
+            },
+            {
+              "label": "Main Entrance",
+              "href": "/vastu/entrance",
+              "image": "/images/spaces/entrance.webp",
+              "imageAlt": "Welcoming home entrance with plants and brass decor"
+            }
+          ]
+        },
+        {
+          "heading": "Products",
+          "links": [
+            {
+              "label": "Copper Pyramids",
+              "href": "/shop/vastu-products",
+              "image": "/images/products/copper-vastu-pyramid.webp",
+              "imageAlt": "Polished copper Vastu pyramid"
+            },
+            {
+              "label": "Brass Tortoise",
+              "href": "/shop/vastu-products",
+              "image": "/images/products/brass-vastu-tortoise.webp",
+              "imageAlt": "Engraved brass tortoise figurine"
+            },
+            {
+              "label": "Kamdhenu Cow",
+              "href": "/shop/idols",
+              "image": "/images/products/brass-kamdhenu-cow.webp",
+              "imageAlt": "Antique brass Kamdhenu cow and calf"
+            },
+            {
+              "label": "Seven Horses",
+              "href": "/shop/wall-art",
+              "image": "/images/products/seven-horses-art.webp",
+              "imageAlt": "Horses running artwork"
+            },
+            {
+              "label": "Crystal Balls",
+              "href": "/shop/crystals",
+              "image": "/images/products/crystal-ball.webp",
+              "imageAlt": "Clear quartz crystal ball on wooden stand"
+            }
+          ]
+        },
+        {
+          "heading": "Kits & Services",
+          "links": [
+            {
+              "label": "Vastu Packages",
+              "href": "/packages/collection/vastu-home-harmony",
+              "image": "/images/packages/home-shanti-package.webp",
+              "imageAlt": "Curated Vastu kit gift box"
+            },
+            {
+              "label": "Feng Shui Landing",
+              "href": "/feng-shui",
+              "image": "/images/hero/feng-shui.webp",
+              "imageAlt": "Bamboo wind chime in serene garden"
+            },
+            {
+              "label": "Feng Shui Decor",
+              "href": "/shop/feng-shui-decor",
+              "image": "/images/categories/feng-shui-decor.webp",
+              "imageAlt": "Bonsai tree in ceramic pot"
+            },
+            {
+              "label": "Book Consultation →",
+              "href": "/consultation",
+              "image": "/images/hero/consultation.webp",
+              "imageAlt": "Vastu interior consultation"
+            }
+          ]
+        }
+      ],
+      "featured": {
+        "title": "Home Shanti Package",
+        "subtitle": "Balanced Vastu essentials for peaceful living",
+        "href": "/packages/home-shanti-package",
+        "image": "/images/collections/vastu-home-harmony.webp",
+        "imageAlt": "Home Shanti Vastu Package illustration"
+      }
+    },
+    {
+      "id": "spiritual",
+      "label": "Spiritual",
+      "href": "/spiritual",
+      "columns": [
+        {
+          "heading": "Sacred Traditions",
+          "links": [
+            {
+              "label": "Hindu Collection",
+              "href": "/spiritual/hindu"
+            },
+            {
+              "label": "Islamic Collection",
+              "href": "/spiritual/islamic"
+            },
+            {
+              "label": "Jain Collection",
+              "href": "/spiritual/jain"
+            },
+            {
+              "label": "Sikh Collection",
+              "href": "/spiritual/sikh"
+            },
+            {
+              "label": "Buddhist & Tibetan",
+              "href": "/spiritual/buddhist"
+            }
+          ]
+        },
+        {
+          "heading": "Global Traditions",
+          "links": [
+            {
+              "label": "Christian Collection",
+              "href": "/spiritual/christian"
+            },
+            {
+              "label": "Jewish Collection",
+              "href": "/spiritual/jewish"
+            },
+            {
+              "label": "Chinese Traditions",
+              "href": "/spiritual/chinese"
+            },
+            {
+              "label": "Global Cultural",
+              "href": "/spiritual/global"
+            }
+          ]
+        },
+        {
+          "heading": "Explore",
+          "links": [
+            {
+              "label": "All Traditions",
+              "href": "/spiritual"
+            },
+            {
+              "label": "Spiritual Guides",
+              "href": "/learn"
+            },
+            {
+              "label": "Gift Packages",
+              "href": "/packages"
+            }
+          ]
+        }
+      ],
+      "featured": {
+        "title": "One World. Many Beliefs.",
+        "subtitle": "Respectful collections curated per sacred tradition",
+        "href": "/spiritual",
+        "image": "/images/hero/spiritual.webp",
+        "imageAlt": "Sacred traditions emblem"
+      }
+    },
+    {
+      "id": "shop",
+      "label": "Shop",
+      "href": "/shop",
+      "columns": [
+        {
+          "heading": "Sacred & Ritual",
+          "links": [
+            {
+              "label": "Rudraksha & Malas",
+              "href": "/shop/rudraksha-malas"
+            },
+            {
+              "label": "Yantras",
+              "href": "/shop/yantras"
+            },
+            {
+              "label": "Idols & Statues",
+              "href": "/shop/idols"
+            },
+            {
+              "label": "Prayer Accessories",
+              "href": "/shop/prayer-accessories"
+            }
+          ]
+        },
+        {
+          "heading": "Wellness & Decor",
+          "links": [
+            {
+              "label": "Crystals & Gemstones",
+              "href": "/shop/crystals"
+            },
+            {
+              "label": "Feng Shui Decor",
+              "href": "/shop/feng-shui-decor"
+            },
+            {
+              "label": "Vastu Products",
+              "href": "/shop/vastu-products"
+            },
+            {
+              "label": "Spiritual Jewellery",
+              "href": "/shop/jewellery"
+            }
+          ]
+        },
+        {
+          "heading": "Mindful Living",
+          "links": [
+            {
+              "label": "Incense & Fragrance",
+              "href": "/shop/incense"
+            },
+            {
+              "label": "Meditation Accessories",
+              "href": "/shop/meditation"
+            },
+            {
+              "label": "Spiritual Books",
+              "href": "/shop/books"
+            },
+            {
+              "label": "Wall Art & Home Decor",
+              "href": "/shop/wall-art"
+            }
+          ]
+        }
+      ],
+      "featured": {
+        "title": "All Curated Products",
+        "subtitle": "Artisan-sourced pieces with placement & care guides",
+        "href": "/shop",
+        "image": "/images/categories/crystals.webp",
+        "imageAlt": "Curated spiritual and wellness products"
+      }
+    },
+    {
+      "id": "packages",
+      "label": "Packages",
+      "href": "/packages",
+      "columns": [
+        {
+          "heading": "Collections",
+          "links": [
+            {
+              "label": "Vastu Home Harmony",
+              "href": "/packages/collection/vastu-home-harmony"
+            },
+            {
+              "label": "Business & Wealth",
+              "href": "/packages/collection/business-wealth"
+            },
+            {
+              "label": "Peace & Meditation",
+              "href": "/packages/collection/peace-meditation"
+            },
+            {
+              "label": "Festive & Housewarming",
+              "href": "/packages/collection/festive-gifting"
+            }
+          ]
+        },
+        {
+          "heading": "By Life Goal",
+          "links": [
+            {
+              "label": "Wealth & Prosperity",
+              "href": "/goals/wealth"
+            },
+            {
+              "label": "Business Growth",
+              "href": "/goals/business"
+            },
+            {
+              "label": "Love & Family",
+              "href": "/goals/love"
+            },
+            {
+              "label": "Peace & Calm",
+              "href": "/goals/peace"
+            },
+            {
+              "label": "Student Focus",
+              "href": "/goals/student-focus"
+            }
+          ]
+        }
+      ],
+      "featured": {
+        "title": "Curated Gift Packages",
+        "subtitle": "Save 15–25% with tradition-safe gift boxes",
+        "href": "/packages",
+        "image": "/images/packages/curated-gift-packages.webp",
+        "imageAlt": "Curated gift hamper box with Radha-Krishna idol, candle, roses, and dry fruits"
+      }
+    },
+    {
+      "id": "kit-builder",
+      "label": "Build a Kit",
+      "href": "/kit-builder"
+    },
+    {
+      "id": "wellness",
+      "label": "Wellness",
+      "href": "/wellness",
+      "columns": [
+        {
+          "heading": "Topics",
+          "links": [
+            {
+              "label": "Mindfulness & Calm",
+              "href": "/wellness/mindfulness"
+            },
+            {
+              "label": "Sleep & Evening Rituals",
+              "href": "/wellness/sleep"
+            },
+            {
+              "label": "Space Cleansing",
+              "href": "/wellness/space-cleansing"
+            },
+            {
+              "label": "Positive Living Plans",
+              "href": "/subscriptions"
+            }
+          ]
+        },
+        {
+          "heading": "Learn",
+          "links": [
+            {
+              "label": "All Guides & Blog",
+              "href": "/learn"
+            },
+            {
+              "label": "Vastu Basics",
+              "href": "/learn/vastu-basics"
+            },
+            {
+              "label": "Crystal Care Guide",
+              "href": "/learn/crystal-care"
+            }
+          ]
+        }
+      ],
+      "featured": {
+        "title": "Positive Living Subscriptions",
+        "subtitle": "Monthly rituals delivered to your door",
+        "href": "/subscriptions",
+        "image": "/images/hero/wellness.webp",
+        "imageAlt": "Wellness and mindful living"
+      }
+    },
+    {
+      "id": "consult",
+      "label": "Consult",
+      "href": "/consultation",
+      "columns": [
+        {
+          "heading": "Services",
+          "links": [
+            {
+              "label": "Home Vastu Consultation",
+              "href": "/consultation/home-vastu"
+            },
+            {
+              "label": "Office & Commercial Vastu",
+              "href": "/consultation/office-vastu"
+            },
+            {
+              "label": "Feng Shui Consultation",
+              "href": "/consultation/feng-shui"
+            },
+            {
+              "label": "Numerology & Astrology",
+              "href": "/consultation/numerology"
+            }
+          ]
+        },
+        {
+          "heading": "Book Now",
+          "links": [
+            {
+              "label": "All Consultation Services",
+              "href": "/consultation"
+            },
+            {
+              "label": "Book Online Session",
+              "href": "/consultation/book/home-vastu"
+            }
+          ]
+        }
+      ],
+      "featured": {
+        "title": "1-on-1 Expert Guidance",
+        "subtitle": "Floor-plan review & personalized report",
+        "href": "/consultation",
+        "image": "/images/hero/consultation.webp",
+        "imageAlt": "Consultation guidance illustration"
+      }
+    },
+    {
+      "id": "digital",
+      "label": "Digital",
+      "href": "/digital",
+      "columns": [
+        {
+          "heading": "Digital Experiences",
+          "links": [
+            {
+              "label": "All Digital Downloads",
+              "href": "/digital"
+            },
+            {
+              "label": "Guided Meditation Audio",
+              "href": "/digital/meditation-audio"
+            },
+            {
+              "label": "Daily Affirmation Decks",
+              "href": "/digital/daily-affirmations"
+            },
+            {
+              "label": "Vastu & Wellness eBooks",
+              "href": "/digital/vastu-ebook"
+            }
+          ]
+        }
+      ],
+      "featured": {
+        "title": "Instant Digital Library",
+        "subtitle": "Audio, journals, and guides available immediately",
+        "href": "/digital",
+        "image": "/images/hero/digital.webp",
+        "imageAlt": "Digital guides and audio"
+      }
+    },
+    {
+      "id": "corporate",
+      "label": "Corporate",
+      "href": "/corporate",
+      "columns": [
+        {
+          "heading": "B2B & Bulk Gifting",
+          "links": [
+            {
+              "label": "Corporate Gifting",
+              "href": "/corporate/gifting"
+            },
+            {
+              "label": "Hotels & Hospitality",
+              "href": "/corporate/hotel"
+            },
+            {
+              "label": "Wedding Return Gifts",
+              "href": "/corporate/wedding"
+            },
+            {
+              "label": "Real Estate & Builders",
+              "href": "/corporate/real-estate"
+            },
+            {
+              "label": "Yoga & Wellness Studios",
+              "href": "/corporate/yoga"
+            },
+            {
+              "label": "Wholesale Enquiries",
+              "href": "/corporate/wholesale"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "footerColumns": [
+    {
+      "heading": "Shop",
+      "links": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "All Products",
+          "href": "/shop"
+        },
+        {
+          "label": "Vastu Products",
+          "href": "/vastu"
+        },
+        {
+          "label": "Feng Shui",
+          "href": "/feng-shui"
+        },
+        {
+          "label": "Sacred Traditions",
+          "href": "/spiritual"
+        },
+        {
+          "label": "Crystals & Gems",
+          "href": "/shop/crystals"
+        }
+      ]
+    },
+    {
+      "heading": "Packages",
+      "links": [
+        {
+          "label": "All Packages",
+          "href": "/packages"
+        },
+        {
+          "label": "Build Your Kit",
+          "href": "/kit-builder"
+        },
+        {
+          "label": "Home Harmony",
+          "href": "/goals/home-harmony"
+        },
+        {
+          "label": "Business & Wealth",
+          "href": "/goals/wealth"
+        }
+      ]
+    },
+    {
+      "heading": "Services",
+      "links": [
+        {
+          "label": "Consultations",
+          "href": "/consultation"
+        },
+        {
+          "label": "Subscriptions",
+          "href": "/subscriptions"
+        },
+        {
+          "label": "Digital Library",
+          "href": "/digital"
+        },
+        {
+          "label": "Corporate Gifting",
+          "href": "/corporate"
+        }
+      ]
+    },
+    {
+      "heading": "About",
+      "links": [
+        {
+          "label": "Our Story",
+          "href": "/about"
+        },
+        {
+          "label": "Artisan Sourcing",
+          "href": "/about/artisans"
+        },
+        {
+          "label": "Guides & Blog",
+          "href": "/learn"
+        },
+        {
+          "label": "Contact Us",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "heading": "Help",
+      "links": [
+        {
+          "label": "My Account",
+          "href": "/account"
+        },
+        {
+          "label": "Track Orders",
+          "href": "/account/orders"
+        },
+        {
+          "label": "Support & FAQ",
+          "href": "/account/support"
+        }
+      ]
+    },
+    {
+      "heading": "Policies",
+      "links": [
+        {
+          "label": "Shipping Policy",
+          "href": "/policies/shipping"
+        },
+        {
+          "label": "Returns & Refunds",
+          "href": "/policies/returns"
+        },
+        {
+          "label": "Privacy Policy",
+          "href": "/policies/privacy"
+        },
+        {
+          "label": "Terms of Service",
+          "href": "/policies/terms"
+        }
+      ]
+    }
+  ]
+}

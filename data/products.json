@@ -1,0 +1,2277 @@
+[
+  {
+    "id": "prod-1",
+    "slug": "copper-vastu-pyramid",
+    "name": "Pure Copper Vastu Pyramid",
+    "tradition": "VASTU",
+    "category": "Vastu Products",
+    "categorySlug": "vastu-products",
+    "goals": [
+      "home-harmony",
+      "wealth",
+      "business"
+    ],
+    "spaces": [
+      "home",
+      "office",
+      "entrance"
+    ],
+    "material": "Copper",
+    "tabGroup": "vastu",
+    "pricePaise": 149900,
+    "compareAtPaise": 189900,
+    "rating": 4.9,
+    "reviewCount": 86,
+    "images": [
+      {
+        "url": "/images/products/copper-vastu-pyramid.webp",
+        "alt": "Pure Copper Vastu Pyramid — vastu products in copper"
+      }
+    ],
+    "badges": [
+      "Bestseller"
+    ],
+    "shortDesc": "Hand-finished solid copper pyramid for North-East and entrance balance.",
+    "inStock": true,
+    "isBestseller": true,
+    "createdAt": "2026-10-01"
+  },
+  {
+    "id": "prod-2",
+    "slug": "brass-kamdhenu-cow",
+    "name": "Antique Brass Kamdhenu Cow & Calf",
+    "tradition": "HINDU",
+    "category": "Idols & Statues",
+    "categorySlug": "idols",
+    "goals": [
+      "home-harmony",
+      "wealth",
+      "love"
+    ],
+    "spaces": [
+      "home",
+      "living-room"
+    ],
+    "material": "Brass",
+    "tabGroup": "vastu",
+    "pricePaise": 229900,
+    "compareAtPaise": 279900,
+    "rating": 4.8,
+    "reviewCount": 54,
+    "images": [
+      {
+        "url": "/images/products/brass-kamdhenu-cow.webp",
+        "alt": "Antique Brass Kamdhenu Cow & Calf — idols & statues in brass"
+      }
+    ],
+    "badges": [
+      "Artisan Made"
+    ],
+    "shortDesc": "Traditional brass sculpture symbolizing nourishment and family warmth.",
+    "inStock": true,
+    "isBestseller": true,
+    "createdAt": "2026-09-20"
+  },
+  {
+    "id": "prod-3",
+    "slug": "brass-vastu-tortoise",
+    "name": "Engraved Brass Tortoise with Plate",
+    "tradition": "VASTU",
+    "category": "Vastu Products",
+    "categorySlug": "vastu-products",
+    "goals": [
+      "career",
+      "business",
+      "home-harmony"
+    ],
+    "spaces": [
+      "home",
+      "office",
+      "study"
+    ],
+    "material": "Brass",
+    "tabGroup": "vastu",
+    "pricePaise": 119900,
+    "rating": 4.7,
+    "reviewCount": 62,
+    "images": [
+      {
+        "url": "/images/products/brass-vastu-tortoise.webp",
+        "alt": "Engraved Brass Tortoise with Plate — vastu products in brass"
+      }
+    ],
+    "shortDesc": "Classic grounding piece for North-facing living rooms and study desks.",
+    "inStock": true,
+    "isBestseller": true,
+    "createdAt": "2026-09-12"
+  },
+  {
+    "id": "prod-5",
+    "slug": "amethyst-cluster-geode",
+    "name": "Natural Amethyst Cluster",
+    "tradition": "UNIVERSAL",
+    "category": "Crystals & Gemstones",
+    "categorySlug": "crystals",
+    "goals": [
+      "peace",
+      "spiritual-growth",
+      "home-harmony"
+    ],
+    "spaces": [
+      "bedroom",
+      "home",
+      "study"
+    ],
+    "material": "Crystal",
+    "tabGroup": "crystals",
+    "pricePaise": 189900,
+    "compareAtPaise": 239900,
+    "rating": 4.9,
+    "reviewCount": 112,
+    "images": [
+      {
+        "url": "/images/products/amethyst-cluster-geode.webp",
+        "alt": "Natural Amethyst Cluster — crystals & gemstones in crystal"
+      }
+    ],
+    "badges": [
+      "Bestseller"
+    ],
+    "shortDesc": "Raw purple amethyst crystal for serene bedrooms and meditation corners.",
+    "inStock": true,
+    "isBestseller": true,
+    "createdAt": "2026-10-05"
+  },
+  {
+    "id": "prod-7",
+    "slug": "rose-quartz-sphere",
+    "name": "Polished Rose Quartz Sphere",
+    "tradition": "UNIVERSAL",
+    "category": "Crystals & Gemstones",
+    "categorySlug": "crystals",
+    "goals": [
+      "love",
+      "peace",
+      "home-harmony"
+    ],
+    "spaces": [
+      "bedroom",
+      "home"
+    ],
+    "material": "Crystal",
+    "tabGroup": "crystals",
+    "pricePaise": 159900,
+    "compareAtPaise": 199900,
+    "rating": 4.9,
+    "reviewCount": 68,
+    "images": [
+      {
+        "url": "/images/products/rose-quartz-sphere.webp",
+        "alt": "Polished Rose Quartz Sphere — crystals & gemstones in crystal"
+      }
+    ],
+    "shortDesc": "Soft pink quartz sphere on a teak stand for warmth and compassion.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-09-02"
+  },
+  {
+    "id": "prod-10",
+    "slug": "olive-wood-tasbih",
+    "name": "Handcrafted Olive Wood Tasbih (99 Beads)",
+    "tradition": "ISLAMIC",
+    "category": "Prayer Accessories",
+    "categorySlug": "prayer-accessories",
+    "goals": [
+      "spiritual-growth",
+      "peace"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Wood & Seed",
+    "tabGroup": "spiritual",
+    "pricePaise": 129900,
+    "rating": 4.9,
+    "reviewCount": 59,
+    "images": [
+      {
+        "url": "/images/products/olive-wood-tasbih.webp",
+        "alt": "Handcrafted Olive Wood Tasbih (99 Beads) — prayer accessories in wood & seed"
+      }
+    ],
+    "shortDesc": "Smooth natural olive wood prayer beads crafted for daily dhikr.",
+    "inStock": true,
+    "isBestseller": true,
+    "createdAt": "2026-09-15"
+  },
+  {
+    "id": "prod-14",
+    "slug": "mindful-gratitude-journal",
+    "name": "Linen-Bound Daily Gratitude & Intention Journal",
+    "tradition": "UNIVERSAL",
+    "category": "Spiritual Books",
+    "categorySlug": "books",
+    "goals": [
+      "peace",
+      "student-focus",
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "study",
+      "bedroom"
+    ],
+    "material": "Paper & Linen",
+    "tabGroup": "new",
+    "pricePaise": 89900,
+    "compareAtPaise": 109900,
+    "rating": 4.9,
+    "reviewCount": 34,
+    "images": [
+      {
+        "url": "/images/products/mindful-gratitude-journal.webp",
+        "alt": "Linen-Bound Daily Gratitude & Intention Journal — spiritual books in paper & linen"
+      }
+    ],
+    "badges": [
+      "New"
+    ],
+    "shortDesc": "90-day guided reflection journal on 120gsm warm ivory cotton paper.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "prod-15",
+    "slug": "brass-tree-of-life-art",
+    "name": "Framed Brass Tree of Life Wall Art",
+    "tradition": "GLOBAL_CULTURAL",
+    "category": "Wall Art & Home Decor",
+    "categorySlug": "wall-art",
+    "goals": [
+      "home-harmony",
+      "love",
+      "wealth"
+    ],
+    "spaces": [
+      "home",
+      "entrance",
+      "office"
+    ],
+    "material": "Brass",
+    "tabGroup": "new",
+    "pricePaise": 349900,
+    "rating": 4.8,
+    "reviewCount": 29,
+    "images": [
+      {
+        "url": "/images/products/brass-tree-of-life-art.webp",
+        "alt": "Framed Brass Tree of Life Wall Art — wall art & home decor in brass"
+      }
+    ],
+    "badges": [
+      "New"
+    ],
+    "shortDesc": "Universal symbol of rootedness and renewal in brushed brass and teak.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-05"
+  },
+  {
+    "id": "prod-17",
+    "slug": "positive-living-affirmation-cards",
+    "name": "30-Day Positive Living Affirmation Deck",
+    "tradition": "UNIVERSAL",
+    "category": "Spiritual Books",
+    "categorySlug": "books",
+    "goals": [
+      "home-harmony",
+      "wealth",
+      "business",
+      "peace",
+      "love",
+      "career",
+      "spiritual-growth",
+      "student-focus"
+    ],
+    "spaces": [
+      "home",
+      "office",
+      "study",
+      "bedroom"
+    ],
+    "material": "Paper & Linen",
+    "tabGroup": "new",
+    "pricePaise": 29900,
+    "rating": 4.9,
+    "reviewCount": 64,
+    "images": [
+      {
+        "url": "/images/products/positive-living-affirmation-cards.webp",
+        "alt": "30-Day Positive Living Affirmation Deck — spiritual books in paper & linen"
+      }
+    ],
+    "shortDesc": "Daily reflection prompts printed on warm ivory cotton cardstock.",
+    "inStock": true,
+    "isBestseller": true,
+    "createdAt": "2026-12-11"
+  },
+  {
+    "id": "prod-18",
+    "slug": "brass-tea-light-diya",
+    "name": "Minimalist Brass Tea-Light Diya",
+    "tradition": "UNIVERSAL",
+    "category": "Prayer Accessories",
+    "categorySlug": "prayer-accessories",
+    "goals": [
+      "home-harmony",
+      "peace",
+      "love",
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home",
+      "entrance",
+      "bedroom"
+    ],
+    "material": "Brass",
+    "tabGroup": "vastu",
+    "pricePaise": 34900,
+    "rating": 4.8,
+    "reviewCount": 51,
+    "images": [
+      {
+        "url": "/images/products/brass-tea-light-diya.webp",
+        "alt": "Minimalist Brass Tea-Light Diya — prayer accessories in brass"
+      }
+    ],
+    "shortDesc": "Solid spun brass tea-light holder for calm evening lighting.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-12"
+  },
+  {
+    "id": "prod-22",
+    "slug": "crystal-ball",
+    "name": "Crystal Ball",
+    "tradition": "UNIVERSAL",
+    "category": "Crystals & Gemstones",
+    "categorySlug": "crystals",
+    "goals": [
+      "home-harmony"
+    ],
+    "spaces": [
+      "home",
+      "living-room"
+    ],
+    "material": "Crystal",
+    "tabGroup": "crystals",
+    "pricePaise": 89900,
+    "compareAtPaise": 119900,
+    "rating": 4.9,
+    "reviewCount": 57,
+    "images": [
+      {
+        "url": "/images/products/crystal-ball.webp",
+        "alt": "Crystal Ball — crystals & gemstones in crystal"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "Natural crystal ball for a calm, intentional space.",
+    "inStock": false,
+    "isBestseller": false,
+    "createdAt": "2026-11-05",
+    "draft": true,
+    "description": "Natural crystal ball for a calm, intentional space. Made in crystal with a focus on calm proportions and everyday durability. Suitable for home, living room. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Natural stones are popular around the world as symbols of intention and as beautiful objects for a mindful space.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Wipe with a soft dry cloth. Avoid harsh chemicals, prolonged water contact and strong afternoon sun, which can fade some stones."
+  },
+  {
+    "id": "prod-23",
+    "slug": "om-wall-hanging",
+    "name": "Om Wall Hanging",
+    "tradition": "HINDU",
+    "category": "Wall Art & Home Decor",
+    "categorySlug": "wall-art",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Mixed Media",
+    "tabGroup": "spiritual",
+    "pricePaise": 79900,
+    "compareAtPaise": 99900,
+    "rating": 4.4,
+    "reviewCount": 37,
+    "images": [
+      {
+        "url": "/images/products/om-wall-hanging.webp",
+        "alt": "Om Wall Hanging — wall art & home decor in mixed media"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A finely finished om wall hanging from our Hindu collection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-01",
+    "draft": true,
+    "description": "A finely finished om wall hanging from our Hindu collection. Made in mixed media with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Hindu tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Dust gently with a soft dry cotton cloth. For brass and copper, polish occasionally with a mild natural cleaner (lemon and salt) and dry completely."
+  },
+  {
+    "id": "prod-24",
+    "slug": "home-harmony-guide",
+    "name": "Home Harmony Guide",
+    "tradition": "UNIVERSAL",
+    "category": "Spiritual Books",
+    "categorySlug": "books",
+    "goals": [
+      "home-harmony"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Paper & Linen",
+    "tabGroup": "new",
+    "pricePaise": 19900,
+    "compareAtPaise": 29900,
+    "rating": 4.5,
+    "reviewCount": 17,
+    "images": [
+      {
+        "url": "/images/products/home-harmony-guide.webp",
+        "alt": "Home Harmony Guide — spiritual books in paper & linen"
+      }
+    ],
+    "badges": [
+      "New"
+    ],
+    "shortDesc": "A clear, illustrated home harmony guide that explains placement, use and care.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-10-20",
+    "draft": true,
+    "description": "A clear, illustrated home harmony guide that explains placement, use and care. Made in paper & linen with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "A clear, practical companion that explains how to use and care for the items in your set.",
+    "placementDirection": "ANY",
+    "placementGuide": "Keep it where you will see it every day, such as a bedside table, study desk or work desk.",
+    "careGuide": "Keep dry and store flat. A printed companion to the products in your set."
+  },
+  {
+    "id": "prod-28",
+    "slug": "five-element-decor-set",
+    "name": "Five-Element Decor Set",
+    "tradition": "VASTU",
+    "category": "Vastu Products",
+    "categorySlug": "vastu-products",
+    "goals": [
+      "home-harmony"
+    ],
+    "spaces": [
+      "home",
+      "living-room"
+    ],
+    "material": "Mixed Media",
+    "tabGroup": "vastu",
+    "pricePaise": 199900,
+    "compareAtPaise": 249900,
+    "rating": 4.9,
+    "reviewCount": 51,
+    "images": [
+      {
+        "url": "/images/products/five-element-decor-set.webp",
+        "alt": "Five-Element Decor Set — vastu products in mixed media"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A finely finished five-element decor set from our Vastu collection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-01",
+    "draft": true,
+    "description": "A finely finished five-element decor set from our Vastu collection. Made in mixed media with a focus on calm proportions and everyday durability. Suitable for home, living room. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "In Vastu Shastra, the five-element decor set is used as a symbolic, non-structural remedy to support balance and positive flow in a space.",
+    "placementDirection": "CENTER",
+    "placementGuide": "Traditionally placed in the centre (Brahmasthan) of the room of your living-room, on a clean, elevated surface.",
+    "careGuide": "Dust gently with a soft dry cotton cloth. For brass and copper, polish occasionally with a mild natural cleaner (lemon and salt) and dry completely."
+  },
+  {
+    "id": "prod-76",
+    "slug": "candle-fire-element",
+    "name": "Candle / Fire Element",
+    "tradition": "VASTU",
+    "category": "Incense & Fragrance",
+    "categorySlug": "incense",
+    "goals": [
+      "peace"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Fragrance & Wax",
+    "tabGroup": "vastu",
+    "pricePaise": 49900,
+    "compareAtPaise": 69900,
+    "rating": 4.9,
+    "reviewCount": 60,
+    "images": [
+      {
+        "url": "/images/products/candle-fire-element.webp",
+        "alt": "Candle / Fire Element — incense & fragrance in fragrance & wax"
+      }
+    ],
+    "badges": [
+      "Artisan Made"
+    ],
+    "shortDesc": "Gentle candle / fire element to create a calm atmosphere.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-10",
+    "draft": true,
+    "description": "Gentle candle / fire element to create a calm atmosphere. Made in fragrance & wax with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "In Vastu Shastra, the candle / fire element is used as a symbolic, non-structural remedy to support balance and positive flow in a space.",
+    "placementDirection": "SE",
+    "placementGuide": "Traditionally placed in the South-East zone of your home, on a clean, elevated surface.",
+    "careGuide": "Never leave burning items unattended. Use a heat-safe holder and keep away from children, pets and curtains."
+  },
+  {
+    "id": "prod-98",
+    "slug": "lucky-bamboo",
+    "name": "Lucky Bamboo",
+    "tradition": "UNIVERSAL",
+    "category": "Feng Shui Decor",
+    "categorySlug": "feng-shui-decor",
+    "goals": [
+      "home-harmony"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Wood & Seed",
+    "tabGroup": "new",
+    "pricePaise": 39900,
+    "compareAtPaise": 49900,
+    "rating": 4.7,
+    "reviewCount": 19,
+    "images": [
+      {
+        "url": "/images/products/lucky-bamboo.webp",
+        "alt": "Lucky Bamboo — feng shui decor in wood & seed"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "Fresh, easy-care greenery that brings life to your space.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-01",
+    "draft": true,
+    "description": "Fresh, easy-care greenery that brings life to your space. Made in wood & seed with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Living greenery is widely associated with growth, freshness and a welcoming atmosphere.",
+    "placementDirection": "E",
+    "placementGuide": "Traditionally placed in the East zone of your home, on a clean, elevated surface.",
+    "careGuide": "Place in bright, indirect light. Water when the top of the soil is dry; change water weekly for bamboo."
+  },
+  {
+    "id": "prod-118",
+    "slug": "brass-wealth-bowl",
+    "name": "Brass Wealth Bowl",
+    "tradition": "UNIVERSAL",
+    "category": "Wall Art & Home Decor",
+    "categorySlug": "wall-art",
+    "goals": [
+      "wealth"
+    ],
+    "spaces": [
+      "shop"
+    ],
+    "material": "Brass",
+    "tabGroup": "new",
+    "pricePaise": 49900,
+    "compareAtPaise": 69900,
+    "rating": 4.9,
+    "reviewCount": 18,
+    "images": [
+      {
+        "url": "/images/products/brass-wealth-bowl.webp",
+        "alt": "Brass Wealth Bowl — wall art & home decor in brass"
+      }
+    ],
+    "badges": [
+      "Artisan Made"
+    ],
+    "shortDesc": "A finely finished brass wealth bowl.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-01",
+    "draft": true,
+    "description": "A finely finished brass wealth bowl. Made in brass with a focus on calm proportions and everyday durability. Suitable for shop. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "A secular, thoughtfully designed piece that brings order, calm or warmth to your space.",
+    "placementDirection": "N",
+    "placementGuide": "Traditionally placed in the North zone of your shop, on a clean, elevated surface.",
+    "careGuide": "Dust gently with a soft dry cotton cloth. For brass and copper, polish occasionally with a mild natural cleaner (lemon and salt) and dry completely."
+  },
+  {
+    "id": "prod-121",
+    "slug": "cash-counter-organizer",
+    "name": "Cash Counter Organizer",
+    "tradition": "UNIVERSAL",
+    "category": "Wall Art & Home Decor",
+    "categorySlug": "wall-art",
+    "goals": [
+      "wealth",
+      "business"
+    ],
+    "spaces": [
+      "shop"
+    ],
+    "material": "Mixed Media",
+    "tabGroup": "new",
+    "pricePaise": 79900,
+    "compareAtPaise": 99900,
+    "rating": 4.6,
+    "reviewCount": 15,
+    "images": [
+      {
+        "url": "/images/products/cash-counter-organizer.webp",
+        "alt": "Cash Counter Organizer — wall art & home decor in mixed media"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A finely finished cash counter organizer.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-10",
+    "draft": true,
+    "description": "A finely finished cash counter organizer. Made in mixed media with a focus on calm proportions and everyday durability. Suitable for shop. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "A secular, thoughtfully designed piece that brings order, calm or warmth to your space.",
+    "placementDirection": "N",
+    "placementGuide": "Traditionally placed in the North zone of your shop, on a clean, elevated surface.",
+    "careGuide": "Dust gently with a soft dry cotton cloth. For brass and copper, polish occasionally with a mild natural cleaner (lemon and salt) and dry completely."
+  },
+  {
+    "id": "prod-122",
+    "slug": "shop-placement-guide",
+    "name": "Shop Placement Guide",
+    "tradition": "VASTU",
+    "category": "Spiritual Books",
+    "categorySlug": "books",
+    "goals": [
+      "business"
+    ],
+    "spaces": [
+      "shop"
+    ],
+    "material": "Paper & Linen",
+    "tabGroup": "vastu",
+    "pricePaise": 19900,
+    "compareAtPaise": 29900,
+    "rating": 4.7,
+    "reviewCount": 52,
+    "images": [
+      {
+        "url": "/images/products/shop-placement-guide.webp",
+        "alt": "Shop Placement Guide — spiritual books in paper & linen"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A clear, illustrated shop placement guide that explains placement, use and care.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-11-05",
+    "draft": true,
+    "description": "A clear, illustrated shop placement guide that explains placement, use and care. Made in paper & linen with a focus on calm proportions and everyday durability. Suitable for shop. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "In Vastu Shastra, the shop placement guide is used as a symbolic, non-structural remedy to support balance and positive flow in a space.",
+    "placementDirection": "NE",
+    "placementGuide": "Traditionally placed in the North-East zone of your shop, on a clean, elevated surface.",
+    "careGuide": "Keep dry and store flat. A printed companion to the products in your set."
+  },
+  {
+    "id": "prod-160",
+    "slug": "citrine-bracelet",
+    "name": "Citrine Bracelet",
+    "tradition": "UNIVERSAL",
+    "category": "Spiritual Jewellery",
+    "categorySlug": "jewellery",
+    "goals": [
+      "wealth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Crystal",
+    "tabGroup": "crystals",
+    "pricePaise": 79900,
+    "compareAtPaise": 99900,
+    "rating": 4.9,
+    "reviewCount": 33,
+    "images": [
+      {
+        "url": "/images/products/citrine-bracelet.webp",
+        "alt": "Citrine Bracelet — spiritual jewellery in crystal"
+      }
+    ],
+    "badges": [
+      "Artisan Made"
+    ],
+    "shortDesc": "A citrine bracelet to wear as a quiet daily reminder of your intention.",
+    "inStock": false,
+    "isBestseller": false,
+    "createdAt": "2026-11-18",
+    "draft": true,
+    "description": "A citrine bracelet to wear as a quiet daily reminder of your intention. Made in crystal with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "A small daily reminder of your intention, worn close to you.",
+    "placementDirection": "N",
+    "placementGuide": "Traditionally placed in the North zone of your home, on a clean, elevated surface.",
+    "careGuide": "Remove before bathing, swimming or exercise. Avoid perfume and chemicals; store separately in a soft pouch."
+  },
+  {
+    "id": "prod-161",
+    "slug": "chinese-lucky-coins",
+    "name": "Chinese Lucky Coins",
+    "tradition": "FENG_SHUI",
+    "category": "Feng Shui Decor",
+    "categorySlug": "feng-shui-decor",
+    "goals": [
+      "wealth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Mixed Media",
+    "tabGroup": "vastu",
+    "pricePaise": 49900,
+    "compareAtPaise": 69900,
+    "rating": 4.4,
+    "reviewCount": 13,
+    "images": [
+      {
+        "url": "/images/products/chinese-lucky-coins.webp",
+        "alt": "Chinese Lucky Coins — feng shui decor in mixed media"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A finely finished chinese lucky coins from our Feng Shui collection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-10",
+    "draft": true,
+    "description": "A finely finished chinese lucky coins from our Feng Shui collection. Made in mixed media with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "In Feng Shui tradition, the chinese lucky coins is a symbol associated with harmony and good fortune when placed thoughtfully.",
+    "placementDirection": "N",
+    "placementGuide": "Traditionally placed in the North zone of your home, on a clean, elevated surface.",
+    "careGuide": "Dust gently with a soft dry cotton cloth. For brass and copper, polish occasionally with a mild natural cleaner (lemon and salt) and dry completely."
+  },
+  {
+    "id": "prod-189",
+    "slug": "shri-yantra",
+    "name": "Shri Yantra",
+    "tradition": "HINDU",
+    "category": "Yantras",
+    "categorySlug": "yantras",
+    "goals": [
+      "wealth",
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Mixed Media",
+    "tabGroup": "spiritual",
+    "pricePaise": 79900,
+    "compareAtPaise": 99900,
+    "rating": 4.8,
+    "reviewCount": 23,
+    "images": [
+      {
+        "url": "/images/products/shri-yantra.webp",
+        "alt": "Shri Yantra — yantras in mixed media"
+      }
+    ],
+    "badges": [
+      "New"
+    ],
+    "shortDesc": "A finely finished shri yantra from our Hindu collection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-10-20",
+    "draft": true,
+    "description": "A finely finished shri yantra from our Hindu collection. Made in mixed media with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Hindu tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "NE",
+    "placementGuide": "Traditionally placed in the North-East zone of your home, on a clean, elevated surface.",
+    "careGuide": "Dust gently with a soft dry cotton cloth. For brass and copper, polish occasionally with a mild natural cleaner (lemon and salt) and dry completely."
+  },
+  {
+    "id": "prod-190",
+    "slug": "kamal-gatta-mala",
+    "name": "Kamal Gatta Mala",
+    "tradition": "HINDU",
+    "category": "Rudraksha & Malas",
+    "categorySlug": "rudraksha-malas",
+    "goals": [
+      "wealth",
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Wood & Seed",
+    "tabGroup": "spiritual",
+    "pricePaise": 79900,
+    "compareAtPaise": 99900,
+    "rating": 4.9,
+    "reviewCount": 60,
+    "images": [
+      {
+        "url": "/images/products/kamal-gatta-mala.webp",
+        "alt": "Kamal Gatta Mala — rudraksha & malas in wood & seed"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A carefully strung kamal gatta mala from our Hindu collection for prayer and japa.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-11-18",
+    "draft": true,
+    "description": "A carefully strung kamal gatta mala from our Hindu collection for prayer and japa. Made in wood & seed with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Hindu tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Keep dry and away from perfume and chemicals. Store in a clean pouch and handle with clean hands."
+  },
+  {
+    "id": "prod-191",
+    "slug": "kumkum-container",
+    "name": "Kumkum Container",
+    "tradition": "HINDU",
+    "category": "Prayer Accessories",
+    "categorySlug": "prayer-accessories",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Mixed Media",
+    "tabGroup": "spiritual",
+    "pricePaise": 29900,
+    "compareAtPaise": 39900,
+    "rating": 4.4,
+    "reviewCount": 40,
+    "images": [
+      {
+        "url": "/images/products/kumkum-container.webp",
+        "alt": "Kumkum Container — prayer accessories in mixed media"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A finely finished kumkum container from our Hindu collection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-10",
+    "draft": true,
+    "description": "A finely finished kumkum container from our Hindu collection. Made in mixed media with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Hindu tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Dust gently with a soft dry cotton cloth. For brass and copper, polish occasionally with a mild natural cleaner (lemon and salt) and dry completely."
+  },
+  {
+    "id": "prod-192",
+    "slug": "puja-guide",
+    "name": "Puja Guide",
+    "tradition": "HINDU",
+    "category": "Spiritual Books",
+    "categorySlug": "books",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Paper & Linen",
+    "tabGroup": "spiritual",
+    "pricePaise": 19900,
+    "compareAtPaise": 29900,
+    "rating": 4.5,
+    "reviewCount": 20,
+    "images": [
+      {
+        "url": "/images/products/puja-guide.webp",
+        "alt": "Puja Guide — spiritual books in paper & linen"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A clear, illustrated puja guide that explains placement, use and care.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-11-05",
+    "draft": true,
+    "description": "A clear, illustrated puja guide that explains placement, use and care. Made in paper & linen with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Hindu tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "NE",
+    "placementGuide": "Traditionally placed in the North-East zone of your home, on a clean, elevated surface.",
+    "careGuide": "Keep dry and store flat. A printed companion to the products in your set."
+  },
+  {
+    "id": "prod-196",
+    "slug": "prayer-booklet-hindu",
+    "name": "Prayer Booklet (Hindu)",
+    "tradition": "HINDU",
+    "category": "Spiritual Books",
+    "categorySlug": "books",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Paper & Linen",
+    "tabGroup": "spiritual",
+    "pricePaise": 29900,
+    "compareAtPaise": 39900,
+    "rating": 4.9,
+    "reviewCount": 54,
+    "images": [
+      {
+        "url": "/images/products/prayer-booklet-hindu.webp",
+        "alt": "Prayer Booklet (Hindu) — spiritual books in paper & linen"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A clear, illustrated prayer booklet (hindu) that explains placement, use and care.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-10",
+    "draft": true,
+    "description": "A clear, illustrated prayer booklet (hindu) that explains placement, use and care. Made in paper & linen with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Hindu tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Keep it where you will see it every day, such as a bedside table, study desk or work desk.",
+    "careGuide": "Keep dry and store flat. A printed companion to the products in your set."
+  },
+  {
+    "id": "prod-220",
+    "slug": "navratna-bracelet",
+    "name": "Navratna Bracelet",
+    "tradition": "HINDU",
+    "category": "Spiritual Jewellery",
+    "categorySlug": "jewellery",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Crystal",
+    "tabGroup": "crystals",
+    "pricePaise": 149900,
+    "compareAtPaise": 189900,
+    "rating": 4.9,
+    "reviewCount": 30,
+    "images": [
+      {
+        "url": "/images/products/navratna-bracelet.webp",
+        "alt": "Navratna Bracelet — spiritual jewellery in crystal"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A navratna bracelet to wear as a quiet daily reminder of your intention.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-11-18",
+    "draft": true,
+    "description": "A navratna bracelet to wear as a quiet daily reminder of your intention. Made in crystal with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Hindu tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Wear daily or keep it with you during your practice.",
+    "careGuide": "Remove before bathing, swimming or exercise. Avoid perfume and chemicals; store separately in a soft pouch."
+  },
+  {
+    "id": "prod-235",
+    "slug": "spiritual-information-booklet-hindu",
+    "name": "Spiritual Information Booklet (Hindu)",
+    "tradition": "HINDU",
+    "category": "Spiritual Books",
+    "categorySlug": "books",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Paper & Linen",
+    "tabGroup": "spiritual",
+    "pricePaise": 29900,
+    "compareAtPaise": 39900,
+    "rating": 4.6,
+    "reviewCount": 15,
+    "images": [
+      {
+        "url": "/images/products/spiritual-information-booklet-hindu.webp",
+        "alt": "Spiritual Information Booklet (Hindu) — spiritual books in paper & linen"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A clear, illustrated spiritual information booklet (hindu) that explains placement, use and care.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-11-18",
+    "draft": true,
+    "description": "A clear, illustrated spiritual information booklet (hindu) that explains placement, use and care. Made in paper & linen with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Hindu tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Keep it where you will see it every day, such as a bedside table, study desk or work desk.",
+    "careGuide": "Keep dry and store flat. A printed companion to the products in your set."
+  },
+  {
+    "id": "prod-237",
+    "slug": "navkar-mantra-frame",
+    "name": "Navkar Mantra Frame",
+    "tradition": "JAIN",
+    "category": "Wall Art & Home Decor",
+    "categorySlug": "wall-art",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Mixed Media",
+    "tabGroup": "spiritual",
+    "pricePaise": 89900,
+    "compareAtPaise": 119900,
+    "rating": 4.8,
+    "reviewCount": 32,
+    "images": [
+      {
+        "url": "/images/products/navkar-mantra-frame.webp",
+        "alt": "Navkar Mantra Frame — wall art & home decor in mixed media"
+      }
+    ],
+    "badges": [
+      "Artisan Made"
+    ],
+    "shortDesc": "A finely finished navkar mantra frame from our Jain collection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-11-05",
+    "draft": true,
+    "description": "A finely finished navkar mantra frame from our Jain collection. Made in mixed media with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Jain tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Dust gently with a soft dry cotton cloth. For brass and copper, polish occasionally with a mild natural cleaner (lemon and salt) and dry completely."
+  },
+  {
+    "id": "prod-238",
+    "slug": "jain-prayer-book",
+    "name": "Jain Prayer Book",
+    "tradition": "JAIN",
+    "category": "Spiritual Books",
+    "categorySlug": "books",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Paper & Linen",
+    "tabGroup": "spiritual",
+    "pricePaise": 29900,
+    "compareAtPaise": 39900,
+    "rating": 4.9,
+    "reviewCount": 12,
+    "images": [
+      {
+        "url": "/images/products/jain-prayer-book.webp",
+        "alt": "Jain Prayer Book — spiritual books in paper & linen"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A clear, illustrated jain prayer book that explains placement, use and care.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-01",
+    "draft": true,
+    "description": "A clear, illustrated jain prayer book that explains placement, use and care. Made in paper & linen with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Jain tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Keep it where you will see it every day, such as a bedside table, study desk or work desk.",
+    "careGuide": "Keep dry and store flat. A printed companion to the products in your set."
+  },
+  {
+    "id": "prod-239",
+    "slug": "sphatik-mala-jain",
+    "name": "Sphatik Mala (Jain)",
+    "tradition": "JAIN",
+    "category": "Rudraksha & Malas",
+    "categorySlug": "rudraksha-malas",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Crystal",
+    "tabGroup": "spiritual",
+    "pricePaise": 79900,
+    "compareAtPaise": 99900,
+    "rating": 4.4,
+    "reviewCount": 49,
+    "images": [
+      {
+        "url": "/images/products/sphatik-mala-jain.webp",
+        "alt": "Sphatik Mala (Jain) — rudraksha & malas in crystal"
+      }
+    ],
+    "badges": [
+      "New"
+    ],
+    "shortDesc": "A carefully strung sphatik mala (jain) from our Jain collection for prayer and japa.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-10-20",
+    "draft": true,
+    "description": "A carefully strung sphatik mala (jain) from our Jain collection for prayer and japa. Made in crystal with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Jain tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Keep dry and away from perfume and chemicals. Store in a clean pouch and handle with clean hands."
+  },
+  {
+    "id": "prod-240",
+    "slug": "meditation-mat",
+    "name": "Meditation Mat",
+    "tradition": "UNIVERSAL",
+    "category": "Meditation Accessories",
+    "categorySlug": "meditation",
+    "goals": [
+      "peace"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Cotton & Fabric",
+    "tabGroup": "new",
+    "pricePaise": 49900,
+    "compareAtPaise": 69900,
+    "rating": 4.5,
+    "reviewCount": 29,
+    "images": [
+      {
+        "url": "/images/products/meditation-mat.webp",
+        "alt": "Meditation Mat — meditation accessories in cotton & fabric"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A comfortable, well-made meditation mat.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-11-18",
+    "draft": true,
+    "description": "A comfortable, well-made meditation mat. Made in cotton & fabric with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Creates a dedicated, comfortable place for rest, practice or reflection.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Shake out or spot-clean gently. Air dry in the shade; do not bleach."
+  },
+  {
+    "id": "prod-242",
+    "slug": "mahavir-swami-idol",
+    "name": "Mahavir Swami Idol",
+    "tradition": "JAIN",
+    "category": "Idols & Statues",
+    "categorySlug": "idols",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Mixed Media",
+    "tabGroup": "spiritual",
+    "pricePaise": 249900,
+    "compareAtPaise": 319900,
+    "rating": 4.7,
+    "reviewCount": 46,
+    "images": [
+      {
+        "url": "/images/products/mahavir-swami-idol.webp",
+        "alt": "Mahavir Swami Idol — idols & statues in mixed media"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A finely finished mahavir swami idol from our Jain collection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-11-05",
+    "draft": true,
+    "description": "A finely finished mahavir swami idol from our Jain collection. Made in mixed media with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Jain tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "NE",
+    "placementGuide": "Traditionally placed in the North-East zone of your home, on a clean, elevated surface.",
+    "careGuide": "Dust gently with a soft dry cotton cloth. For brass and copper, polish occasionally with a mild natural cleaner (lemon and salt) and dry completely."
+  },
+  {
+    "id": "prod-247",
+    "slug": "samayik-mat",
+    "name": "Samayik Mat",
+    "tradition": "JAIN",
+    "category": "Prayer Accessories",
+    "categorySlug": "prayer-accessories",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Cotton & Fabric",
+    "tabGroup": "spiritual",
+    "pricePaise": 49900,
+    "compareAtPaise": 69900,
+    "rating": 4.6,
+    "reviewCount": 60,
+    "images": [
+      {
+        "url": "/images/products/samayik-mat.webp",
+        "alt": "Samayik Mat — prayer accessories in cotton & fabric"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A comfortable, well-made samayik mat from our Jain collection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-11-05",
+    "draft": true,
+    "description": "A comfortable, well-made samayik mat from our Jain collection. Made in cotton & fabric with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Jain tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Shake out or spot-clean gently. Air dry in the shade; do not bleach."
+  },
+  {
+    "id": "prod-260",
+    "slug": "kara",
+    "name": "Kara",
+    "tradition": "SIKH",
+    "category": "Spiritual Jewellery",
+    "categorySlug": "jewellery",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Brass",
+    "tabGroup": "crystals",
+    "pricePaise": 79900,
+    "compareAtPaise": 99900,
+    "rating": 4.7,
+    "reviewCount": 28,
+    "images": [
+      {
+        "url": "/images/products/kara.webp",
+        "alt": "Kara — spiritual jewellery in brass"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A kara to wear as a quiet daily reminder of your intention.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-11-18",
+    "draft": true,
+    "description": "A kara to wear as a quiet daily reminder of your intention. Made in brass with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Sikh tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Wear daily or keep it with you during your practice.",
+    "careGuide": "Remove before bathing, swimming or exercise. Avoid perfume and chemicals; store separately in a soft pouch."
+  },
+  {
+    "id": "prod-261",
+    "slug": "gutka-sahib-cover",
+    "name": "Gutka Sahib Cover",
+    "tradition": "SIKH",
+    "category": "Prayer Accessories",
+    "categorySlug": "prayer-accessories",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Cotton & Fabric",
+    "tabGroup": "spiritual",
+    "pricePaise": 49900,
+    "compareAtPaise": 69900,
+    "rating": 4.8,
+    "reviewCount": 8,
+    "images": [
+      {
+        "url": "/images/products/gutka-sahib-cover.webp",
+        "alt": "Gutka Sahib Cover — prayer accessories in cotton & fabric"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A comfortable, well-made gutka sahib cover from our Sikh collection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-10",
+    "draft": true,
+    "description": "A comfortable, well-made gutka sahib cover from our Sikh collection. Made in cotton & fabric with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Sikh tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Shake out or spot-clean gently. Air dry in the shade; do not bleach."
+  },
+  {
+    "id": "prod-263",
+    "slug": "gurbani-cards",
+    "name": "Gurbani Cards",
+    "tradition": "SIKH",
+    "category": "Spiritual Books",
+    "categorySlug": "books",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Paper & Linen",
+    "tabGroup": "spiritual",
+    "pricePaise": 29900,
+    "compareAtPaise": 39900,
+    "rating": 4.4,
+    "reviewCount": 25,
+    "images": [
+      {
+        "url": "/images/products/gurbani-cards.webp",
+        "alt": "Gurbani Cards — spiritual books in paper & linen"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A beautifully printed deck of gurbani cards for daily reflection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-01",
+    "draft": true,
+    "description": "A beautifully printed deck of gurbani cards for daily reflection. Made in paper & linen with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Sikh tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Keep it where you will see it every day, such as a bedside table, study desk or work desk.",
+    "careGuide": "Store in the box provided and keep dry. Wipe gently with a dry cloth."
+  },
+  {
+    "id": "prod-266",
+    "slug": "ik-onkar-frame",
+    "name": "Ik Onkar Frame",
+    "tradition": "SIKH",
+    "category": "Wall Art & Home Decor",
+    "categorySlug": "wall-art",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Mixed Media",
+    "tabGroup": "spiritual",
+    "pricePaise": 89900,
+    "compareAtPaise": 119900,
+    "rating": 4.7,
+    "reviewCount": 22,
+    "images": [
+      {
+        "url": "/images/products/ik-onkar-frame.webp",
+        "alt": "Ik Onkar Frame — wall art & home decor in mixed media"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A finely finished ik onkar frame from our Sikh collection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-10",
+    "draft": true,
+    "description": "A finely finished ik onkar frame from our Sikh collection. Made in mixed media with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Sikh tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Dust gently with a soft dry cotton cloth. For brass and copper, polish occasionally with a mild natural cleaner (lemon and salt) and dry completely."
+  },
+  {
+    "id": "prod-275",
+    "slug": "digital-tasbih-counter",
+    "name": "Digital Tasbih Counter",
+    "tradition": "ISLAMIC",
+    "category": "Rudraksha & Malas",
+    "categorySlug": "rudraksha-malas",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "shop"
+    ],
+    "material": "Wood & Seed",
+    "tabGroup": "spiritual",
+    "pricePaise": 39900,
+    "compareAtPaise": 49900,
+    "rating": 4.4,
+    "reviewCount": 13,
+    "images": [
+      {
+        "url": "/images/products/digital-tasbih-counter.webp",
+        "alt": "Digital Tasbih Counter — rudraksha & malas in wood & seed"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A carefully strung digital tasbih counter from our Islamic collection for prayer and japa.",
+    "inStock": false,
+    "isBestseller": false,
+    "createdAt": "2026-11-18",
+    "draft": true,
+    "description": "A carefully strung digital tasbih counter from our Islamic collection for prayer and japa. Made in wood & seed with a focus on calm proportions and everyday durability. Suitable for shop. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Islamic tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Keep dry and away from perfume and chemicals. Store in a clean pouch and handle with clean hands."
+  },
+  {
+    "id": "prod-281",
+    "slug": "premium-attar",
+    "name": "Premium Attar",
+    "tradition": "ISLAMIC",
+    "category": "Incense & Fragrance",
+    "categorySlug": "incense",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Fragrance & Wax",
+    "tabGroup": "spiritual",
+    "pricePaise": 149900,
+    "compareAtPaise": 189900,
+    "rating": 4.4,
+    "reviewCount": 7,
+    "images": [
+      {
+        "url": "/images/products/premium-attar.webp",
+        "alt": "Premium Attar — incense & fragrance in fragrance & wax"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "Gentle premium attar to create a calm atmosphere.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-10",
+    "draft": true,
+    "description": "Gentle premium attar to create a calm atmosphere. Made in fragrance & wax with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Islamic tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Never leave burning items unattended. Use a heat-safe holder and keep away from children, pets and curtains."
+  },
+  {
+    "id": "prod-282",
+    "slug": "islamic-greeting-cards",
+    "name": "Islamic Greeting Cards",
+    "tradition": "ISLAMIC",
+    "category": "Spiritual Books",
+    "categorySlug": "books",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Paper & Linen",
+    "tabGroup": "spiritual",
+    "pricePaise": 29900,
+    "compareAtPaise": 39900,
+    "rating": 4.5,
+    "reviewCount": 44,
+    "images": [
+      {
+        "url": "/images/products/islamic-greeting-cards.webp",
+        "alt": "Islamic Greeting Cards — spiritual books in paper & linen"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A beautifully printed deck of islamic greeting cards for daily reflection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-11-05",
+    "draft": true,
+    "description": "A beautifully printed deck of islamic greeting cards for daily reflection. Made in paper & linen with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Islamic tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Keep it where you will see it every day, such as a bedside table, study desk or work desk.",
+    "careGuide": "Store in the box provided and keep dry. Wipe gently with a dry cloth."
+  },
+  {
+    "id": "prod-283",
+    "slug": "islamic-calligraphy-frame",
+    "name": "Islamic Calligraphy Frame",
+    "tradition": "ISLAMIC",
+    "category": "Wall Art & Home Decor",
+    "categorySlug": "wall-art",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home",
+      "living-room"
+    ],
+    "material": "Mixed Media",
+    "tabGroup": "spiritual",
+    "pricePaise": 179900,
+    "compareAtPaise": 229900,
+    "rating": 4.6,
+    "reviewCount": 24,
+    "images": [
+      {
+        "url": "/images/products/islamic-calligraphy-frame.webp",
+        "alt": "Islamic Calligraphy Frame — wall art & home decor in mixed media"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A finely finished islamic calligraphy frame from our Islamic collection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-01",
+    "draft": true,
+    "description": "A finely finished islamic calligraphy frame from our Islamic collection. Made in mixed media with a focus on calm proportions and everyday durability. Suitable for home, living room. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Islamic tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Dust gently with a soft dry cotton cloth. For brass and copper, polish occasionally with a mild natural cleaner (lemon and salt) and dry completely."
+  },
+  {
+    "id": "prod-300",
+    "slug": "bodhi-seed-mala",
+    "name": "Bodhi Seed Mala",
+    "tradition": "BUDDHIST",
+    "category": "Rudraksha & Malas",
+    "categorySlug": "rudraksha-malas",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Wood & Seed",
+    "tabGroup": "spiritual",
+    "pricePaise": 79900,
+    "compareAtPaise": 99900,
+    "rating": 4.5,
+    "reviewCount": 26,
+    "images": [
+      {
+        "url": "/images/products/bodhi-seed-mala.webp",
+        "alt": "Bodhi Seed Mala — rudraksha & malas in wood & seed"
+      }
+    ],
+    "badges": [
+      "Artisan Made"
+    ],
+    "shortDesc": "A carefully strung bodhi seed mala from our Buddhist collection for prayer and japa.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-11-18",
+    "draft": true,
+    "description": "A carefully strung bodhi seed mala from our Buddhist collection for prayer and japa. Made in wood & seed with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Buddhist tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Keep dry and away from perfume and chemicals. Store in a clean pouch and handle with clean hands."
+  },
+  {
+    "id": "prod-302",
+    "slug": "prayer-wheel",
+    "name": "Prayer Wheel",
+    "tradition": "BUDDHIST",
+    "category": "Meditation Accessories",
+    "categorySlug": "meditation",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Mixed Media",
+    "tabGroup": "spiritual",
+    "pricePaise": 149900,
+    "compareAtPaise": 189900,
+    "rating": 4.7,
+    "reviewCount": 43,
+    "images": [
+      {
+        "url": "/images/products/prayer-wheel.webp",
+        "alt": "Prayer Wheel — meditation accessories in mixed media"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A finely finished prayer wheel from our Buddhist collection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-11-05",
+    "draft": true,
+    "description": "A finely finished prayer wheel from our Buddhist collection. Made in mixed media with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Buddhist tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Dust gently with a soft dry cotton cloth. For brass and copper, polish occasionally with a mild natural cleaner (lemon and salt) and dry completely."
+  },
+  {
+    "id": "prod-303",
+    "slug": "tibetan-prayer-flags",
+    "name": "Tibetan Prayer Flags",
+    "tradition": "BUDDHIST",
+    "category": "Wall Art & Home Decor",
+    "categorySlug": "wall-art",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Cotton & Fabric",
+    "tabGroup": "spiritual",
+    "pricePaise": 39900,
+    "compareAtPaise": 49900,
+    "rating": 4.8,
+    "reviewCount": 23,
+    "images": [
+      {
+        "url": "/images/products/tibetan-prayer-flags.webp",
+        "alt": "Tibetan Prayer Flags — wall art & home decor in cotton & fabric"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A comfortable, well-made tibetan prayer flags from our Buddhist collection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-01",
+    "draft": true,
+    "description": "A comfortable, well-made tibetan prayer flags from our Buddhist collection. Made in cotton & fabric with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Buddhist tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Shake out or spot-clean gently. Air dry in the shade; do not bleach."
+  },
+  {
+    "id": "prod-304",
+    "slug": "tibetan-incense",
+    "name": "Tibetan Incense",
+    "tradition": "BUDDHIST",
+    "category": "Incense & Fragrance",
+    "categorySlug": "incense",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Fragrance & Wax",
+    "tabGroup": "spiritual",
+    "pricePaise": 49900,
+    "compareAtPaise": 69900,
+    "rating": 4.9,
+    "reviewCount": 60,
+    "images": [
+      {
+        "url": "/images/products/tibetan-incense.webp",
+        "alt": "Tibetan Incense — incense & fragrance in fragrance & wax"
+      }
+    ],
+    "badges": [
+      "New"
+    ],
+    "shortDesc": "Gentle tibetan incense to create a calm atmosphere.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-10-20",
+    "draft": true,
+    "description": "Gentle tibetan incense to create a calm atmosphere. Made in fragrance & wax with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Buddhist tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Never leave burning items unattended. Use a heat-safe holder and keep away from children, pets and curtains."
+  },
+  {
+    "id": "prod-305",
+    "slug": "mantra-cards",
+    "name": "Mantra Cards",
+    "tradition": "BUDDHIST",
+    "category": "Spiritual Books",
+    "categorySlug": "books",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Paper & Linen",
+    "tabGroup": "spiritual",
+    "pricePaise": 29900,
+    "compareAtPaise": 39900,
+    "rating": 4.4,
+    "reviewCount": 40,
+    "images": [
+      {
+        "url": "/images/products/mantra-cards.webp",
+        "alt": "Mantra Cards — spiritual books in paper & linen"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A beautifully printed deck of mantra cards for daily reflection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-11-18",
+    "draft": true,
+    "description": "A beautifully printed deck of mantra cards for daily reflection. Made in paper & linen with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Buddhist tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Keep it where you will see it every day, such as a bedside table, study desk or work desk.",
+    "careGuide": "Store in the box provided and keep dry. Wipe gently with a dry cloth."
+  },
+  {
+    "id": "prod-306",
+    "slug": "buddha-statue",
+    "name": "Buddha Statue",
+    "tradition": "BUDDHIST",
+    "category": "Idols & Statues",
+    "categorySlug": "idols",
+    "goals": [
+      "peace",
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Mixed Media",
+    "tabGroup": "spiritual",
+    "pricePaise": 249900,
+    "compareAtPaise": 319900,
+    "rating": 4.5,
+    "reviewCount": 20,
+    "images": [
+      {
+        "url": "/images/products/buddha-statue.webp",
+        "alt": "Buddha Statue — idols & statues in mixed media"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A finely finished buddha statue from our Buddhist collection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-10",
+    "draft": true,
+    "description": "A finely finished buddha statue from our Buddhist collection. Made in mixed media with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Buddhist tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Dust gently with a soft dry cotton cloth. For brass and copper, polish occasionally with a mild natural cleaner (lemon and salt) and dry completely."
+  },
+  {
+    "id": "prod-320",
+    "slug": "rosary",
+    "name": "Rosary",
+    "tradition": "CHRISTIAN",
+    "category": "Rudraksha & Malas",
+    "categorySlug": "rudraksha-malas",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Wood & Seed",
+    "tabGroup": "spiritual",
+    "pricePaise": 49900,
+    "compareAtPaise": 69900,
+    "rating": 4.7,
+    "reviewCount": 25,
+    "images": [
+      {
+        "url": "/images/products/rosary.webp",
+        "alt": "Rosary — rudraksha & malas in wood & seed"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A carefully strung rosary from our Christian collection for prayer and japa.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-11-18",
+    "draft": true,
+    "description": "A carefully strung rosary from our Christian collection for prayer and japa. Made in wood & seed with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Christian tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Keep dry and away from perfume and chemicals. Store in a clean pouch and handle with clean hands."
+  },
+  {
+    "id": "prod-321",
+    "slug": "wooden-cross",
+    "name": "Wooden Cross",
+    "tradition": "CHRISTIAN",
+    "category": "Prayer Accessories",
+    "categorySlug": "prayer-accessories",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Wood & Seed",
+    "tabGroup": "spiritual",
+    "pricePaise": 59900,
+    "compareAtPaise": 79900,
+    "rating": 4.8,
+    "reviewCount": 5,
+    "images": [
+      {
+        "url": "/images/products/wooden-cross.webp",
+        "alt": "Wooden Cross — prayer accessories in wood & seed"
+      }
+    ],
+    "badges": [
+      "Artisan Made"
+    ],
+    "shortDesc": "A finely finished wooden cross from our Christian collection.",
+    "inStock": false,
+    "isBestseller": false,
+    "createdAt": "2026-12-10",
+    "draft": true,
+    "description": "A finely finished wooden cross from our Christian collection. Made in wood & seed with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Christian tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "E",
+    "placementGuide": "Traditionally placed in the East zone of your home, on a clean, elevated surface.",
+    "careGuide": "Dust gently with a soft dry cotton cloth. For brass and copper, polish occasionally with a mild natural cleaner (lemon and salt) and dry completely."
+  },
+  {
+    "id": "prod-322",
+    "slug": "prayer-journal-christian",
+    "name": "Prayer Journal (Christian)",
+    "tradition": "CHRISTIAN",
+    "category": "Spiritual Books",
+    "categorySlug": "books",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Paper & Linen",
+    "tabGroup": "spiritual",
+    "pricePaise": 49900,
+    "compareAtPaise": 69900,
+    "rating": 4.9,
+    "reviewCount": 42,
+    "images": [
+      {
+        "url": "/images/products/prayer-journal-christian.webp",
+        "alt": "Prayer Journal (Christian) — spiritual books in paper & linen"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A thoughtfully designed prayer journal (christian) for daily reflection from our Christian collection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-11-05",
+    "draft": true,
+    "description": "A thoughtfully designed prayer journal (christian) for daily reflection from our Christian collection. Made in paper & linen with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Christian tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Keep it where you will see it every day, such as a bedside table, study desk or work desk.",
+    "careGuide": "Keep away from moisture and direct sunlight. Store flat when not in use."
+  },
+  {
+    "id": "prod-324",
+    "slug": "devotional-candle",
+    "name": "Devotional Candle",
+    "tradition": "UNIVERSAL",
+    "category": "Incense & Fragrance",
+    "categorySlug": "incense",
+    "goals": [
+      "peace",
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Fragrance & Wax",
+    "tabGroup": "new",
+    "pricePaise": 49900,
+    "compareAtPaise": 69900,
+    "rating": 4.5,
+    "reviewCount": 59,
+    "images": [
+      {
+        "url": "/images/products/devotional-candle.webp",
+        "alt": "Devotional Candle — incense & fragrance in fragrance & wax"
+      }
+    ],
+    "badges": [
+      "New"
+    ],
+    "shortDesc": "Gentle devotional candle to create a calm atmosphere.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-10-20",
+    "draft": true,
+    "description": "Gentle devotional candle to create a calm atmosphere. Made in fragrance & wax with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Gentle fragrance helps mark a moment of calm at the start or end of the day.",
+    "placementDirection": "SE",
+    "placementGuide": "Traditionally placed in the South-East zone of your home, on a clean, elevated surface.",
+    "careGuide": "Never leave burning items unattended. Use a heat-safe holder and keep away from children, pets and curtains."
+  },
+  {
+    "id": "prod-325",
+    "slug": "cross-pendant",
+    "name": "Cross Pendant",
+    "tradition": "CHRISTIAN",
+    "category": "Spiritual Jewellery",
+    "categorySlug": "jewellery",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Mixed Media",
+    "tabGroup": "crystals",
+    "pricePaise": 129900,
+    "compareAtPaise": 169900,
+    "rating": 4.6,
+    "reviewCount": 39,
+    "images": [
+      {
+        "url": "/images/products/cross-pendant.webp",
+        "alt": "Cross Pendant — spiritual jewellery in mixed media"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A cross pendant to wear as a quiet daily reminder of your intention.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-11-18",
+    "draft": true,
+    "description": "A cross pendant to wear as a quiet daily reminder of your intention. Made in mixed media with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Christian tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Wear daily or keep it with you during your practice.",
+    "careGuide": "Remove before bathing, swimming or exercise. Avoid perfume and chemicals; store separately in a soft pouch."
+  },
+  {
+    "id": "prod-327",
+    "slug": "nativity-decor",
+    "name": "Nativity Decor",
+    "tradition": "CHRISTIAN",
+    "category": "Idols & Statues",
+    "categorySlug": "idols",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Mixed Media",
+    "tabGroup": "spiritual",
+    "pricePaise": 249900,
+    "compareAtPaise": 319900,
+    "rating": 4.8,
+    "reviewCount": 56,
+    "images": [
+      {
+        "url": "/images/products/nativity-decor.webp",
+        "alt": "Nativity Decor — idols & statues in mixed media"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A finely finished nativity decor from our Christian collection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-11-05",
+    "draft": true,
+    "description": "A finely finished nativity decor from our Christian collection. Made in mixed media with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Christian tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Dust gently with a soft dry cotton cloth. For brass and copper, polish occasionally with a mild natural cleaner (lemon and salt) and dry completely."
+  },
+  {
+    "id": "prod-328",
+    "slug": "christmas-candle",
+    "name": "Christmas Candle",
+    "tradition": "CHRISTIAN",
+    "category": "Incense & Fragrance",
+    "categorySlug": "incense",
+    "goals": [
+      "peace",
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Fragrance & Wax",
+    "tabGroup": "spiritual",
+    "pricePaise": 49900,
+    "compareAtPaise": 69900,
+    "rating": 4.9,
+    "reviewCount": 36,
+    "images": [
+      {
+        "url": "/images/products/christmas-candle.webp",
+        "alt": "Christmas Candle — incense & fragrance in fragrance & wax"
+      }
+    ],
+    "badges": [
+      "Artisan Made"
+    ],
+    "shortDesc": "Gentle christmas candle to create a calm atmosphere.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-01",
+    "draft": true,
+    "description": "Gentle christmas candle to create a calm atmosphere. Made in fragrance & wax with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Christian tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "SE",
+    "placementGuide": "Traditionally placed in the South-East zone of your home, on a clean, elevated surface.",
+    "careGuide": "Never leave burning items unattended. Use a heat-safe holder and keep away from children, pets and curtains."
+  },
+  {
+    "id": "prod-331",
+    "slug": "mezuzah-case",
+    "name": "Mezuzah Case",
+    "tradition": "JEWISH",
+    "category": "Prayer Accessories",
+    "categorySlug": "prayer-accessories",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home",
+      "entrance"
+    ],
+    "material": "Mixed Media",
+    "tabGroup": "spiritual",
+    "pricePaise": 129900,
+    "compareAtPaise": 169900,
+    "rating": 4.6,
+    "reviewCount": 33,
+    "images": [
+      {
+        "url": "/images/products/mezuzah-case.webp",
+        "alt": "Mezuzah Case — prayer accessories in mixed media"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A finely finished mezuzah case from our Jewish collection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-10",
+    "draft": true,
+    "description": "A finely finished mezuzah case from our Jewish collection. Made in mixed media with a focus on calm proportions and everyday durability. Suitable for home, entrance. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Jewish tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Dust gently with a soft dry cotton cloth. For brass and copper, polish occasionally with a mild natural cleaner (lemon and salt) and dry completely."
+  },
+  {
+    "id": "prod-332",
+    "slug": "holiday-learning-cards",
+    "name": "Holiday Learning Cards",
+    "tradition": "JEWISH",
+    "category": "Spiritual Books",
+    "categorySlug": "books",
+    "goals": [
+      "student-focus",
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Paper & Linen",
+    "tabGroup": "spiritual",
+    "pricePaise": 29900,
+    "compareAtPaise": 39900,
+    "rating": 4.7,
+    "reviewCount": 13,
+    "images": [
+      {
+        "url": "/images/products/holiday-learning-cards.webp",
+        "alt": "Holiday Learning Cards — spiritual books in paper & linen"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A beautifully printed deck of holiday learning cards for daily reflection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-11-05",
+    "draft": true,
+    "description": "A beautifully printed deck of holiday learning cards for daily reflection. Made in paper & linen with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Jewish tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Keep it where you will see it every day, such as a bedside table, study desk or work desk.",
+    "careGuide": "Store in the box provided and keep dry. Wipe gently with a dry cloth."
+  },
+  {
+    "id": "prod-334",
+    "slug": "blue-glass-bracelet",
+    "name": "Blue Glass Bracelet",
+    "tradition": "GLOBAL_CULTURAL",
+    "category": "Spiritual Jewellery",
+    "categorySlug": "jewellery",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Glass & Ceramic",
+    "tabGroup": "crystals",
+    "pricePaise": 79900,
+    "compareAtPaise": 99900,
+    "rating": 4.9,
+    "reviewCount": 30,
+    "images": [
+      {
+        "url": "/images/products/blue-glass-bracelet.webp",
+        "alt": "Blue Glass Bracelet — spiritual jewellery in glass & ceramic"
+      }
+    ],
+    "badges": [
+      "New"
+    ],
+    "shortDesc": "A blue glass bracelet to wear as a quiet daily reminder of your intention.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-10-20",
+    "draft": true,
+    "description": "A blue glass bracelet to wear as a quiet daily reminder of your intention. Made in glass & ceramic with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Global Cultural tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Wear daily or keep it with you during your practice.",
+    "careGuide": "Remove before bathing, swimming or exercise. Avoid perfume and chemicals; store separately in a soft pouch."
+  },
+  {
+    "id": "prod-336",
+    "slug": "cultural-meaning-card",
+    "name": "Cultural Meaning Card",
+    "tradition": "GLOBAL_CULTURAL",
+    "category": "Spiritual Books",
+    "categorySlug": "books",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Paper & Linen",
+    "tabGroup": "spiritual",
+    "pricePaise": 9900,
+    "compareAtPaise": 19900,
+    "rating": 4.5,
+    "reviewCount": 47,
+    "images": [
+      {
+        "url": "/images/products/cultural-meaning-card.webp",
+        "alt": "Cultural Meaning Card — spiritual books in paper & linen"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A beautifully printed deck of cultural meaning card for daily reflection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-12-10",
+    "draft": true,
+    "description": "A beautifully printed deck of cultural meaning card for daily reflection. Made in paper & linen with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Global Cultural tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Keep it where you will see it every day, such as a bedside table, study desk or work desk.",
+    "careGuide": "Store in the box provided and keep dry. Wipe gently with a dry cloth."
+  },
+  {
+    "id": "prod-337",
+    "slug": "maneki-neko-figurine",
+    "name": "Maneki Neko Figurine",
+    "tradition": "GLOBAL_CULTURAL",
+    "category": "Idols & Statues",
+    "categorySlug": "idols",
+    "goals": [
+      "spiritual-growth"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Glass & Ceramic",
+    "tabGroup": "spiritual",
+    "pricePaise": 99900,
+    "compareAtPaise": 129900,
+    "rating": 4.6,
+    "reviewCount": 27,
+    "images": [
+      {
+        "url": "/images/products/maneki-neko-figurine.webp",
+        "alt": "Maneki Neko Figurine — idols & statues in glass & ceramic"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A finely finished maneki neko figurine from our Global Cultural collection.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-11-05",
+    "draft": true,
+    "description": "A finely finished maneki neko figurine from our Global Cultural collection. Made in glass & ceramic with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "Part of the Global Cultural tradition, this item is offered with respect for its cultural and devotional meaning. Please use it in keeping with your own practice and guidance from your community.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Dust gently with a soft dry cotton cloth. For brass and copper, polish occasionally with a mild natural cleaner (lemon and salt) and dry completely."
+  },
+  {
+    "id": "prod-385",
+    "slug": "personalized-keepsake",
+    "name": "Personalized Keepsake",
+    "tradition": "UNIVERSAL",
+    "category": "Wall Art & Home Decor",
+    "categorySlug": "wall-art",
+    "goals": [
+      "love"
+    ],
+    "spaces": [
+      "home"
+    ],
+    "material": "Mixed Media",
+    "tabGroup": "new",
+    "pricePaise": 79900,
+    "compareAtPaise": 99900,
+    "rating": 4.6,
+    "reviewCount": 36,
+    "images": [
+      {
+        "url": "/images/products/personalized-keepsake.webp",
+        "alt": "Personalized Keepsake — wall art & home decor in mixed media"
+      }
+    ],
+    "badges": [],
+    "shortDesc": "A finely finished personalized keepsake.",
+    "inStock": true,
+    "isBestseller": false,
+    "createdAt": "2026-11-18",
+    "draft": true,
+    "description": "A finely finished personalized keepsake. Made in mixed media with a focus on calm proportions and everyday durability. Suitable for home. Product photos are illustrative; final finish may vary slightly as many pieces are handmade.",
+    "meaning": "A secular, thoughtfully designed piece that brings order, calm or warmth to your space.",
+    "placementDirection": "ANY",
+    "placementGuide": "Place in a clean, uncluttered and respectful spot in your home or workspace.",
+    "careGuide": "Dust gently with a soft dry cotton cloth. For brass and copper, polish occasionally with a mild natural cleaner (lemon and salt) and dry completely."
+  }
+]

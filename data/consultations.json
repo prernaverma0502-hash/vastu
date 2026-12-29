@@ -1,0 +1,87 @@
+{
+  "services": [
+    {
+      "slug": "home-vastu",
+      "name": "Home Vastu Consultation",
+      "durationMin": 45,
+      "pricePaise": 299900,
+      "mode": "ONLINE",
+      "shortDesc": "Floor-plan review and non-structural harmony recommendations for apartments and independent homes.",
+      "whatYouGet": [
+        "45-minute 1-on-1 video call",
+        "Zone-by-zone floor plan markup",
+        "Written PDF summary within 24 hours",
+        "7-day follow-up Q&A"
+      ]
+    },
+    {
+      "slug": "office-vastu",
+      "name": "Office & Commercial Vastu",
+      "durationMin": 60,
+      "pricePaise": 499900,
+      "mode": "ONLINE / ONSITE",
+      "shortDesc": "Desk orientation, reception layout, and calm workflow guidance for studios, offices, and shops.",
+      "whatYouGet": [
+        "60-minute specialist session",
+        "Seating & entrance flow review",
+        "Team & leadership zone notes",
+        "Custom placement checklist"
+      ]
+    },
+    {
+      "slug": "feng-shui",
+      "name": "Feng Shui Space Balance",
+      "durationMin": 45,
+      "pricePaise": 349900,
+      "mode": "ONLINE",
+      "shortDesc": "Bagua map alignment and five-element balance tailored to your home or studio.",
+      "whatYouGet": [
+        "45-minute Bagua consultation",
+        "Five-element colour & material guide",
+        "Room-by-room placement notes"
+      ]
+    },
+    {
+      "slug": "numerology",
+      "name": "Numerology & Personal Timing",
+      "durationMin": 30,
+      "pricePaise": 199900,
+      "mode": "ONLINE",
+      "shortDesc": "Thoughtful name, date, and personal intention reflection session.",
+      "whatYouGet": [
+        "30-minute personal reading",
+        "Annual cycle overview",
+        "Downloadable summary sheet"
+      ]
+    }
+  ],
+  "consultants": [
+    {
+      "id": "con-1",
+      "name": "Acharya Vikramaditya",
+      "role": "Senior Vastu Specialist",
+      "expertise": ["home-vastu", "office-vastu"],
+      "languages": ["English", "Hindi"],
+      "experience": "14 years",
+      "rating": 4.9
+    },
+    {
+      "id": "con-2",
+      "name": "Mei Lin Tan",
+      "role": "Feng Shui Practitioner",
+      "expertise": ["feng-shui", "office-vastu"],
+      "languages": ["English", "Mandarin"],
+      "experience": "11 years",
+      "rating": 4.9
+    },
+    {
+      "id": "con-3",
+      "name": "Meenakshi Iyer",
+      "role": "Vastu & Numerology Advisor",
+      "expertise": ["home-vastu", "numerology"],
+      "languages": ["English", "Tamil", "Hindi"],
+      "experience": "9 years",
+      "rating": 4.8
+    }
+  ]
+}

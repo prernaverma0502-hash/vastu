@@ -1,0 +1,616 @@
+{
+  "draft": true,
+  "disclaimer": "Vastu and Feng Shui suggestions on this site are traditional, symbolic and non-structural. They are not a substitute for architectural, structural, medical or financial advice, and results are not guaranteed.",
+  "vastuHero": {
+    "eyebrow": "Vastu Shastra · Non-structural harmony",
+    "title": "Create Harmony in Your Home & Workspace",
+    "subtitle": "Simple, respectful Vastu guidance and handcrafted pieces for homes, offices, shops and factories. No demolition, just light, order and mindful placement.",
+    "image": "/images/hero/vastu.webp",
+    "imageAlt": "Calm, light-filled living room arranged with Vastu pieces"
+  },
+  "productTiles": [
+    {
+      "label": "Copper Pyramids",
+      "icon": "pyramid",
+      "href": "/search?q=pyramid"
+    },
+    {
+      "label": "Brass Tortoise",
+      "icon": "shell",
+      "href": "/search?q=tortoise"
+    },
+    {
+      "label": "Kamdhenu",
+      "icon": "milk",
+      "href": "/search?q=kamdhenu"
+    },
+    {
+      "label": "Seven Horses",
+      "icon": "horse",
+      "href": "/search?q=seven%20horses"
+    },
+    {
+      "label": "Sun Symbols",
+      "icon": "sun",
+      "href": "/search?q=sun"
+    },
+    {
+      "label": "Crystal Balls",
+      "icon": "gem",
+      "href": "/search?q=crystal%20ball"
+    },
+    {
+      "label": "Copper Helix",
+      "icon": "spiral",
+      "href": "/search?q=helix"
+    },
+    {
+      "label": "Five Elements",
+      "icon": "flame",
+      "href": "/search?q=element"
+    },
+    {
+      "label": "Water Fountains",
+      "icon": "droplets",
+      "href": "/search?q=fountain"
+    }
+  ],
+  "directions": [
+    {
+      "id": "N",
+      "name": "North",
+      "sanskrit": "Uttara",
+      "element": "Water",
+      "theme": "Wealth, new opportunities and career flow",
+      "tip": "Keep the North light, open and clutter-free. It is traditionally linked with Kubera and flow of opportunities, so it suits a tortoise, a wealth intention stone or a small water feature.",
+      "productSlugs": [
+        "brass-vastu-tortoise",
+        "brass-wealth-bowl",
+        "cash-counter-organizer",
+        "citrine-bracelet"
+      ]
+    },
+    {
+      "id": "NE",
+      "name": "North-East",
+      "sanskrit": "Ishanya",
+      "element": "Water",
+      "theme": "Clarity, prayer and meditation",
+      "tip": "Considered the most sacred zone. Keep it the cleanest, brightest corner of the home, which is ideal for a prayer space, meditation corner or a copper pyramid. Avoid heavy storage here.",
+      "productSlugs": [
+        "copper-vastu-pyramid",
+        "brass-kamdhenu-cow",
+        "shop-placement-guide"
+      ]
+    },
+    {
+      "id": "E",
+      "name": "East",
+      "sanskrit": "Purva",
+      "element": "Air",
+      "theme": "Health, social connections and new beginnings",
+      "tip": "The direction of the rising sun. Let morning light in, keep windows clean, and add fresh greenery or a brass sun symbol.",
+      "productSlugs": [
+        "lucky-bamboo",
+        "copper-vastu-pyramid",
+        "brass-vastu-tortoise"
+      ]
+    },
+    {
+      "id": "SE",
+      "name": "South-East",
+      "sanskrit": "Agneya",
+      "element": "Fire",
+      "theme": "Energy, warmth and the kitchen",
+      "tip": "Traditionally the fire corner, ideal for the kitchen or electrical equipment. A brass diya or candle placed safely here is a common symbolic touch.",
+      "productSlugs": [
+        "brass-tea-light-diya",
+        "candle-fire-element",
+        "devotional-candle"
+      ]
+    },
+    {
+      "id": "S",
+      "name": "South",
+      "sanskrit": "Dakshina",
+      "element": "Fire",
+      "theme": "Recognition, confidence and stability",
+      "tip": "Heavier furniture and solid walls suit the South. Seven running horses art on the South wall is a popular symbol of progress and momentum.",
+      "productSlugs": [
+        "five-element-decor-set",
+        "copper-vastu-pyramid",
+        "brass-vastu-tortoise"
+      ]
+    },
+    {
+      "id": "SW",
+      "name": "South-West",
+      "sanskrit": "Nairutya",
+      "element": "Earth",
+      "theme": "Stability, relationships and the master bedroom",
+      "tip": "The most grounded zone, traditionally suited to the master bedroom and heavy storage. A pair of brass elephants or a rose quartz piece is often placed here for relationships.",
+      "productSlugs": [
+        "rose-quartz-sphere",
+        "copper-vastu-pyramid",
+        "brass-vastu-tortoise"
+      ]
+    },
+    {
+      "id": "W",
+      "name": "West",
+      "sanskrit": "Paschima",
+      "element": "Space",
+      "theme": "Gains, children and completion",
+      "tip": "A good zone for the dining area, study or children's room. Metal décor and a crystal ball are traditional West-zone accents.",
+      "productSlugs": [
+        "crystal-ball",
+        "copper-vastu-pyramid",
+        "brass-vastu-tortoise"
+      ]
+    },
+    {
+      "id": "NW",
+      "name": "North-West",
+      "sanskrit": "Vayavya",
+      "element": "Air",
+      "theme": "Support, movement and helpful people",
+      "tip": "Linked with air and movement, which makes it a good spot for a guest room or for things that should keep moving. Keep it well ventilated, with light, airy décor.",
+      "productSlugs": [
+        "copper-vastu-pyramid",
+        "brass-vastu-tortoise",
+        "amethyst-cluster-geode"
+      ]
+    }
+  ],
+  "vastuFeaturedPackageNumbers": [
+    1,
+    30
+  ],
+  "spaces": [
+    {
+      "slug": "home",
+      "name": "Home",
+      "title": "Home Vastu",
+      "intro": "Bring calm, light and order to your whole home with simple Vastu principles: a clean North-East, a welcoming entrance and balanced elements.",
+      "image": "/images/spaces/home.webp",
+      "dos": [
+        "Keep the North-East corner clean, bright and light",
+        "Let morning sunlight in from the East",
+        "Keep the main entrance well lit and clutter-free",
+        "Place heavy furniture towards the South and West",
+        "Fix leaking taps and broken items quickly",
+        "Use fresh plants and natural materials"
+      ],
+      "donts": [
+        "Don't store heavy items or junk in the North-East",
+        "Don't place mirrors facing the main door",
+        "Don't keep broken clocks or damaged idols",
+        "Don't block windows and natural light",
+        "Don't place a toilet or dustbin in the North-East",
+        "Don't let clutter collect under beds and sofas"
+      ],
+      "packageNumbers": [
+        1
+      ],
+      "faqs": [
+        {
+          "q": "Can I follow Vastu in a rented flat?",
+          "a": "Yes. Focus on non-structural changes such as cleaning, decluttering, furniture placement, lighting and symbolic pieces. Our Rental Home Harmony Package is designed for this."
+        },
+        {
+          "q": "Where should a home temple be placed?",
+          "a": "Traditionally in the North-East, East or North of the home, in a clean and quiet spot. Follow your family's own customs too."
+        }
+      ]
+    },
+    {
+      "slug": "office",
+      "name": "Office",
+      "title": "Office Vastu",
+      "intro": "Set up desks, cabins and reception areas for focus and smooth teamwork, from home offices to corporate floors.",
+      "image": "/images/spaces/office.webp",
+      "dos": [
+        "Sit facing North or East while working",
+        "Keep a solid wall behind your chair",
+        "Keep the desk clear and organised",
+        "Place the reception in the North-East or East",
+        "Use good, even lighting across work areas",
+        "Add living plants for freshness"
+      ],
+      "donts": [
+        "Don't sit with your back to the door",
+        "Don't place the desk directly under a beam",
+        "Don't let files and cables pile up",
+        "Don't keep dead or dried plants",
+        "Don't block the main entrance with storage",
+        "Don't use harsh, flickering lights"
+      ],
+      "packageNumbers": [
+        1,
+        30,
+        102
+      ],
+      "faqs": [
+        {
+          "q": "Which direction should I face at my desk?",
+          "a": "North or East is traditionally preferred. If that is not practical, make sure you have a solid wall behind you and a clear view of the door."
+        },
+        {
+          "q": "Do you offer office consultations?",
+          "a": "Yes. Our Office & Commercial Vastu consultation reviews your floor plan, seating and entrance flow online or onsite."
+        }
+      ]
+    },
+    {
+      "slug": "shop",
+      "name": "Shop & Business",
+      "title": "Shop & Business Vastu",
+      "intro": "Welcoming entrances, organised cash counters and smooth customer flow for retail shops, showrooms, restaurants and hotels.",
+      "image": "/images/spaces/shop.webp",
+      "dos": [
+        "Keep the shop entrance bright and inviting",
+        "Place the cash counter so the owner faces North or East",
+        "Keep the cash box in the North or facing North",
+        "Display best-selling items where customers see them first",
+        "Keep aisles clear for easy movement",
+        "Keep the shop front and signboard clean"
+      ],
+      "donts": [
+        "Don't let stock block the entrance",
+        "Don't keep broken shelves or fittings",
+        "Don't place the cash counter under a beam",
+        "Don't allow dark, poorly lit corners",
+        "Don't keep the counter cluttered with papers",
+        "Don't place a dustbin near the cash counter"
+      ],
+      "packageNumbers": [
+        30
+      ],
+      "faqs": [
+        {
+          "q": "Where should the cash counter be placed?",
+          "a": "Traditionally in the South-West of the shop, with the owner facing North or East and the cash box opening towards the North."
+        },
+        {
+          "q": "Is there a package for a new shop opening?",
+          "a": "Yes. The Shop Opening Package (Hindu version) and the Small Business Starter Package are popular choices."
+        }
+      ]
+    },
+    {
+      "slug": "factory",
+      "name": "Factory & Industrial",
+      "title": "Factory Vastu",
+      "intro": "Practical layout guidance for factories, warehouses and workshops: material flow, heavy machinery and safe, organised spaces.",
+      "image": "/images/spaces/factory.webp",
+      "dos": [
+        "Place heavy machinery in the South or West",
+        "Keep the North-East open and clean",
+        "Keep raw material storage in the South-West",
+        "Plan a clear, one-way flow from raw material to dispatch",
+        "Keep electrical panels and boilers in the South-East",
+        "Keep walkways marked and well lit"
+      ],
+      "donts": [
+        "Don't store scrap in the North-East",
+        "Don't block emergency exits",
+        "Don't place the main gate in a dark corner",
+        "Don't let waste pile up near the entrance",
+        "Don't ignore safety rules for symbolic changes",
+        "Don't overload one zone with heavy stock"
+      ],
+      "packageNumbers": [
+        1,
+        30,
+        102
+      ],
+      "faqs": [
+        {
+          "q": "Do Vastu changes replace safety regulations?",
+          "a": "No. Always follow factory safety, fire and building regulations first. Vastu suggestions here are only non-structural and symbolic."
+        },
+        {
+          "q": "Can you review a factory layout?",
+          "a": "Yes. Book an Office & Commercial Vastu consultation and upload your layout plan."
+        }
+      ]
+    },
+    {
+      "slug": "bedroom",
+      "name": "Bedroom",
+      "title": "Bedroom Vastu",
+      "intro": "A calm, restful bedroom with soft light, less clutter and a few meaningful pieces for relationships and sleep.",
+      "image": "/images/spaces/bedroom.webp",
+      "dos": [
+        "Place the master bedroom in the South-West if possible",
+        "Sleep with your head towards the South or East",
+        "Use soft, warm lighting in the evening",
+        "Keep the space under the bed clear",
+        "Choose calm, natural colours",
+        "Keep electronic devices to a minimum"
+      ],
+      "donts": [
+        "Don't place a mirror facing the bed",
+        "Don't sleep directly under a beam",
+        "Don't keep work files in the bedroom",
+        "Don't use harsh, bright overhead lights at night",
+        "Don't keep broken or unused items",
+        "Don't let laundry pile up"
+      ],
+      "packageNumbers": [
+        1,
+        30,
+        102
+      ],
+      "faqs": [
+        {
+          "q": "Which direction should the head face while sleeping?",
+          "a": "South or East is traditionally recommended. Many people also simply choose the position where they feel most rested."
+        },
+        {
+          "q": "Is rose quartz part of Vastu?",
+          "a": "Rose quartz is a universal crystal popular for relationships. It is not specific to Vastu, but many people like it in a couple's bedroom."
+        }
+      ]
+    },
+    {
+      "slug": "study",
+      "name": "Study Room",
+      "title": "Study Room Vastu",
+      "intro": "A focused, well-lit study corner with a clean desk and simple habits, for students of every age.",
+      "image": "/images/spaces/study.webp",
+      "dos": [
+        "Face East or North while studying",
+        "Use natural light from the side",
+        "Keep only today's books on the desk",
+        "Place bookshelves on the South or West wall",
+        "Use a planner and a visible timer",
+        "Keep the study area for study only"
+      ],
+      "donts": [
+        "Don't study with your back to a window or door",
+        "Don't keep the phone on the desk during study time",
+        "Don't let old papers pile up",
+        "Don't place the desk under a beam",
+        "Don't use dim or flickering lights",
+        "Don't eat at the study desk"
+      ],
+      "packageNumbers": [
+        1,
+        30,
+        102
+      ],
+      "faqs": [
+        {
+          "q": "Which direction is best for studying?",
+          "a": "East or North is traditionally preferred. A clutter-free desk and good light matter even more."
+        },
+        {
+          "q": "Is the Saraswati frame included in study packages?",
+          "a": "It is an option. You can choose the Saraswati Desk Frame (Hindu option) or a universal Motivational Desk Frame."
+        }
+      ]
+    },
+    {
+      "slug": "entrance",
+      "name": "Main Entrance",
+      "title": "Entrance Vastu",
+      "intro": "The main door welcomes light, guests and opportunities. Keep it bright, clean and meaningful.",
+      "image": "/images/spaces/entrance.webp",
+      "dos": [
+        "Keep the entrance well lit, especially in the evening",
+        "Keep a clean nameplate and doormat",
+        "Store shoes neatly inside a cabinet",
+        "Make sure the door opens fully and smoothly",
+        "Add a toran, sun symbol or auspicious sign of your tradition",
+        "Keep plants healthy near the door"
+      ],
+      "donts": [
+        "Don't keep dustbins near the main door",
+        "Don't place a mirror facing the door",
+        "Don't let shoes pile up outside",
+        "Don't allow creaking hinges or a broken bell",
+        "Don't block the path to the door",
+        "Don't keep dried or thorny plants at the entrance"
+      ],
+      "packageNumbers": [
+        1,
+        30,
+        102
+      ],
+      "faqs": [
+        {
+          "q": "What should I put at my main entrance?",
+          "a": "A brass sun hanging, a toran, a nazar symbol or an auspicious symbol of your own tradition are popular. Keep it simple and clean."
+        },
+        {
+          "q": "My entrance faces South. Is that bad?",
+          "a": "Not necessarily. Many homes have South-facing doors. A consultation can suggest simple, non-structural balancing ideas."
+        }
+      ]
+    },
+    {
+      "slug": "living-room",
+      "name": "Living Room",
+      "title": "Living Room Vastu",
+      "intro": "A welcoming living room for family and guests, with balanced elements and meaningful art.",
+      "image": "/images/spaces/living-room.webp",
+      "dos": [
+        "Seat the family facing North or East",
+        "Place heavy sofas along the South or West walls",
+        "Hang seven horses art on the South wall",
+        "Keep the centre of the room open",
+        "Add fresh plants in the East or North",
+        "Use warm, layered lighting"
+      ],
+      "donts": [
+        "Don't overcrowd the room with furniture",
+        "Don't hang images of violence or sadness",
+        "Don't keep the TV in the North-East",
+        "Don't let cables and remotes clutter surfaces",
+        "Don't block the centre with a heavy table",
+        "Don't keep dying flowers on display"
+      ],
+      "packageNumbers": [
+        1,
+        30,
+        102
+      ],
+      "faqs": [
+        {
+          "q": "Where should the seven horses painting go?",
+          "a": "Traditionally on the South wall of the living room, with the horses running towards the inside of the room."
+        },
+        {
+          "q": "Can I combine Vastu and modern interiors?",
+          "a": "Yes. Our pieces are designed to suit modern homes. Vastu here is about placement and balance, not a particular style."
+        }
+      ]
+    }
+  ],
+  "vastuFaqs": [
+    {
+      "q": "Do I need to break walls or rebuild to follow Vastu?",
+      "a": "No. Everything we suggest is non-structural: cleaning, decluttering, furniture placement, lighting, colours and symbolic pieces."
+    },
+    {
+      "q": "Is Vastu religious?",
+      "a": "Vastu Shastra comes from ancient Indian architectural tradition. Many people of all backgrounds use it as a guide to light, order and balance. Some symbolic pieces have Hindu meaning and are clearly labelled."
+    },
+    {
+      "q": "Can Vastu products guarantee results?",
+      "a": "No. Vastu items are symbolic and cultural. They can help create a calm, intentional space, but we never promise specific outcomes."
+    },
+    {
+      "q": "How do I find the directions in my home?",
+      "a": "Stand in the centre of your home with a compass or phone compass app. Our Vastu Compass and Direction Guide make this easy."
+    },
+    {
+      "q": "Should I book a consultation or buy a package?",
+      "a": "Packages are a great start for common needs. For a specific floor plan, a problem area or a new property, a consultation gives personal guidance."
+    }
+  ],
+  "fengShui": {
+    "hero": {
+      "eyebrow": "Feng Shui · The art of placement",
+      "title": "Balance Your Space with Feng Shui",
+      "subtitle": "Traditional Chinese principles of flow, balance and the five elements, translated into simple, practical ideas for modern homes and offices.",
+      "image": "/images/hero/feng-shui.webp",
+      "imageAlt": "Feng Shui inspired calm interior with bamboo and water feature"
+    },
+    "basicsIntro": "Feng Shui maps a space with the Bagua, a grid of nine life areas, and balances five elements: Wood, Fire, Earth, Metal and Water. Stand at the main door, look in, and place this grid over your room or home.",
+    "bagua": [
+      {
+        "area": "Wealth & Abundance",
+        "position": "Far left",
+        "element": "Wood",
+        "color": "Purple & green",
+        "tone": "#E8E1F0"
+      },
+      {
+        "area": "Fame & Reputation",
+        "position": "Far centre",
+        "element": "Fire",
+        "color": "Red & orange",
+        "tone": "#F6E0D8"
+      },
+      {
+        "area": "Love & Relationships",
+        "position": "Far right",
+        "element": "Earth",
+        "color": "Pink & soft earth tones",
+        "tone": "#F5E3E6"
+      },
+      {
+        "area": "Family & Health",
+        "position": "Middle left",
+        "element": "Wood",
+        "color": "Green",
+        "tone": "#E1ECE3"
+      },
+      {
+        "area": "Centre & Wellbeing",
+        "position": "Centre",
+        "element": "Earth",
+        "color": "Yellow & earth",
+        "tone": "#F3EBD3"
+      },
+      {
+        "area": "Creativity & Children",
+        "position": "Middle right",
+        "element": "Metal",
+        "color": "White & grey",
+        "tone": "#EEEFF0"
+      },
+      {
+        "area": "Knowledge & Self-growth",
+        "position": "Near left",
+        "element": "Earth",
+        "color": "Blue & green",
+        "tone": "#E0E8EF"
+      },
+      {
+        "area": "Career & Life Path",
+        "position": "Near centre (door)",
+        "element": "Water",
+        "color": "Black & dark blue",
+        "tone": "#DFE3EA"
+      },
+      {
+        "area": "Helpful People & Travel",
+        "position": "Near right",
+        "element": "Metal",
+        "color": "Grey & white",
+        "tone": "#ECECEC"
+      }
+    ],
+    "elements": [
+      {
+        "name": "Wood",
+        "meaning": "Growth and vitality",
+        "examples": "Plants, bamboo, wooden décor"
+      },
+      {
+        "name": "Fire",
+        "meaning": "Passion and recognition",
+        "examples": "Candles, warm lighting, red accents"
+      },
+      {
+        "name": "Earth",
+        "meaning": "Stability and nourishment",
+        "examples": "Ceramics, crystals, earthy tones"
+      },
+      {
+        "name": "Metal",
+        "meaning": "Clarity and precision",
+        "examples": "Brass, metal frames, white and grey"
+      },
+      {
+        "name": "Water",
+        "meaning": "Flow and abundance",
+        "examples": "Fountains, glass, mirrors, blue tones"
+      }
+    ],
+    "packageNumbers": [
+      47
+    ],
+    "faqs": [
+      {
+        "q": "What is the difference between Vastu and Feng Shui?",
+        "a": "Both are traditional systems of placement. Vastu comes from India and is based on compass directions, while Feng Shui comes from China and is often based on the Bagua and the main door. We keep their products clearly labelled."
+      },
+      {
+        "q": "Can I use Feng Shui and Vastu together?",
+        "a": "Many people use ideas from both. In our packages, we do not mix sacred or symbolic items from different traditions in one box, so each set stays true to its own meaning."
+      },
+      {
+        "q": "Is lucky bamboo only for Feng Shui?",
+        "a": "Lucky bamboo is a popular living plant used in Feng Shui and loved for décor everywhere, so we classify it as universal."
+      },
+      {
+        "q": "Where should a water fountain go?",
+        "a": "Traditionally in the North (career) or near the entrance, flowing towards the inside of the home. Avoid bedrooms."
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" fill="none">
+  <rect width="400" height="280" rx="12" fill="#F7E9E6"/>
+  <circle cx="200" cy="126" r="64" stroke="#D9A44A" stroke-width="1.5"/>
+  <circle cx="200" cy="126" r="44" stroke="#8A4D54" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <path d="M200 94C207 112 214 119 232 126C214 133 207 140 200 158C193 140 186 133 168 126C186 119 193 112 200 94Z" fill="#8A4D54"/>
+  <text x="200" y="232" text-anchor="middle" fill="#8A4D54" font-family="Georgia, serif" font-size="18">Sacred Traditions</text>
+</svg>

@@ -1,0 +1,334 @@
+[
+  {
+    "tradition": "HINDU",
+    "slug": "hindu",
+    "name": "Hindu",
+    "symbol": "ॐ",
+    "accentBg": "bg-[#FEF3C7]/60",
+    "accentBorder": "border-[#D97706]/30",
+    "accentText": "text-[#92400E]",
+    "tagline": "Idols, Rudraksha, Yantras & Puja",
+    "heroImage": {
+      "url": "/images/traditions/hindu.webp",
+      "alt": "Hindu sacred collection emblem"
+    },
+    "intro": "Curated brass murtis, certified Nepali Rudraksha malas, copper yantras, and traditional puja essentials crafted by Indian artisans. (Draft — for community review)",
+    "meaningAndUsage": [
+      "In Hindu home traditions, a dedicated puja space or altar serves as a quiet daily anchor for gratitude, prayer, and reflection. Brass diyas, bells, and sacred geometry yantras are placed with clean intention rather than clutter. (Draft — for community review)",
+      "Rudraksha beads are traditionally worn or used during japa meditation. Wipe brass and copper pieces gently with a dry cloth, and avoid placing sacred items directly on the floor."
+    ],
+    "festivals": [
+      {
+        "name": "Diwali & Dhanteras",
+        "note": "Brass diyas, lamps, and housewarming blessing gifts."
+      },
+      {
+        "name": "Navratri",
+        "note": "Incense, kalash accents, and daily devotional essentials."
+      },
+      {
+        "name": "Maha Shivaratri",
+        "note": "Nepali Rudraksha malas and meditation accessories."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are Hindu items ever mixed with other faiths in packages?",
+        "answer": "No. Our Hindu collection and packages only include Hindu (and compatible Vastu/Universal) items."
+      },
+      {
+        "question": "How should I care for brass idols and copper yantras?",
+        "answer": "Dust gently with a soft dry cotton cloth; avoid harsh chemical polishes."
+      }
+    ]
+  },
+  {
+    "tradition": "ISLAMIC",
+    "slug": "islamic",
+    "name": "Islamic",
+    "symbol": "☪",
+    "accentBg": "bg-[#D1FAE5]/60",
+    "accentBorder": "border-[#047857]/30",
+    "accentText": "text-[#065F46]",
+    "tagline": "Tasbih, Calligraphy & Prayer Mats",
+    "heroImage": {
+      "url": "/images/traditions/islamic.webp",
+      "alt": "Islamic heritage collection emblem"
+    },
+    "intro": "Handcrafted olive wood tasbihs, respectful Arabic calligraphy accents, and serene prayer essentials for daily dhikr and gifting. (Draft — for community review)",
+    "meaningAndUsage": [
+      "Daily remembrance (dhikr) and prayer are central to peaceful, grounded living. Natural olive wood and stone tasbihs are crafted for comfort and durability during quiet reflection. (Draft — for community review)",
+      "Calligraphy wall pieces and bakhoor/oudh fragrances are selected with care for clean, welcoming homes and Eid hospitality."
+    ],
+    "festivals": [
+      {
+        "name": "Ramadan",
+        "note": "99-bead tasbihs, evening lantern accents, and quiet reflection journals."
+      },
+      {
+        "name": "Eid al-Fitr & Eid al-Adha",
+        "note": "Thoughtfully boxed gift sets for family and hosts."
+      },
+      {
+        "name": "Housewarming (Dua)",
+        "note": "Respectful home decor and natural fragrance sets."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Islamic gift boxes contain any items from other traditions?",
+        "answer": "Never. Islamic collections only combine Islamic items with secular universal items like plain journals or incense."
+      },
+      {
+        "question": "What materials are used in your tasbihs?",
+        "answer": "Natural olive wood, semi-precious stones, and durable braided cord."
+      }
+    ]
+  },
+  {
+    "tradition": "JAIN",
+    "slug": "jain",
+    "name": "Jain",
+    "symbol": "☸",
+    "accentBg": "bg-[#FFEDD5]/60",
+    "accentBorder": "border-[#B45309]/30",
+    "accentText": "text-[#9A3412]",
+    "tagline": "Ahimsa Symbols & Sacred Texts",
+    "heroImage": {
+      "url": "/images/traditions/jain.webp",
+      "alt": "Jain Ahimsa heritage emblem"
+    },
+    "intro": "Mindful, cruelty-free pieces inspired by Ahimsa (non-violence), simplicity, and quiet daily samayik reflection. (Draft — for community review)",
+    "meaningAndUsage": [
+      "Jain spiritual practice emphasizes Ahimsa (compassion toward all living beings), Aparigraha (non-attachment), and daily introspection. (Draft — for community review)",
+      "Every item in this collection avoids animal-derived materials and focuses on clean, enduring natural wood, brass, and cotton paper."
+    ],
+    "festivals": [
+      {
+        "name": "Paryushan Parva",
+        "note": "Quiet reflection journals and meditation cushions."
+      },
+      {
+        "name": "Mahavir Jayanti",
+        "note": "Ahimsa symbols and thoughtful heritage gifts."
+      },
+      {
+        "name": "Diwali (Nirvana Day)",
+        "note": "Minimalist brass diyas and serene home accents."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are all items in the Jain collection cruelty-free?",
+        "answer": "Yes, we exclude leather, silk, and animal-derived materials from Jain-curated sets."
+      }
+    ]
+  },
+  {
+    "tradition": "SIKH",
+    "slug": "sikh",
+    "name": "Sikh",
+    "symbol": "☬",
+    "accentBg": "bg-[#DBEAFE]/60",
+    "accentBorder": "border-[#1D4ED8]/30",
+    "accentText": "text-[#1E40AF]",
+    "tagline": "Khanda Decor, Gutka & Rumala",
+    "heroImage": {
+      "url": "/images/traditions/sikh.webp",
+      "alt": "Sikh heritage collection emblem"
+    },
+    "intro": "Respectful Khanda home accents, cotton rumala covers, and serene pieces honouring Simran, Seva, and Chardikala. (Draft — for community review)",
+    "meaningAndUsage": [
+      "Sikh living centres on remembrance (Naam Simran), honest work, and selfless service (Seva). Home spaces are kept clean, dignified, and welcoming to all guests. (Draft — for community review)",
+      "Respectful decorative accents are crafted in solid brass and wood for elevated placement."
+    ],
+    "festivals": [
+      {
+        "name": "Gurpurab",
+        "note": "Respectful heritage gifts for family and elders."
+      },
+      {
+        "name": "Vaisakhi",
+        "note": "Spring celebration and community gifting sets."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How are Sikh heritage items packaged?",
+        "answer": "Each piece is wrapped cleanly in unbleached cotton or ivory tissue inside a keepsake box."
+      }
+    ]
+  },
+  {
+    "tradition": "BUDDHIST",
+    "slug": "buddhist",
+    "name": "Buddhist",
+    "symbol": "☸",
+    "accentBg": "bg-[#F3E8FF]/60",
+    "accentBorder": "border-[#9333EA]/30",
+    "accentText": "text-[#6B21A8]",
+    "tagline": "Singing Bowls, Malas & Flags",
+    "heroImage": {
+      "url": "/images/traditions/buddhist.webp",
+      "alt": "Buddhist and Tibetan mindfulness emblem"
+    },
+    "intro": "Hand-hammered Tibetan singing bowls, 108-bead meditation malas, and tranquil sanctuary accents for mindful stillness. (Draft — for community review)",
+    "meaningAndUsage": [
+      "Buddhist mindfulness practices use sound, breath, and tactile anchors—such as a singing bowl chime or wooden mala—to gently return attention to the present moment. (Draft — for community review)",
+      "Place singing bowls on their cushioned ring on a stable desk or quiet meditation corner."
+    ],
+    "festivals": [
+      {
+        "name": "Vesak (Buddha Purnima)",
+        "note": "Singing bowls, incense, and peaceful sanctuary sets."
+      },
+      {
+        "name": "Losar (Tibetan New Year)",
+        "note": "Prayer flags and mindful home renewal gifts."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are your Tibetan singing bowls hand-hammered?",
+        "answer": "Yes, our bowls are crafted by Himalayan artisans and come with a cushion and wooden mallet."
+      }
+    ]
+  },
+  {
+    "tradition": "CHRISTIAN",
+    "slug": "christian",
+    "name": "Christian",
+    "symbol": "✝",
+    "accentBg": "bg-[#E0E7FF]/60",
+    "accentBorder": "border-[#4338CA]/30",
+    "accentText": "text-[#3730A3]",
+    "tagline": "Crosses, Rosaries & Devotionals",
+    "heroImage": {
+      "url": "/images/traditions/christian.webp",
+      "alt": "Christian heritage collection emblem"
+    },
+    "intro": "Olive wood wall crosses, handcrafted rosaries, and quiet devotional journals designed for peaceful Christian homes. (Draft — for community review)",
+    "meaningAndUsage": [
+      "Christian home devotionals—whether an olive wood cross in a study or a rosary beside the bed—serve as quiet reminders of grace, hope, and daily prayer. (Draft — for community review)"
+    ],
+    "festivals": [
+      {
+        "name": "Christmas & Advent",
+        "note": "Thoughtful keepsake boxes and candlelight accents."
+      },
+      {
+        "name": "Easter & Baptisms",
+        "note": "Heirloom olive wood and brass devotional gifts."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I include a personalized blessing note in a gift box?",
+        "answer": "Yes, every package supports a printed gift message on ivory cardstock."
+      }
+    ]
+  },
+  {
+    "tradition": "JEWISH",
+    "slug": "jewish",
+    "name": "Jewish",
+    "symbol": "✡",
+    "accentBg": "bg-[#E0F2FE]/60",
+    "accentBorder": "border-[#0369A1]/30",
+    "accentText": "text-[#075985]",
+    "tagline": "Mezuzah, Menorah & Shabbat",
+    "heroImage": {
+      "url": "/images/traditions/jewish.webp",
+      "alt": "Jewish heritage collection emblem"
+    },
+    "intro": "Tasteful brass and wood Judaica accents, Shabbat candle holders, and housewarming pieces crafted with care. (Draft — for community review)",
+    "meaningAndUsage": [
+      "Jewish home traditions celebrate rhythm, hospitality, and blessing—from welcoming Shabbat light on Friday evening to marking doorways with a mezuzah case. (Draft — for community review)"
+    ],
+    "festivals": [
+      {
+        "name": "Shabbat",
+        "note": "Brass candle holders and peaceful table accents."
+      },
+      {
+        "name": "Hanukkah & Rosh Hashanah",
+        "note": "Warm, celebratory home gifts."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are Jewish items kept separate from other religious items?",
+        "answer": "Yes, strictly. Our packages never mix items from different sacred traditions."
+      }
+    ]
+  },
+  {
+    "tradition": "CHINESE",
+    "slug": "chinese",
+    "name": "Chinese",
+    "symbol": "☯",
+    "accentBg": "bg-[#FFE4E6]/60",
+    "accentBorder": "border-[#BE123C]/30",
+    "accentText": "text-[#9F1239]",
+    "tagline": "Feng Shui, Bagua & Harmony",
+    "heroImage": {
+      "url": "/images/traditions/chinese.webp",
+      "alt": "Chinese Feng Shui heritage emblem"
+    },
+    "intro": "Traditional rosewood Bagua accents, five-element harmony pieces, and Feng Shui decor for balanced living and workspaces. (Draft — for community review)",
+    "meaningAndUsage": [
+      "Chinese Feng Shui emphasizes natural flow (Qi), five-element balance (wood, fire, earth, metal, water), and uncluttered thresholds. (Draft — for community review)",
+      "Chinese heritage items may be paired cleanly with Feng Shui decor and universal natural crystals."
+    ],
+    "festivals": [
+      {
+        "name": "Lunar New Year",
+        "note": "Threshold accents and prosperity-themed gift sets."
+      },
+      {
+        "name": "Mid-Autumn Festival",
+        "note": "Family harmony and warm home decor."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can Chinese and Feng Shui items be combined?",
+        "answer": "Yes! Chinese and Feng Shui items are an explicitly allowed pairing alongside universal items."
+      }
+    ]
+  },
+  {
+    "tradition": "GLOBAL_CULTURAL",
+    "slug": "global",
+    "name": "Global Cultural",
+    "symbol": "✦",
+    "accentBg": "bg-[#CCFBF1]/60",
+    "accentBorder": "border-[#0F766E]/30",
+    "accentText": "text-[#115E59]",
+    "tagline": "Universal Symbols & Mindfulness",
+    "heroImage": {
+      "url": "/images/traditions/global.webp",
+      "alt": "Global cultural harmony emblem"
+    },
+    "intro": "Timeless universal symbols—such as the Tree of Life—crafted in brass and natural wood for multicultural and secular homes. (Draft — for community review)",
+    "meaningAndUsage": [
+      "Designed for diverse households, modern studios, and inclusive gifting, Global Cultural pieces celebrate shared human themes of rootedness, gratitude, and renewal. (Draft — for community review)"
+    ],
+    "festivals": [
+      {
+        "name": "Seasonal Equinoxes",
+        "note": "Home refresh and mindful intention sets."
+      },
+      {
+        "name": "Housewarming & Milestones",
+        "note": "Inclusive gifts suitable for any belief."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are Global Cultural items suitable for corporate gifting?",
+        "answer": "Yes, they are among our most popular choices for diverse teams and international clients."
+      }
+    ]
+  }
+]

@@ -1,0 +1,1490 @@
+[
+  {
+    "id": "kr-1",
+    "goal": "wealth",
+    "tradition": "HINDU",
+    "role": "CORE",
+    "productId": "prod-189",
+    "priority": 1
+  },
+  {
+    "id": "kr-2",
+    "goal": "wealth",
+    "tradition": "HINDU",
+    "role": "CORE",
+    "productId": "prod-190",
+    "priority": 2
+  },
+  {
+    "id": "kr-3",
+    "goal": "wealth",
+    "tradition": "HINDU",
+    "role": "CORE",
+    "productId": "prod-2",
+    "priority": 3
+  },
+  {
+    "id": "kr-10",
+    "goal": "wealth",
+    "tradition": "ISLAMIC",
+    "role": "CORE",
+    "productId": "prod-283",
+    "priority": 2
+  },
+  {
+    "id": "kr-14",
+    "goal": "wealth",
+    "tradition": "JAIN",
+    "role": "SUPPORT",
+    "productId": "prod-247",
+    "priority": 1
+  },
+  {
+    "id": "kr-17",
+    "goal": "wealth",
+    "tradition": "JAIN",
+    "role": "CORE",
+    "productId": "prod-239",
+    "priority": 3
+  },
+  {
+    "id": "kr-19",
+    "goal": "wealth",
+    "tradition": "SIKH",
+    "role": "GUIDE",
+    "productId": "prod-263",
+    "priority": 2
+  },
+  {
+    "id": "kr-20",
+    "goal": "wealth",
+    "tradition": "SIKH",
+    "role": "SUPPORT",
+    "productId": "prod-261",
+    "priority": 1
+  },
+  {
+    "id": "kr-22",
+    "goal": "wealth",
+    "tradition": "SIKH",
+    "role": "SUPPORT",
+    "productId": "prod-260",
+    "priority": 3
+  },
+  {
+    "id": "kr-23",
+    "goal": "wealth",
+    "tradition": "SIKH",
+    "role": "CORE",
+    "productId": "prod-266",
+    "priority": 1
+  },
+  {
+    "id": "kr-26",
+    "goal": "wealth",
+    "tradition": "BUDDHIST",
+    "role": "GUIDE",
+    "productId": "prod-305",
+    "priority": 1
+  },
+  {
+    "id": "kr-29",
+    "goal": "wealth",
+    "tradition": "BUDDHIST",
+    "role": "CORE",
+    "productId": "prod-303",
+    "priority": 2
+  },
+  {
+    "id": "kr-30",
+    "goal": "wealth",
+    "tradition": "BUDDHIST",
+    "role": "SUPPORT",
+    "productId": "prod-304",
+    "priority": 1
+  },
+  {
+    "id": "kr-33",
+    "goal": "wealth",
+    "tradition": "CHRISTIAN",
+    "role": "CORE",
+    "productId": "prod-320",
+    "priority": 1
+  },
+  {
+    "id": "kr-34",
+    "goal": "wealth",
+    "tradition": "CHRISTIAN",
+    "role": "GUIDE",
+    "productId": "prod-322",
+    "priority": 2
+  },
+  {
+    "id": "kr-35",
+    "goal": "wealth",
+    "tradition": "CHRISTIAN",
+    "role": "SUPPORT",
+    "productId": "prod-328",
+    "priority": 1
+  },
+  {
+    "id": "kr-37",
+    "goal": "wealth",
+    "tradition": "CHRISTIAN",
+    "role": "SUPPORT",
+    "productId": "prod-325",
+    "priority": 2
+  },
+  {
+    "id": "kr-38",
+    "goal": "wealth",
+    "tradition": "CHRISTIAN",
+    "role": "CORE",
+    "productId": "prod-327",
+    "priority": 3
+  },
+  {
+    "id": "kr-39",
+    "goal": "wealth",
+    "tradition": "JEWISH",
+    "role": "GUIDE",
+    "productId": "prod-332",
+    "priority": 1
+  },
+  {
+    "id": "kr-40",
+    "goal": "wealth",
+    "tradition": "JEWISH",
+    "role": "SUPPORT",
+    "productId": "prod-331",
+    "priority": 1
+  },
+  {
+    "id": "kr-43",
+    "goal": "wealth",
+    "tradition": "GLOBAL_CULTURAL",
+    "role": "GUIDE",
+    "productId": "prod-336",
+    "priority": 1
+  },
+  {
+    "id": "kr-49",
+    "goal": "wealth",
+    "tradition": "GLOBAL_CULTURAL",
+    "role": "SUPPORT",
+    "productId": "prod-334",
+    "priority": 2
+  },
+  {
+    "id": "kr-51",
+    "goal": "wealth",
+    "tradition": "VASTU",
+    "role": "CORE",
+    "productId": "prod-1",
+    "priority": 2
+  },
+  {
+    "id": "kr-53",
+    "goal": "wealth",
+    "tradition": "FENG_SHUI",
+    "role": "CORE",
+    "productId": "prod-161",
+    "priority": 1
+  },
+  {
+    "id": "kr-58",
+    "goal": "wealth",
+    "tradition": "UNIVERSAL",
+    "role": "CORE",
+    "productId": "prod-118",
+    "priority": 1
+  },
+  {
+    "id": "kr-62",
+    "goal": "wealth",
+    "tradition": "UNIVERSAL",
+    "role": "CORE",
+    "productId": "prod-121",
+    "priority": 3
+  },
+  {
+    "id": "kr-65",
+    "goal": "business",
+    "tradition": "HINDU",
+    "role": "GUIDE",
+    "productId": "prod-192",
+    "priority": 2
+  },
+  {
+    "id": "kr-66",
+    "goal": "business",
+    "tradition": "HINDU",
+    "role": "SUPPORT",
+    "productId": "prod-191",
+    "priority": 2
+  },
+  {
+    "id": "kr-77",
+    "goal": "business",
+    "tradition": "ISLAMIC",
+    "role": "CORE",
+    "productId": "prod-283",
+    "priority": 2
+  },
+  {
+    "id": "kr-81",
+    "goal": "business",
+    "tradition": "JAIN",
+    "role": "SUPPORT",
+    "productId": "prod-247",
+    "priority": 1
+  },
+  {
+    "id": "kr-84",
+    "goal": "business",
+    "tradition": "JAIN",
+    "role": "CORE",
+    "productId": "prod-239",
+    "priority": 3
+  },
+  {
+    "id": "kr-86",
+    "goal": "business",
+    "tradition": "SIKH",
+    "role": "GUIDE",
+    "productId": "prod-263",
+    "priority": 2
+  },
+  {
+    "id": "kr-87",
+    "goal": "business",
+    "tradition": "SIKH",
+    "role": "SUPPORT",
+    "productId": "prod-261",
+    "priority": 1
+  },
+  {
+    "id": "kr-89",
+    "goal": "business",
+    "tradition": "SIKH",
+    "role": "SUPPORT",
+    "productId": "prod-260",
+    "priority": 3
+  },
+  {
+    "id": "kr-90",
+    "goal": "business",
+    "tradition": "SIKH",
+    "role": "CORE",
+    "productId": "prod-266",
+    "priority": 1
+  },
+  {
+    "id": "kr-93",
+    "goal": "business",
+    "tradition": "BUDDHIST",
+    "role": "GUIDE",
+    "productId": "prod-305",
+    "priority": 1
+  },
+  {
+    "id": "kr-96",
+    "goal": "business",
+    "tradition": "BUDDHIST",
+    "role": "CORE",
+    "productId": "prod-303",
+    "priority": 2
+  },
+  {
+    "id": "kr-97",
+    "goal": "business",
+    "tradition": "BUDDHIST",
+    "role": "SUPPORT",
+    "productId": "prod-304",
+    "priority": 1
+  },
+  {
+    "id": "kr-100",
+    "goal": "business",
+    "tradition": "CHRISTIAN",
+    "role": "CORE",
+    "productId": "prod-320",
+    "priority": 1
+  },
+  {
+    "id": "kr-101",
+    "goal": "business",
+    "tradition": "CHRISTIAN",
+    "role": "GUIDE",
+    "productId": "prod-322",
+    "priority": 2
+  },
+  {
+    "id": "kr-102",
+    "goal": "business",
+    "tradition": "CHRISTIAN",
+    "role": "SUPPORT",
+    "productId": "prod-328",
+    "priority": 1
+  },
+  {
+    "id": "kr-104",
+    "goal": "business",
+    "tradition": "CHRISTIAN",
+    "role": "SUPPORT",
+    "productId": "prod-325",
+    "priority": 2
+  },
+  {
+    "id": "kr-105",
+    "goal": "business",
+    "tradition": "CHRISTIAN",
+    "role": "CORE",
+    "productId": "prod-327",
+    "priority": 3
+  },
+  {
+    "id": "kr-106",
+    "goal": "business",
+    "tradition": "JEWISH",
+    "role": "GUIDE",
+    "productId": "prod-332",
+    "priority": 1
+  },
+  {
+    "id": "kr-107",
+    "goal": "business",
+    "tradition": "JEWISH",
+    "role": "SUPPORT",
+    "productId": "prod-331",
+    "priority": 1
+  },
+  {
+    "id": "kr-110",
+    "goal": "business",
+    "tradition": "GLOBAL_CULTURAL",
+    "role": "GUIDE",
+    "productId": "prod-336",
+    "priority": 1
+  },
+  {
+    "id": "kr-116",
+    "goal": "business",
+    "tradition": "GLOBAL_CULTURAL",
+    "role": "SUPPORT",
+    "productId": "prod-334",
+    "priority": 2
+  },
+  {
+    "id": "kr-118",
+    "goal": "business",
+    "tradition": "VASTU",
+    "role": "GUIDE",
+    "productId": "prod-122",
+    "priority": 2
+  },
+  {
+    "id": "kr-121",
+    "goal": "business",
+    "tradition": "VASTU",
+    "role": "CORE",
+    "productId": "prod-3",
+    "priority": 3
+  },
+  {
+    "id": "kr-122",
+    "goal": "business",
+    "tradition": "FENG_SHUI",
+    "role": "CORE",
+    "productId": "prod-161",
+    "priority": 1
+  },
+  {
+    "id": "kr-131",
+    "goal": "business",
+    "tradition": "UNIVERSAL",
+    "role": "CORE",
+    "productId": "prod-121",
+    "priority": 3
+  },
+  {
+    "id": "kr-135",
+    "goal": "love",
+    "tradition": "HINDU",
+    "role": "GUIDE",
+    "productId": "prod-192",
+    "priority": 2
+  },
+  {
+    "id": "kr-136",
+    "goal": "love",
+    "tradition": "HINDU",
+    "role": "SUPPORT",
+    "productId": "prod-191",
+    "priority": 2
+  },
+  {
+    "id": "kr-147",
+    "goal": "love",
+    "tradition": "ISLAMIC",
+    "role": "CORE",
+    "productId": "prod-283",
+    "priority": 2
+  },
+  {
+    "id": "kr-151",
+    "goal": "love",
+    "tradition": "JAIN",
+    "role": "SUPPORT",
+    "productId": "prod-247",
+    "priority": 1
+  },
+  {
+    "id": "kr-154",
+    "goal": "love",
+    "tradition": "JAIN",
+    "role": "CORE",
+    "productId": "prod-239",
+    "priority": 3
+  },
+  {
+    "id": "kr-156",
+    "goal": "love",
+    "tradition": "SIKH",
+    "role": "GUIDE",
+    "productId": "prod-263",
+    "priority": 2
+  },
+  {
+    "id": "kr-157",
+    "goal": "love",
+    "tradition": "SIKH",
+    "role": "SUPPORT",
+    "productId": "prod-261",
+    "priority": 1
+  },
+  {
+    "id": "kr-159",
+    "goal": "love",
+    "tradition": "SIKH",
+    "role": "SUPPORT",
+    "productId": "prod-260",
+    "priority": 3
+  },
+  {
+    "id": "kr-160",
+    "goal": "love",
+    "tradition": "SIKH",
+    "role": "CORE",
+    "productId": "prod-266",
+    "priority": 1
+  },
+  {
+    "id": "kr-163",
+    "goal": "love",
+    "tradition": "BUDDHIST",
+    "role": "GUIDE",
+    "productId": "prod-305",
+    "priority": 1
+  },
+  {
+    "id": "kr-166",
+    "goal": "love",
+    "tradition": "BUDDHIST",
+    "role": "CORE",
+    "productId": "prod-303",
+    "priority": 2
+  },
+  {
+    "id": "kr-167",
+    "goal": "love",
+    "tradition": "BUDDHIST",
+    "role": "SUPPORT",
+    "productId": "prod-304",
+    "priority": 1
+  },
+  {
+    "id": "kr-170",
+    "goal": "love",
+    "tradition": "CHRISTIAN",
+    "role": "CORE",
+    "productId": "prod-320",
+    "priority": 1
+  },
+  {
+    "id": "kr-171",
+    "goal": "love",
+    "tradition": "CHRISTIAN",
+    "role": "GUIDE",
+    "productId": "prod-322",
+    "priority": 2
+  },
+  {
+    "id": "kr-172",
+    "goal": "love",
+    "tradition": "CHRISTIAN",
+    "role": "SUPPORT",
+    "productId": "prod-328",
+    "priority": 1
+  },
+  {
+    "id": "kr-174",
+    "goal": "love",
+    "tradition": "CHRISTIAN",
+    "role": "SUPPORT",
+    "productId": "prod-325",
+    "priority": 2
+  },
+  {
+    "id": "kr-175",
+    "goal": "love",
+    "tradition": "CHRISTIAN",
+    "role": "CORE",
+    "productId": "prod-327",
+    "priority": 3
+  },
+  {
+    "id": "kr-176",
+    "goal": "love",
+    "tradition": "JEWISH",
+    "role": "GUIDE",
+    "productId": "prod-332",
+    "priority": 1
+  },
+  {
+    "id": "kr-177",
+    "goal": "love",
+    "tradition": "JEWISH",
+    "role": "SUPPORT",
+    "productId": "prod-331",
+    "priority": 1
+  },
+  {
+    "id": "kr-180",
+    "goal": "love",
+    "tradition": "GLOBAL_CULTURAL",
+    "role": "GUIDE",
+    "productId": "prod-336",
+    "priority": 1
+  },
+  {
+    "id": "kr-186",
+    "goal": "love",
+    "tradition": "GLOBAL_CULTURAL",
+    "role": "SUPPORT",
+    "productId": "prod-334",
+    "priority": 2
+  },
+  {
+    "id": "kr-192",
+    "goal": "love",
+    "tradition": "VASTU",
+    "role": "SUPPORT",
+    "productId": "prod-76",
+    "priority": 1
+  },
+  {
+    "id": "kr-193",
+    "goal": "love",
+    "tradition": "FENG_SHUI",
+    "role": "CORE",
+    "productId": "prod-161",
+    "priority": 1
+  },
+  {
+    "id": "kr-199",
+    "goal": "love",
+    "tradition": "UNIVERSAL",
+    "role": "SUPPORT",
+    "productId": "prod-18",
+    "priority": 1
+  },
+  {
+    "id": "kr-206",
+    "goal": "peace",
+    "tradition": "HINDU",
+    "role": "GUIDE",
+    "productId": "prod-192",
+    "priority": 2
+  },
+  {
+    "id": "kr-207",
+    "goal": "peace",
+    "tradition": "HINDU",
+    "role": "SUPPORT",
+    "productId": "prod-191",
+    "priority": 2
+  },
+  {
+    "id": "kr-218",
+    "goal": "peace",
+    "tradition": "ISLAMIC",
+    "role": "CORE",
+    "productId": "prod-283",
+    "priority": 2
+  },
+  {
+    "id": "kr-222",
+    "goal": "peace",
+    "tradition": "JAIN",
+    "role": "SUPPORT",
+    "productId": "prod-247",
+    "priority": 1
+  },
+  {
+    "id": "kr-225",
+    "goal": "peace",
+    "tradition": "JAIN",
+    "role": "CORE",
+    "productId": "prod-239",
+    "priority": 3
+  },
+  {
+    "id": "kr-227",
+    "goal": "peace",
+    "tradition": "SIKH",
+    "role": "GUIDE",
+    "productId": "prod-263",
+    "priority": 2
+  },
+  {
+    "id": "kr-228",
+    "goal": "peace",
+    "tradition": "SIKH",
+    "role": "SUPPORT",
+    "productId": "prod-261",
+    "priority": 1
+  },
+  {
+    "id": "kr-230",
+    "goal": "peace",
+    "tradition": "SIKH",
+    "role": "SUPPORT",
+    "productId": "prod-260",
+    "priority": 3
+  },
+  {
+    "id": "kr-231",
+    "goal": "peace",
+    "tradition": "SIKH",
+    "role": "CORE",
+    "productId": "prod-266",
+    "priority": 1
+  },
+  {
+    "id": "kr-239",
+    "goal": "peace",
+    "tradition": "CHRISTIAN",
+    "role": "CORE",
+    "productId": "prod-320",
+    "priority": 1
+  },
+  {
+    "id": "kr-240",
+    "goal": "peace",
+    "tradition": "CHRISTIAN",
+    "role": "GUIDE",
+    "productId": "prod-322",
+    "priority": 2
+  },
+  {
+    "id": "kr-241",
+    "goal": "peace",
+    "tradition": "CHRISTIAN",
+    "role": "SUPPORT",
+    "productId": "prod-328",
+    "priority": 1
+  },
+  {
+    "id": "kr-243",
+    "goal": "peace",
+    "tradition": "CHRISTIAN",
+    "role": "SUPPORT",
+    "productId": "prod-325",
+    "priority": 2
+  },
+  {
+    "id": "kr-244",
+    "goal": "peace",
+    "tradition": "CHRISTIAN",
+    "role": "CORE",
+    "productId": "prod-327",
+    "priority": 3
+  },
+  {
+    "id": "kr-245",
+    "goal": "peace",
+    "tradition": "JEWISH",
+    "role": "GUIDE",
+    "productId": "prod-332",
+    "priority": 1
+  },
+  {
+    "id": "kr-246",
+    "goal": "peace",
+    "tradition": "JEWISH",
+    "role": "SUPPORT",
+    "productId": "prod-331",
+    "priority": 1
+  },
+  {
+    "id": "kr-249",
+    "goal": "peace",
+    "tradition": "GLOBAL_CULTURAL",
+    "role": "GUIDE",
+    "productId": "prod-336",
+    "priority": 1
+  },
+  {
+    "id": "kr-255",
+    "goal": "peace",
+    "tradition": "GLOBAL_CULTURAL",
+    "role": "SUPPORT",
+    "productId": "prod-334",
+    "priority": 2
+  },
+  {
+    "id": "kr-261",
+    "goal": "peace",
+    "tradition": "VASTU",
+    "role": "SUPPORT",
+    "productId": "prod-76",
+    "priority": 1
+  },
+  {
+    "id": "kr-262",
+    "goal": "peace",
+    "tradition": "FENG_SHUI",
+    "role": "CORE",
+    "productId": "prod-161",
+    "priority": 1
+  },
+  {
+    "id": "kr-270",
+    "goal": "peace",
+    "tradition": "UNIVERSAL",
+    "role": "SUPPORT",
+    "productId": "prod-18",
+    "priority": 3
+  },
+  {
+    "id": "kr-283",
+    "goal": "student-focus",
+    "tradition": "ISLAMIC",
+    "role": "CORE",
+    "productId": "prod-283",
+    "priority": 2
+  },
+  {
+    "id": "kr-287",
+    "goal": "student-focus",
+    "tradition": "JAIN",
+    "role": "SUPPORT",
+    "productId": "prod-247",
+    "priority": 1
+  },
+  {
+    "id": "kr-290",
+    "goal": "student-focus",
+    "tradition": "JAIN",
+    "role": "CORE",
+    "productId": "prod-239",
+    "priority": 3
+  },
+  {
+    "id": "kr-292",
+    "goal": "student-focus",
+    "tradition": "SIKH",
+    "role": "GUIDE",
+    "productId": "prod-263",
+    "priority": 2
+  },
+  {
+    "id": "kr-293",
+    "goal": "student-focus",
+    "tradition": "SIKH",
+    "role": "SUPPORT",
+    "productId": "prod-261",
+    "priority": 1
+  },
+  {
+    "id": "kr-295",
+    "goal": "student-focus",
+    "tradition": "SIKH",
+    "role": "SUPPORT",
+    "productId": "prod-260",
+    "priority": 3
+  },
+  {
+    "id": "kr-296",
+    "goal": "student-focus",
+    "tradition": "SIKH",
+    "role": "CORE",
+    "productId": "prod-266",
+    "priority": 1
+  },
+  {
+    "id": "kr-299",
+    "goal": "student-focus",
+    "tradition": "BUDDHIST",
+    "role": "GUIDE",
+    "productId": "prod-305",
+    "priority": 1
+  },
+  {
+    "id": "kr-302",
+    "goal": "student-focus",
+    "tradition": "BUDDHIST",
+    "role": "CORE",
+    "productId": "prod-303",
+    "priority": 2
+  },
+  {
+    "id": "kr-303",
+    "goal": "student-focus",
+    "tradition": "BUDDHIST",
+    "role": "SUPPORT",
+    "productId": "prod-304",
+    "priority": 1
+  },
+  {
+    "id": "kr-306",
+    "goal": "student-focus",
+    "tradition": "CHRISTIAN",
+    "role": "CORE",
+    "productId": "prod-320",
+    "priority": 1
+  },
+  {
+    "id": "kr-307",
+    "goal": "student-focus",
+    "tradition": "CHRISTIAN",
+    "role": "GUIDE",
+    "productId": "prod-322",
+    "priority": 2
+  },
+  {
+    "id": "kr-308",
+    "goal": "student-focus",
+    "tradition": "CHRISTIAN",
+    "role": "SUPPORT",
+    "productId": "prod-328",
+    "priority": 1
+  },
+  {
+    "id": "kr-310",
+    "goal": "student-focus",
+    "tradition": "CHRISTIAN",
+    "role": "SUPPORT",
+    "productId": "prod-325",
+    "priority": 2
+  },
+  {
+    "id": "kr-311",
+    "goal": "student-focus",
+    "tradition": "CHRISTIAN",
+    "role": "CORE",
+    "productId": "prod-327",
+    "priority": 3
+  },
+  {
+    "id": "kr-312",
+    "goal": "student-focus",
+    "tradition": "JEWISH",
+    "role": "GUIDE",
+    "productId": "prod-332",
+    "priority": 1
+  },
+  {
+    "id": "kr-313",
+    "goal": "student-focus",
+    "tradition": "JEWISH",
+    "role": "SUPPORT",
+    "productId": "prod-331",
+    "priority": 1
+  },
+  {
+    "id": "kr-316",
+    "goal": "student-focus",
+    "tradition": "GLOBAL_CULTURAL",
+    "role": "GUIDE",
+    "productId": "prod-336",
+    "priority": 1
+  },
+  {
+    "id": "kr-322",
+    "goal": "student-focus",
+    "tradition": "GLOBAL_CULTURAL",
+    "role": "SUPPORT",
+    "productId": "prod-334",
+    "priority": 2
+  },
+  {
+    "id": "kr-328",
+    "goal": "student-focus",
+    "tradition": "VASTU",
+    "role": "SUPPORT",
+    "productId": "prod-76",
+    "priority": 1
+  },
+  {
+    "id": "kr-329",
+    "goal": "student-focus",
+    "tradition": "FENG_SHUI",
+    "role": "CORE",
+    "productId": "prod-161",
+    "priority": 1
+  },
+  {
+    "id": "kr-347",
+    "goal": "home-harmony",
+    "tradition": "ISLAMIC",
+    "role": "CORE",
+    "productId": "prod-283",
+    "priority": 2
+  },
+  {
+    "id": "kr-351",
+    "goal": "home-harmony",
+    "tradition": "JAIN",
+    "role": "SUPPORT",
+    "productId": "prod-247",
+    "priority": 1
+  },
+  {
+    "id": "kr-354",
+    "goal": "home-harmony",
+    "tradition": "JAIN",
+    "role": "CORE",
+    "productId": "prod-239",
+    "priority": 3
+  },
+  {
+    "id": "kr-356",
+    "goal": "home-harmony",
+    "tradition": "SIKH",
+    "role": "GUIDE",
+    "productId": "prod-263",
+    "priority": 2
+  },
+  {
+    "id": "kr-357",
+    "goal": "home-harmony",
+    "tradition": "SIKH",
+    "role": "SUPPORT",
+    "productId": "prod-261",
+    "priority": 1
+  },
+  {
+    "id": "kr-359",
+    "goal": "home-harmony",
+    "tradition": "SIKH",
+    "role": "SUPPORT",
+    "productId": "prod-260",
+    "priority": 3
+  },
+  {
+    "id": "kr-360",
+    "goal": "home-harmony",
+    "tradition": "SIKH",
+    "role": "CORE",
+    "productId": "prod-266",
+    "priority": 1
+  },
+  {
+    "id": "kr-363",
+    "goal": "home-harmony",
+    "tradition": "BUDDHIST",
+    "role": "GUIDE",
+    "productId": "prod-305",
+    "priority": 1
+  },
+  {
+    "id": "kr-366",
+    "goal": "home-harmony",
+    "tradition": "BUDDHIST",
+    "role": "CORE",
+    "productId": "prod-303",
+    "priority": 2
+  },
+  {
+    "id": "kr-367",
+    "goal": "home-harmony",
+    "tradition": "BUDDHIST",
+    "role": "SUPPORT",
+    "productId": "prod-304",
+    "priority": 1
+  },
+  {
+    "id": "kr-370",
+    "goal": "home-harmony",
+    "tradition": "CHRISTIAN",
+    "role": "CORE",
+    "productId": "prod-320",
+    "priority": 1
+  },
+  {
+    "id": "kr-371",
+    "goal": "home-harmony",
+    "tradition": "CHRISTIAN",
+    "role": "GUIDE",
+    "productId": "prod-322",
+    "priority": 2
+  },
+  {
+    "id": "kr-372",
+    "goal": "home-harmony",
+    "tradition": "CHRISTIAN",
+    "role": "SUPPORT",
+    "productId": "prod-328",
+    "priority": 1
+  },
+  {
+    "id": "kr-374",
+    "goal": "home-harmony",
+    "tradition": "CHRISTIAN",
+    "role": "SUPPORT",
+    "productId": "prod-325",
+    "priority": 2
+  },
+  {
+    "id": "kr-375",
+    "goal": "home-harmony",
+    "tradition": "CHRISTIAN",
+    "role": "CORE",
+    "productId": "prod-327",
+    "priority": 3
+  },
+  {
+    "id": "kr-376",
+    "goal": "home-harmony",
+    "tradition": "JEWISH",
+    "role": "GUIDE",
+    "productId": "prod-332",
+    "priority": 1
+  },
+  {
+    "id": "kr-377",
+    "goal": "home-harmony",
+    "tradition": "JEWISH",
+    "role": "SUPPORT",
+    "productId": "prod-331",
+    "priority": 1
+  },
+  {
+    "id": "kr-382",
+    "goal": "home-harmony",
+    "tradition": "GLOBAL_CULTURAL",
+    "role": "CORE",
+    "productId": "prod-15",
+    "priority": 2
+  },
+  {
+    "id": "kr-388",
+    "goal": "home-harmony",
+    "tradition": "FENG_SHUI",
+    "role": "CORE",
+    "productId": "prod-161",
+    "priority": 1
+  },
+  {
+    "id": "kr-395",
+    "goal": "home-harmony",
+    "tradition": "UNIVERSAL",
+    "role": "SUPPORT",
+    "productId": "prod-18",
+    "priority": 3
+  },
+  {
+    "id": "kr-396",
+    "goal": "home-harmony",
+    "tradition": "UNIVERSAL",
+    "role": "CORE",
+    "productId": "prod-98",
+    "priority": 1
+  },
+  {
+    "id": "kr-401",
+    "goal": "career",
+    "tradition": "HINDU",
+    "role": "GUIDE",
+    "productId": "prod-192",
+    "priority": 2
+  },
+  {
+    "id": "kr-402",
+    "goal": "career",
+    "tradition": "HINDU",
+    "role": "SUPPORT",
+    "productId": "prod-191",
+    "priority": 2
+  },
+  {
+    "id": "kr-413",
+    "goal": "career",
+    "tradition": "ISLAMIC",
+    "role": "CORE",
+    "productId": "prod-283",
+    "priority": 2
+  },
+  {
+    "id": "kr-417",
+    "goal": "career",
+    "tradition": "JAIN",
+    "role": "SUPPORT",
+    "productId": "prod-247",
+    "priority": 1
+  },
+  {
+    "id": "kr-420",
+    "goal": "career",
+    "tradition": "JAIN",
+    "role": "CORE",
+    "productId": "prod-239",
+    "priority": 3
+  },
+  {
+    "id": "kr-422",
+    "goal": "career",
+    "tradition": "SIKH",
+    "role": "GUIDE",
+    "productId": "prod-263",
+    "priority": 2
+  },
+  {
+    "id": "kr-423",
+    "goal": "career",
+    "tradition": "SIKH",
+    "role": "SUPPORT",
+    "productId": "prod-261",
+    "priority": 1
+  },
+  {
+    "id": "kr-425",
+    "goal": "career",
+    "tradition": "SIKH",
+    "role": "SUPPORT",
+    "productId": "prod-260",
+    "priority": 3
+  },
+  {
+    "id": "kr-426",
+    "goal": "career",
+    "tradition": "SIKH",
+    "role": "CORE",
+    "productId": "prod-266",
+    "priority": 1
+  },
+  {
+    "id": "kr-429",
+    "goal": "career",
+    "tradition": "BUDDHIST",
+    "role": "GUIDE",
+    "productId": "prod-305",
+    "priority": 1
+  },
+  {
+    "id": "kr-432",
+    "goal": "career",
+    "tradition": "BUDDHIST",
+    "role": "CORE",
+    "productId": "prod-303",
+    "priority": 2
+  },
+  {
+    "id": "kr-433",
+    "goal": "career",
+    "tradition": "BUDDHIST",
+    "role": "SUPPORT",
+    "productId": "prod-304",
+    "priority": 1
+  },
+  {
+    "id": "kr-436",
+    "goal": "career",
+    "tradition": "CHRISTIAN",
+    "role": "CORE",
+    "productId": "prod-320",
+    "priority": 1
+  },
+  {
+    "id": "kr-437",
+    "goal": "career",
+    "tradition": "CHRISTIAN",
+    "role": "GUIDE",
+    "productId": "prod-322",
+    "priority": 2
+  },
+  {
+    "id": "kr-438",
+    "goal": "career",
+    "tradition": "CHRISTIAN",
+    "role": "SUPPORT",
+    "productId": "prod-328",
+    "priority": 1
+  },
+  {
+    "id": "kr-440",
+    "goal": "career",
+    "tradition": "CHRISTIAN",
+    "role": "SUPPORT",
+    "productId": "prod-325",
+    "priority": 2
+  },
+  {
+    "id": "kr-441",
+    "goal": "career",
+    "tradition": "CHRISTIAN",
+    "role": "CORE",
+    "productId": "prod-327",
+    "priority": 3
+  },
+  {
+    "id": "kr-442",
+    "goal": "career",
+    "tradition": "JEWISH",
+    "role": "GUIDE",
+    "productId": "prod-332",
+    "priority": 1
+  },
+  {
+    "id": "kr-443",
+    "goal": "career",
+    "tradition": "JEWISH",
+    "role": "SUPPORT",
+    "productId": "prod-331",
+    "priority": 1
+  },
+  {
+    "id": "kr-446",
+    "goal": "career",
+    "tradition": "GLOBAL_CULTURAL",
+    "role": "GUIDE",
+    "productId": "prod-336",
+    "priority": 1
+  },
+  {
+    "id": "kr-452",
+    "goal": "career",
+    "tradition": "GLOBAL_CULTURAL",
+    "role": "SUPPORT",
+    "productId": "prod-334",
+    "priority": 2
+  },
+  {
+    "id": "kr-458",
+    "goal": "career",
+    "tradition": "VASTU",
+    "role": "SUPPORT",
+    "productId": "prod-76",
+    "priority": 1
+  },
+  {
+    "id": "kr-459",
+    "goal": "career",
+    "tradition": "FENG_SHUI",
+    "role": "CORE",
+    "productId": "prod-161",
+    "priority": 1
+  },
+  {
+    "id": "kr-469",
+    "goal": "spiritual-growth",
+    "tradition": "HINDU",
+    "role": "GUIDE",
+    "productId": "prod-192",
+    "priority": 2
+  },
+  {
+    "id": "kr-470",
+    "goal": "spiritual-growth",
+    "tradition": "HINDU",
+    "role": "SUPPORT",
+    "productId": "prod-191",
+    "priority": 2
+  },
+  {
+    "id": "kr-481",
+    "goal": "spiritual-growth",
+    "tradition": "ISLAMIC",
+    "role": "CORE",
+    "productId": "prod-283",
+    "priority": 2
+  },
+  {
+    "id": "kr-485",
+    "goal": "spiritual-growth",
+    "tradition": "JAIN",
+    "role": "SUPPORT",
+    "productId": "prod-247",
+    "priority": 1
+  },
+  {
+    "id": "kr-488",
+    "goal": "spiritual-growth",
+    "tradition": "JAIN",
+    "role": "CORE",
+    "productId": "prod-239",
+    "priority": 3
+  },
+  {
+    "id": "kr-490",
+    "goal": "spiritual-growth",
+    "tradition": "SIKH",
+    "role": "GUIDE",
+    "productId": "prod-263",
+    "priority": 2
+  },
+  {
+    "id": "kr-491",
+    "goal": "spiritual-growth",
+    "tradition": "SIKH",
+    "role": "SUPPORT",
+    "productId": "prod-261",
+    "priority": 1
+  },
+  {
+    "id": "kr-493",
+    "goal": "spiritual-growth",
+    "tradition": "SIKH",
+    "role": "SUPPORT",
+    "productId": "prod-260",
+    "priority": 3
+  },
+  {
+    "id": "kr-494",
+    "goal": "spiritual-growth",
+    "tradition": "SIKH",
+    "role": "CORE",
+    "productId": "prod-266",
+    "priority": 1
+  },
+  {
+    "id": "kr-497",
+    "goal": "spiritual-growth",
+    "tradition": "BUDDHIST",
+    "role": "GUIDE",
+    "productId": "prod-305",
+    "priority": 1
+  },
+  {
+    "id": "kr-500",
+    "goal": "spiritual-growth",
+    "tradition": "BUDDHIST",
+    "role": "CORE",
+    "productId": "prod-303",
+    "priority": 2
+  },
+  {
+    "id": "kr-501",
+    "goal": "spiritual-growth",
+    "tradition": "BUDDHIST",
+    "role": "SUPPORT",
+    "productId": "prod-304",
+    "priority": 1
+  },
+  {
+    "id": "kr-504",
+    "goal": "spiritual-growth",
+    "tradition": "CHRISTIAN",
+    "role": "CORE",
+    "productId": "prod-320",
+    "priority": 1
+  },
+  {
+    "id": "kr-505",
+    "goal": "spiritual-growth",
+    "tradition": "CHRISTIAN",
+    "role": "GUIDE",
+    "productId": "prod-322",
+    "priority": 2
+  },
+  {
+    "id": "kr-506",
+    "goal": "spiritual-growth",
+    "tradition": "CHRISTIAN",
+    "role": "SUPPORT",
+    "productId": "prod-328",
+    "priority": 1
+  },
+  {
+    "id": "kr-508",
+    "goal": "spiritual-growth",
+    "tradition": "CHRISTIAN",
+    "role": "SUPPORT",
+    "productId": "prod-325",
+    "priority": 2
+  },
+  {
+    "id": "kr-509",
+    "goal": "spiritual-growth",
+    "tradition": "CHRISTIAN",
+    "role": "CORE",
+    "productId": "prod-327",
+    "priority": 3
+  },
+  {
+    "id": "kr-510",
+    "goal": "spiritual-growth",
+    "tradition": "JEWISH",
+    "role": "GUIDE",
+    "productId": "prod-332",
+    "priority": 1
+  },
+  {
+    "id": "kr-511",
+    "goal": "spiritual-growth",
+    "tradition": "JEWISH",
+    "role": "SUPPORT",
+    "productId": "prod-331",
+    "priority": 1
+  },
+  {
+    "id": "kr-514",
+    "goal": "spiritual-growth",
+    "tradition": "GLOBAL_CULTURAL",
+    "role": "GUIDE",
+    "productId": "prod-336",
+    "priority": 1
+  },
+  {
+    "id": "kr-520",
+    "goal": "spiritual-growth",
+    "tradition": "GLOBAL_CULTURAL",
+    "role": "SUPPORT",
+    "productId": "prod-334",
+    "priority": 2
+  },
+  {
+    "id": "kr-526",
+    "goal": "spiritual-growth",
+    "tradition": "VASTU",
+    "role": "SUPPORT",
+    "productId": "prod-76",
+    "priority": 1
+  },
+  {
+    "id": "kr-527",
+    "goal": "spiritual-growth",
+    "tradition": "FENG_SHUI",
+    "role": "CORE",
+    "productId": "prod-161",
+    "priority": 1
+  },
+  {
+    "id": "kr-532",
+    "goal": "spiritual-growth",
+    "tradition": "UNIVERSAL",
+    "role": "SUPPORT",
+    "productId": "prod-18",
+    "priority": 1
+  },
+  {
+    "id": "kr-533",
+    "goal": "spiritual-growth",
+    "tradition": "UNIVERSAL",
+    "role": "SUPPORT",
+    "productId": "prod-324",
+    "priority": 2
+  }
+]

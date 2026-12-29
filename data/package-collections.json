@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "vastu-home-harmony",
+    "name": "Vastu Home Harmony",
+    "tabLabel": "Vastu Home",
+    "description": "Balanced Vastu bundles for entrances, living rooms, and peaceful family homes."
+  },
+  {
+    "slug": "office-business",
+    "name": "Office & Business",
+    "tabLabel": "Office & Business",
+    "description": "Grounded workspace and reception sets for clarity, focus, and hospitality."
+  },
+  {
+    "slug": "wealth-prosperity",
+    "name": "Wealth & Prosperity",
+    "tabLabel": "Wealth",
+    "description": "Abundance-themed copper, brass, and natural pyrite gift bundles."
+  },
+  {
+    "slug": "hindu-sacred",
+    "name": "Hindu Sacred Sets",
+    "tabLabel": "Hindu",
+    "description": "Respectful Hindu puja, idol, and rudraksha gift packages."
+  },
+  {
+    "slug": "jain-sikh",
+    "name": "Jain & Sikh Heritage",
+    "tabLabel": "Jain & Sikh",
+    "description": "Curated heritage sets honouring Ahimsa and Sikh spiritual traditions."
+  },
+  {
+    "slug": "islamic-harmony",
+    "name": "Islamic Heritage",
+    "tabLabel": "Islamic",
+    "description": "Handcrafted tasbih, natural fragrance, and thoughtful housewarming sets."
+  },
+  {
+    "slug": "buddhist-mindfulness",
+    "name": "Buddhist & Tibetan",
+    "tabLabel": "Buddhist",
+    "description": "Singing bowls, incense, and quiet meditation sanctuary bundles."
+  },
+  {
+    "slug": "christian-jewish-global",
+    "name": "Christian, Jewish & Global",
+    "tabLabel": "Christian/Jewish/Global",
+    "description": "Respectful faith-specific and global cultural home blessing sets."
+  },
+  {
+    "slug": "wellness-calm",
+    "name": "Wellness & Calm",
+    "tabLabel": "Wellness",
+    "description": "Universal crystal, fragrance, and journaling sets for daily mindfulness."
+  },
+  {
+    "slug": "relationships-family",
+    "name": "Relationships & Family",
+    "tabLabel": "Relationships",
+    "description": "Rose quartz and warm home accents designed for harmony and togetherness."
+  }
+]

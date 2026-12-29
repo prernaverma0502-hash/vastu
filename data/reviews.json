@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rev-1",
+    "author": "Ananya Menon",
+    "location": "Bengaluru, IN",
+    "rating": 5,
+    "title": "Calm, thoughtful packaging",
+    "body": "The Home Shanti Package arrived beautifully boxed with a clear placement guide. Nothing felt cluttered or overdone.",
+    "itemName": "Home Shanti Package"
+  },
+  {
+    "id": "rev-2",
+    "author": "Daniel Reed",
+    "location": "London, UK",
+    "rating": 5,
+    "title": "Respectful across traditions",
+    "body": "Built a Buddhist meditation kit for my study. Love that every item stays true to one tradition plus universal crystals.",
+    "itemName": "Personal Kit Builder"
+  },
+  {
+    "id": "rev-3",
+    "author": "Fatima Al-Mansoor",
+    "location": "Dubai, UAE",
+    "rating": 5,
+    "title": "Ideal corporate housewarming gifts",
+    "body": "We ordered 40 curated gift boxes for our clients. The brass and crystal quality exceeded expectations.",
+    "itemName": "Corporate Gifting"
+  },
+  {
+    "id": "rev-4",
+    "author": "Rohan Kulkarni",
+    "location": "Pune, IN",
+    "rating": 4.8,
+    "title": "Practical Vastu guidance",
+    "body": "Our 1-on-1 office Vastu consultation gave us simple, non-structural adjustments we could apply the same afternoon.",
+    "itemName": "Office Vastu Consultation"
+  },
+  {
+    "id": "rev-5",
+    "author": "Rohan Gupta",
+    "location": "Delhi, IN",
+    "rating": 5,
+    "title": "Beautiful office set",
+    "body": "The Office Success Package looks premium on my desk and the placement guide was easy to follow.",
+    "itemName": "Office Success Package",
+    "draft": true
+  },
+  {
+    "id": "rev-6",
+    "author": "Fatima Shaikh",
+    "location": "Mumbai, IN",
+    "rating": 5,
+    "title": "Thoughtful prayer set",
+    "body": "The prayer mat and tasbih are of lovely quality. Packed with real care.",
+    "itemName": "Islamic Daily Prayer Package",
+    "draft": true
+  },
+  {
+    "id": "rev-7",
+    "author": "Harpreet Kaur",
+    "location": "Ludhiana, IN",
+    "rating": 5,
+    "title": "Gift for my parents",
+    "body": "My parents loved the Khanda wall art and Gurbani cards. Respectful and elegant.",
+    "itemName": "Sikh Devotion Gift Package",
+    "draft": true
+  },
+  {
+    "id": "rev-8",
+    "author": "Meera Shah",
+    "location": "Ahmedabad, IN",
+    "rating": 5,
+    "title": "Perfect for Paryushan",
+    "body": "Simple, meaningful items and a beautiful Navkar Mantra frame.",
+    "itemName": "Jain Navkar Mantra Package",
+    "draft": true
+  },
+  {
+    "id": "rev-9",
+    "author": "Daniel Thomas",
+    "location": "London, UK",
+    "rating": 4,
+    "title": "Calming bowl",
+    "body": "The singing bowl has a lovely deep tone. Delivery to the UK took 8 days.",
+    "itemName": "Buddhist Meditation Package",
+    "draft": true
+  },
+  {
+    "id": "rev-10",
+    "author": "Priya Nair",
+    "location": "Dubai, AE",
+    "rating": 5,
+    "title": "Housewarming hit",
+    "body": "Gifted the New Home Harmony Package; everyone asked where it was from.",
+    "itemName": "New Home Harmony Package",
+    "draft": true
+  },
+  {
+    "id": "rev-11",
+    "author": "Arjun Verma",
+    "location": "Pune, IN",
+    "rating": 4,
+    "title": "Good starter kit",
+    "body": "Kit builder suggested a sensible set within my budget. Would like more journal options.",
+    "itemName": "Personal Kit",
+    "draft": true
+  },
+  {
+    "id": "rev-12",
+    "author": "Sneha Iyer",
+    "location": "Chennai, IN",
+    "rating": 5,
+    "title": "Lovely Diwali set",
+    "body": "Everything we needed for Lakshmi puja in one box. The brass diyas are heavy and well made.",
+    "itemName": "Diwali Celebration Package",
+    "draft": true
+  },
+  {
+    "id": "rev-13",
+    "author": "Kabir Malhotra",
+    "location": "Toronto, CA",
+    "rating": 5,
+    "title": "Great for my study",
+    "body": "The Student Focus Package helped my son set up his desk properly.",
+    "itemName": "Student Focus Package",
+    "draft": true
+  },
+  {
+    "id": "rev-14",
+    "author": "Ayesha Khan",
+    "location": "Hyderabad, IN",
+    "rating": 5,
+    "title": "Beautiful calligraphy",
+    "body": "The Ayatul Kursi wall art is elegant and the frame is solid.",
+    "itemName": "Islamic Home Decor Package",
+    "draft": true
+  },
+  {
+    "id": "rev-15",
+    "author": "Emily Carter",
+    "location": "Sydney, AU",
+    "rating": 4,
+    "title": "Relaxing routine",
+    "body": "The Peace & Relaxation Package makes my evenings calmer. Candle scent is subtle.",
+    "itemName": "Peace & Relaxation Package",
+    "draft": true
+  },
+  {
+    "id": "rev-16",
+    "author": "Vikram Rao",
+    "location": "Bengaluru, IN",
+    "rating": 5,
+    "title": "Premium feel",
+    "body": "The Complete Premium Vastu Collection is worth it; the brass pieces are excellent.",
+    "itemName": "Complete Premium Vastu Collection",
+    "draft": true
+  }
+]

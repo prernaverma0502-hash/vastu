@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" fill="none">
+  <rect width="400" height="280" rx="12" fill="#8A4D54"/>
+  <rect x="115" y="72" width="170" height="108" rx="10" stroke="#D9A44A" stroke-width="1.5" fill="#6E3A41"/>
+  <path d="M115 104H285" stroke="#D9A44A" stroke-width="1.5"/>
+  <circle cx="200" cy="104" r="10" fill="#D9A44A"/>
+  <text x="200" y="226" text-anchor="middle" fill="#F7E9E6" font-family="Georgia, serif" font-size="18">Curated Gift Packages</text>
+</svg>

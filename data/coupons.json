@@ -1,0 +1,23 @@
+[
+  {
+    "code": "WELCOME10",
+    "type": "PERCENT",
+    "value": 10,
+    "minOrderPaise": 99900,
+    "description": "10% off orders ₹999 or more"
+  },
+  {
+    "code": "HARMONY500",
+    "type": "FLAT",
+    "value": 50000,
+    "minOrderPaise": 299900,
+    "description": "Flat ₹500 off orders ₹2,999 or more"
+  },
+  {
+    "code": "FESTIVE15",
+    "type": "PERCENT",
+    "value": 15,
+    "minOrderPaise": 499900,
+    "description": "15% off orders ₹4,999 or more"
+  }
+]

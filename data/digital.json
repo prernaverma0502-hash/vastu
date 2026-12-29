@@ -1,0 +1,64 @@
+[
+  {
+    "slug": "meditation-audio",
+    "id": "dig-1",
+    "name": "Sacred Bell & Breathwork Audio Suite",
+    "format": "MP3 (320kbps)",
+    "sizeLabel": "48 MB · 6 Tracks",
+    "tradition": "UNIVERSAL",
+    "pricePaise": 49900,
+    "compareAtPaise": 69900,
+    "shortDesc": "Six studio-recorded singing bowl and guided breathwork sessions for morning and evening calm.",
+    "samplePreview": [
+      "Track 01 · Morning Grounding Breath (8:20)",
+      "Track 02 · Tibetan Bowl Resonance (12:00)",
+      "Track 03 · Evening Release & Gratitude (10:15)"
+    ]
+  },
+  {
+    "slug": "daily-affirmations",
+    "id": "dig-2",
+    "name": "365 Daily Positive Living Affirmations",
+    "format": "PDF + Mobile Cards",
+    "sizeLabel": "14 MB",
+    "tradition": "UNIVERSAL",
+    "pricePaise": 34900,
+    "compareAtPaise": 49900,
+    "shortDesc": "Printable and phone-wallpaper affirmation deck organized by peace, clarity, and gratitude.",
+    "samplePreview": [
+      "Day 01: \"I welcome calm order into my home and my thoughts.\"",
+      "Day 02: \"Every step I take today is grounded and unhurried.\"",
+      "Day 03: \"My workspace reflects clarity, warmth, and purpose.\""
+    ]
+  },
+  {
+    "slug": "vastu-ebook",
+    "id": "dig-3",
+    "name": "The Calm Home Vastu Handbook",
+    "format": "PDF & EPUB",
+    "sizeLabel": "22 MB · 96 Pages",
+    "tradition": "VASTU",
+    "pricePaise": 59900,
+    "compareAtPaise": 89900,
+    "shortDesc": "Illustrated, non-structural Vastu guide for modern apartments, entrances, bedrooms, and desks.",
+    "samplePreview": [
+      "Chapter 1 · Understanding the 8 Directions Without Renovation",
+      "Chapter 2 · Light, Air & Entrance Harmony",
+      "Chapter 3 · Study & Home-Office Desk Placement"
+    ]
+  },
+  {
+    "slug": "gratitude-workbook",
+    "id": "dig-4",
+    "name": "90-Day Mindful Intention Workbook",
+    "format": "Interactive PDF",
+    "sizeLabel": "9 MB · 110 Pages",
+    "tradition": "UNIVERSAL",
+    "pricePaise": 39900,
+    "shortDesc": "Tablet-friendly and printable 90-day reflection journal with weekly habit check-ins.",
+    "samplePreview": [
+      "Morning Page · Three quiet things I am grateful for",
+      "Evening Page · What brought stillness to my space today"
+    ]
+  }
+]

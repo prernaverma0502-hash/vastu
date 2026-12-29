@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" fill="none">
+  <rect width="400" height="280" rx="12" fill="#F7E9E6"/>
+  <circle cx="200" cy="126" r="56" fill="#DCF2EF" stroke="#8A4D54" stroke-width="1.5"/>
+  <path d="M178 134C178 118 190 104 200 94C210 104 222 118 222 134C222 146 212 154 200 154C188 154 178 146 178 134Z" stroke="#D9A44A" stroke-width="2"/>
+  <text x="200" y="232" text-anchor="middle" fill="#8A4D54" font-family="Georgia, serif" font-size="18">Mindful Living &amp; Guides</text>
+</svg>

@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "mini",
+    "name": "Mini",
+    "tagline": "Gentle monthly touchpoint",
+    "monthlyPaise": 49900,
+    "badge": "Starter",
+    "itemsPerBox": "2 items",
+    "crystalsIncluded": false,
+    "digitalIncluded": true,
+    "consultDiscount": "—",
+    "benefits": ["Natural incense or resin", "Monthly affirmation card", "Digital audio access"]
+  },
+  {
+    "slug": "positive-living",
+    "name": "Positive Living",
+    "tagline": "Our most popular monthly ritual",
+    "monthlyPaise": 99900,
+    "badge": "Most Popular",
+    "itemsPerBox": "3–4 items",
+    "crystalsIncluded": true,
+    "digitalIncluded": true,
+    "consultDiscount": "10% off",
+    "benefits": ["1 tumbled crystal or brass accent", "Artisan incense", "Printable monthly guide"]
+  },
+  {
+    "slug": "plus",
+    "name": "Plus",
+    "tagline": "Deeper home & desk balance",
+    "monthlyPaise": 149900,
+    "badge": "Balanced",
+    "itemsPerBox": "4–5 items",
+    "crystalsIncluded": true,
+    "digitalIncluded": true,
+    "consultDiscount": "15% off",
+    "benefits": ["Natural crystal specimen", "Ritual or Vastu accent", "Full digital library access"]
+  },
+  {
+    "slug": "premium-journey",
+    "name": "Premium Journey",
+    "tagline": "Curated artisan pieces + guidance",
+    "monthlyPaise": 249900,
+    "badge": "Best Value",
+    "itemsPerBox": "5–6 items",
+    "crystalsIncluded": true,
+    "digitalIncluded": true,
+    "consultDiscount": "25% off",
+    "benefits": ["Handcrafted brass/copper piece", "Crystal & fragrance", "Quarterly specialist Q&A"]
+  },
+  {
+    "slug": "family",
+    "name": "Family",
+    "tagline": "Shared rituals for the whole home",
+    "monthlyPaise": 349900,
+    "badge": "Household",
+    "itemsPerBox": "6–7 items",
+    "crystalsIncluded": true,
+    "digitalIncluded": true,
+    "consultDiscount": "30% off",
+    "benefits": ["Multi-room home accents", "Kids & family gratitude cards", "Priority support"]
+  },
+  {
+    "slug": "luxury",
+    "name": "Luxury",
+    "tagline": "Collector-grade craftsmanship",
+    "monthlyPaise": 499900,
+    "badge": "Signature",
+    "itemsPerBox": "7+ items",
+    "crystalsIncluded": true,
+    "digitalIncluded": true,
+    "consultDiscount": "1 free mini review",
+    "benefits": ["Collector crystal or sculpture", "Luxury keepsake box", "Complimentary 15-min check-in"]
+  }
+]

@@ -1,0 +1,10 @@
+[
+  { "slug": "wealth", "name": "Wealth & Prosperity", "description": "Symbolic pieces and crystals associated with abundance and steady growth." },
+  { "slug": "business", "name": "Business Growth", "description": "Desk, reception, and workspace accents for clarity and hospitality." },
+  { "slug": "love", "name": "Love & Relationships", "description": "Warmth, harmony, and compassion for shared living spaces." },
+  { "slug": "peace", "name": "Peace & Calm", "description": "Tools for quiet evening rituals, breathwork, and restful rooms." },
+  { "slug": "student-focus", "name": "Student Focus", "description": "Clean study-desk pieces for concentration and calm study routines." },
+  { "slug": "home-harmony", "name": "Home Harmony", "description": "Balanced entryway and living room pieces for welcoming energy." },
+  { "slug": "career", "name": "Career & Clarity", "description": "Grounded workspace items to support daily focus and intention." },
+  { "slug": "spiritual-growth", "name": "Spiritual Growth", "description": "Prayer beads, singing bowls, and journals for deeper reflection." }
+]
