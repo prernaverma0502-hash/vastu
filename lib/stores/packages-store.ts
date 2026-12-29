@@ -79,7 +79,13 @@ function buildSeedPackages(): ManagedPackage[] {
 
   const samplePackages = buildDemoSamplePackages();
   const seenSlugs = new Set(basePackages.map((p) => p.slug));
-  const merged = [...samplePackages.filter((s) => !seenSlugs.has(s.slug)), ...basePackages];
+  const seenNames = new Set(basePackages.map((p) => p.name.trim().toLowerCase()));
+  const merged = [
+    ...samplePackages.filter(
+      (s) => !seenSlugs.has(s.slug) && !seenNames.has(s.name.trim().toLowerCase())
+    ),
+    ...basePackages,
+  ];
   return merged;
 }
 
@@ -246,9 +252,14 @@ export const usePackagesStore = create<PackagesState>()(
         const freshSamples = buildDemoSamplePackages();
         const freshById = new Map(freshSamples.map((s) => [s.id, s]));
 
-        // Refresh existing demo sample packages in place (e.g. updated poster images)
+        // Remove retired demo samples and refresh remaining ones in place
         let changed = false;
-        const updated = current.map((p) => {
+        const updated: ManagedPackage[] = [];
+        for (const p of current) {
+          if (p.isDemoSample && !freshById.has(p.id)) {
+            changed = true;
+            continue;
+          }
           const fresh = freshById.get(p.id);
           if (fresh && p.isDemoSample) {
             if (
@@ -257,16 +268,21 @@ export const usePackagesStore = create<PackagesState>()(
               JSON.stringify(p.goals) !== JSON.stringify(fresh.goals)
             ) {
               changed = true;
-              return fresh;
+              updated.push(fresh);
+              continue;
             }
           }
-          return p;
-        });
+          updated.push(p);
+        }
 
         const existingIds = new Set(updated.map((p) => p.id));
         const existingSlugs = new Set(updated.map((p) => p.slug));
+        const existingNames = new Set(updated.map((p) => p.name.trim().toLowerCase()));
         const missing = freshSamples.filter(
-          (s) => !existingIds.has(s.id) && !existingSlugs.has(s.slug)
+          (s) =>
+            !existingIds.has(s.id) &&
+            !existingSlugs.has(s.slug) &&
+            !existingNames.has(s.name.trim().toLowerCase())
         );
         if (missing.length > 0 || changed) {
           set({ packages: [...missing, ...updated] });

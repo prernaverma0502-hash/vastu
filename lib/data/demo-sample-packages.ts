@@ -23,27 +23,6 @@ interface SamplePackageSpec {
 
 const SAMPLE_SPECS: SamplePackageSpec[] = [
   {
-    id: "pkg-demo-1",
-    number: 101,
-    slug: "home-vastu-harmony-kit",
-    name: "Home Shanti Package",
-    description:
-      "Balanced Vastu essentials featuring a Pure Copper Pyramid, Engraved Brass Tortoise with Plate, Crystal Ball, and Home Harmony Guide for peaceful living spaces.",
-    collectionSlug: "vastu-home-harmony",
-    tradition: "VASTU",
-    goals: ["home-harmony", "peace"],
-    items: [
-      { productId: "prod-1", qty: 1 },
-      { productId: "prod-3", qty: 1 },
-      { productId: "prod-22", qty: 1 },
-      { productId: "prod-24", qty: 1 },
-    ],
-    discountTargetPct: 20,
-    imageUrl: "/images/packages/posters/home-shanti-package.webp",
-    badge: "BESTSELLER",
-    isFeatured: true,
-  },
-  {
     id: "pkg-demo-2",
     number: 102,
     slug: "wealth-and-prosperity-kit",
