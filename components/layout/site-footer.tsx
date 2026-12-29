@@ -25,7 +25,7 @@ const PAYMENT_BADGES = ["UPI", "Razorpay", "Visa", "Mastercard", "Stripe"];
 
 export function SiteFooter({ columns, settings }: SiteFooterProps) {
   const [email, setEmail] = React.useState("");
-  const { currency } = useCurrencyStore();
+  const currency = useCurrencyStore((s) => s.currency);
 
   const handleNewsletterSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -60,7 +60,7 @@ export function SiteFooter({ columns, settings }: SiteFooterProps) {
       </svg>
 
       {/* Newsletter Strip */}
-      <div className="relative border-b border-white/10 bg-brand-green py-10">
+      <div className="relative border-b border-white/10 bg-brand-green py-6 sm:py-7">
         <Container className="flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-center">
           <div className="space-y-1">
             <p className="inline-block rounded-pill bg-brand-green-dark/80 px-3 py-0.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-gold-light">
@@ -101,7 +101,7 @@ export function SiteFooter({ columns, settings }: SiteFooterProps) {
       </div>
 
       {/* Link Columns */}
-      <Container className="py-10 sm:py-12">
+      <Container className="py-7 sm:py-8">
         {/* Mobile Accordions */}
         <Accordion type="multiple" className="md:hidden">
           {columns.map((col) => (

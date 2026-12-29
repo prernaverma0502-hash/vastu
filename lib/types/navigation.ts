@@ -45,4 +45,5 @@ export interface SearchSuggestion {
   subtitle: string;
   href: string;
   type: "Product" | "Package" | "Tradition" | "Guide";
+  image?: string;
 }

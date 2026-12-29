@@ -116,7 +116,7 @@ const COMBO_SHOWCASE_CARDS = [
     href: "/packages?sort=price-asc#packages-catalog",
     bgClass: "from-[#8C5A1E] to-[#5B380E]",
     items: [
-      { img: "/images/products/brass-wealth-bowl.webp", name: "Brass Wealth Bowl", href: "/product/brass-wealth-bowl" },
+      { img: "/images/products/brass-wealth-bowl-raw.jpg", name: "Brass Wealth Bowl", href: "/product/brass-wealth-bowl" },
       { img: "/images/products/citrine-bracelet.webp", name: "Citrine Bracelet", href: "/product/citrine-bracelet" },
       { img: "/images/products/chinese-lucky-coins.webp", name: "Chinese Lucky Coins", href: "/product/chinese-lucky-coins" },
       { img: "/images/products/lucky-bamboo.webp", name: "Lucky Bamboo", href: "/product/lucky-bamboo" },
@@ -486,8 +486,8 @@ export function PackagesPageView({
   );
 
   return (
-    <section className="py-6 sm:py-8">
-      <Container className="space-y-5">
+    <section className="py-4 sm:py-6">
+      <Container className="space-y-4">
         {/* Breadcrumb */}
         <Breadcrumb items={breadcrumbs} />
 
@@ -495,7 +495,7 @@ export function PackagesPageView({
         <div className="relative overflow-hidden rounded-2xl border border-brand-border bg-gradient-to-r from-brand-ivory via-brand-cream to-[#F2DFC4] shadow-soft">
           <div className="grid items-center lg:grid-cols-12">
             {/* Left Copy */}
-            <div className="relative z-10 space-y-3 p-6 sm:p-8 lg:col-span-7 lg:p-10">
+            <div className="relative z-10 space-y-2.5 p-5 sm:p-6 lg:col-span-7 lg:p-7">
               <p className="font-sans text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-green-dark">
                 {eyebrow}
               </p>

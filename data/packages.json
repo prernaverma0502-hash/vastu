@@ -72,7 +72,7 @@
     "pricePaise": 349900,
     "compareAtPaise": 439400,
     "image": {
-      "url": "/images/packages/retail-shop-vastu-package.webp",
+      "url": "/images/spaces/office.webp",
       "alt": "Retail Shop Vastu Package curated harmony gift set"
     },
     "shortDesc": "6 curated pieces, including engraved Brass Tortoise with Plate, pure Copper Vastu Pyramid and lucky Bamboo, packed in a premium gift box.",
@@ -88,7 +88,7 @@
     "draft": true,
     "images": [
       {
-        "url": "/images/packages/retail-shop-vastu-package.webp",
+        "url": "/images/spaces/office.webp",
         "alt": "Retail Shop Vastu Package curated harmony gift set"
       },
       {
@@ -117,7 +117,7 @@
     "pricePaise": 259900,
     "compareAtPaise": 324400,
     "image": {
-      "url": "/images/packages/money-attraction-symbolism-package.webp",
+      "url": "/images/collections/wealth-prosperity.webp",
       "alt": "Money Attraction Symbolism Package curated harmony gift set"
     },
     "shortDesc": "6 curated pieces, including citrine Bracelet, chinese Lucky Coins and brass Wealth Bowl, packed in a premium gift box.",
@@ -133,7 +133,7 @@
     "draft": true,
     "images": [
       {
-        "url": "/images/packages/money-attraction-symbolism-package.webp",
+        "url": "/images/collections/wealth-prosperity.webp",
         "alt": "Money Attraction Symbolism Package curated harmony gift set"
       },
       {
@@ -208,7 +208,7 @@
     "pricePaise": 399900,
     "compareAtPaise": 499500,
     "image": {
-      "url": "/images/packages/jain-navkar-mantra-package.webp",
+      "url": "/images/traditions/jain.webp",
       "alt": "Jain Navkar Mantra Package curated harmony gift set"
     },
     "shortDesc": "5 curated pieces, including navkar Mantra Frame, jain Prayer Book and sphatik Mala (Jain), packed in a premium gift box.",
@@ -226,7 +226,7 @@
     "draft": true,
     "images": [
       {
-        "url": "/images/packages/jain-navkar-mantra-package.webp",
+        "url": "/images/traditions/jain.webp",
         "alt": "Jain Navkar Mantra Package curated harmony gift set"
       },
       {
@@ -255,7 +255,7 @@
     "pricePaise": 389900,
     "compareAtPaise": 489600,
     "image": {
-      "url": "/images/packages/eid-celebration-package.webp",
+      "url": "/images/traditions/islamic.webp",
       "alt": "Eid Celebration Package curated harmony gift set"
     },
     "shortDesc": "4 curated pieces, including premium Attar, handcrafted Olive Wood Tasbih (99 Beads) and islamic Greeting Cards, packed in a premium gift box.",
@@ -273,7 +273,7 @@
     "draft": true,
     "images": [
       {
-        "url": "/images/packages/eid-celebration-package.webp",
+        "url": "/images/traditions/islamic.webp",
         "alt": "Eid Celebration Package curated harmony gift set"
       },
       {
@@ -302,7 +302,7 @@
     "pricePaise": 279900,
     "compareAtPaise": 349500,
     "image": {
-      "url": "/images/packages/tibetan-spiritual-package.webp",
+      "url": "/images/traditions/buddhist.webp",
       "alt": "Tibetan Spiritual Package curated harmony gift set"
     },
     "shortDesc": "5 curated pieces, including prayer Wheel, tibetan Prayer Flags and tibetan Incense, packed in a premium gift box.",
@@ -320,7 +320,7 @@
     "draft": true,
     "images": [
       {
-        "url": "/images/packages/tibetan-spiritual-package.webp",
+        "url": "/images/traditions/buddhist.webp",
         "alt": "Tibetan Spiritual Package curated harmony gift set"
       },
       {
@@ -349,7 +349,7 @@
     "pricePaise": 209900,
     "compareAtPaise": 259500,
     "image": {
-      "url": "/images/packages/christian-prayer-package.webp",
+      "url": "/images/traditions/christian.webp",
       "alt": "Christian Prayer Package curated harmony gift set"
     },
     "shortDesc": "5 curated pieces, including rosary, wooden Cross and prayer Journal (Christian), packed in a premium gift box.",
@@ -367,7 +367,7 @@
     "draft": true,
     "images": [
       {
-        "url": "/images/packages/christian-prayer-package.webp",
+        "url": "/images/traditions/christian.webp",
         "alt": "Christian Prayer Package curated harmony gift set"
       },
       {
@@ -396,7 +396,7 @@
     "pricePaise": 439900,
     "compareAtPaise": 554400,
     "image": {
-      "url": "/images/packages/positive-thinking-package.webp",
+      "url": "/images/hero/wellness.webp",
       "alt": "Positive Thinking Package curated harmony gift set"
     },
     "shortDesc": "6 curated pieces, including linen-Bound Daily Gratitude & Intention Journal, 30-Day Positive Living Affirmation Deck and polished Rose Quartz Sphere, packed in a premium gift box.",
@@ -412,7 +412,7 @@
     "draft": true,
     "images": [
       {
-        "url": "/images/packages/positive-thinking-package.webp",
+        "url": "/images/hero/wellness.webp",
         "alt": "Positive Thinking Package curated harmony gift set"
       },
       {
@@ -441,7 +441,7 @@
     "pricePaise": 319900,
     "compareAtPaise": 394500,
     "image": {
-      "url": "/images/packages/birthday-blessing-package.webp",
+      "url": "/images/hero/kit-builder.webp",
       "alt": "Birthday Blessing Package curated harmony gift set"
     },
     "shortDesc": "5 curated pieces, including personalized Keepsake, linen-Bound Daily Gratitude & Intention Journal and minimalist Brass Tea-Light Diya, packed in a premium gift box.",
@@ -459,7 +459,7 @@
     "draft": true,
     "images": [
       {
-        "url": "/images/packages/birthday-blessing-package.webp",
+        "url": "/images/hero/kit-builder.webp",
         "alt": "Birthday Blessing Package curated harmony gift set"
       },
       {

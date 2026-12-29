@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import {
   getAllProductSlugs,
-  getPackagesForProduct,
   getProductBySlug,
   getRelatedProducts,
 } from "@/lib/data/products";
@@ -11,7 +10,6 @@ import { SectionHeading } from "@/components/common/section-heading";
 import { Breadcrumb } from "@/components/ui/breadcrumb";
 import { ProductDetailClient } from "@/components/product/product-detail-client";
 import { ProductCard } from "@/components/product/product-card";
-import { PackageCard } from "@/components/package/package-card";
 import { RecentlyViewedStrip } from "@/components/product/recently-viewed-strip";
 
 export async function generateStaticParams() {
@@ -51,10 +49,7 @@ export default async function ProductDetailPage({
   const product = await getProductBySlug(slug);
   if (!product) notFound();
 
-  const [relatedProducts, includedPackages] = await Promise.all([
-    getRelatedProducts(product, 4),
-    getPackagesForProduct(product, 3),
-  ]);
+  const relatedProducts = await getRelatedProducts(product, 4);
 
   const productJsonLd = {
     "@context": "https://schema.org",
@@ -98,7 +93,7 @@ export default async function ProductDetailPage({
   };
 
   return (
-    <main className="py-10 pb-24 sm:py-12 lg:pb-16">
+    <main className="py-6 pb-20 sm:py-8 lg:pb-10">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}
@@ -108,7 +103,7 @@ export default async function ProductDetailPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
-      <Container className="space-y-14">
+      <Container className="space-y-8 sm:space-y-10">
         <Breadcrumb
           items={[
             { label: "Home", href: "/" },
@@ -119,31 +114,15 @@ export default async function ProductDetailPage({
 
         <ProductDetailClient product={product} />
 
-        {/* Included in Packages */}
-        {includedPackages.length > 0 && (
-          <section className="space-y-6 border-t border-brand-border pt-12">
-            <SectionHeading
-              eyebrow="Bundle & Save"
-              title="Included in These Packages"
-              subtitle="Curated tradition-safe sets featuring complementary pieces."
-            />
-            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-              {includedPackages.map((pkg) => (
-                <PackageCard key={pkg.id} pkg={pkg} />
-              ))}
-            </div>
-          </section>
-        )}
-
-        {/* Complete the Harmony (Tradition-Safe Related) */}
+        {/* Complete the Harmony (Tradition-Safe Related Individual Items) */}
         {relatedProducts.length > 0 && (
-          <section className="space-y-6 border-t border-brand-border pt-12">
+          <section className="space-y-5 border-t border-brand-border pt-8">
             <SectionHeading
               eyebrow="Tradition-Safe Pairing"
               title="Complete the Harmony"
               subtitle="Compatible items from the same tradition and universal wellness pieces."
             />
-            <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {relatedProducts.map((item) => (
                 <ProductCard key={item.id} product={item} />
               ))}

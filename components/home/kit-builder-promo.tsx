@@ -9,7 +9,7 @@ import { pageHero } from "@/lib/images";
 export function KitBuilderPromo() {
   const hero = pageHero("kit-builder");
   return (
-    <section className="py-14 sm:py-16">
+    <section className="py-7 sm:py-9">
       <Container>
         <Reveal>
           <div className="overflow-hidden rounded-[20px] border border-brand-border bg-brand-cream p-2.5 shadow-soft-lg sm:p-3">
@@ -24,7 +24,7 @@ export function KitBuilderPromo() {
                 />
               </div>
 
-              <div className="space-y-5 rounded-2xl bg-brand-green p-7 text-brand-cream sm:p-10 lg:col-span-6 lg:p-11">
+              <div className="space-y-4 rounded-2xl bg-brand-green p-5 text-brand-cream sm:p-7 lg:col-span-6 lg:p-8">
                 <p className="inline-block rounded-pill bg-brand-green-dark px-3 py-1 text-[11px] font-medium uppercase tracking-[0.2em] text-brand-gold-light">
                   5-Step Guided Builder
                 </p>

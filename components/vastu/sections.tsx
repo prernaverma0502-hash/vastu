@@ -32,8 +32,8 @@ export function Section({
   id?: string;
 }) {
   return (
-    <section id={id} className={cn("py-12 sm:py-16 lg:py-20", muted && "bg-brand-ivory/40", className)}>
-      <Container className="space-y-8">{children}</Container>
+    <section id={id} className={cn("py-7 sm:py-9 lg:py-10", muted && "bg-brand-ivory/40", className)}>
+      <Container className="space-y-5">{children}</Container>
     </section>
   );
 }

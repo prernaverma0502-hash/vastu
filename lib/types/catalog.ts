@@ -48,15 +48,44 @@ export interface ProductSummary {
   createdAt: string;
 }
 
+export interface ProductBenefit {
+  title: string;
+  description: string;
+}
+
+export interface ProductHowToStep {
+  step: number;
+  title: string;
+  description: string;
+}
+
+export interface ProductFaq {
+  question: string;
+  answer: string;
+}
+
+export interface ProductTrustBadge {
+  label: string;
+  sublabel?: string;
+}
+
 export interface ProductDetail extends ProductSummary {
   description: string;
   meaning: string;
   placementDirection: CompassDirection;
   placementGuide: string;
   careGuide: string;
+  careInstructions: string[];
   dimensions: string;
   weight: string;
   variants: ProductVariant[];
+  benefits: ProductBenefit[];
+  whoShouldUse: string[];
+  howToUseSteps: ProductHowToStep[];
+  specifications: Record<string, string>;
+  authenticityNote: string;
+  faqs: ProductFaq[];
+  trustBadges: ProductTrustBadge[];
 }
 
 export interface CategoryInfo {

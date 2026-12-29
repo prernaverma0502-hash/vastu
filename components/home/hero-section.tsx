@@ -7,7 +7,6 @@ import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { cn } from "@/lib/utils/cn";
 import { Container } from "@/components/common/container";
 import { Button } from "@/components/ui/button";
-import { pageHero } from "@/lib/images";
 
 interface HeroSlide {
   isBannerImage?: boolean;
@@ -23,7 +22,6 @@ interface HeroSlide {
 }
 
 export function HeroSection() {
-  const desktopHero = pageHero("home");
   const slides: HeroSlide[] = React.useMemo(
     () => [
       {
@@ -49,8 +47,9 @@ export function HeroSection() {
         badgeTop: "Save",
         badgeMain: "20%",
         badgeBottom: "TODAY",
-        image: desktopHero.src,
-        imageAlt: desktopHero.alt,
+        image: "/images/hero/vastu.webp",
+        imageAlt:
+          "Sunlit Vastu living room console with copper pyramid, brass tortoise, and natural greenery",
       },
       {
         eyebrow: "CUSTOMIZED FOR YOUR SPACE",
@@ -61,14 +60,23 @@ export function HeroSection() {
         badgeTop: "100%",
         badgeMain: "SAFE",
         badgeBottom: "CURATED",
-        image: "/images/packages/home-shanti-package.webp",
-        imageAlt: "Custom Vastu and spiritual harmony kit",
+        image: "/images/hero/kit-builder.webp",
+        imageAlt:
+          "Handcrafted walnut Vastu harmony gift box with golden brass pyramid, crystal ball, and journal",
       },
     ],
-    [desktopHero.alt, desktopHero.src]
+    []
   );
 
   const [activeSlide, setActiveSlide] = React.useState(0);
+
+  React.useEffect(() => {
+    const timer = window.setTimeout(() => {
+      setActiveSlide((prev) => (prev + 1) % slides.length);
+    }, 5000);
+    return () => window.clearTimeout(timer);
+  }, [activeSlide, slides.length]);
+
   const current = slides[activeSlide] ?? slides[0]!;
 
   return (
@@ -82,11 +90,14 @@ export function HeroSection() {
           <img
             src={current.image}
             alt={current.imageAlt}
-            className="block h-auto w-full object-contain sm:h-[235px] sm:object-cover sm:object-[left_35%] lg:h-[275px]"
+            loading="eager"
+            fetchPriority="high"
+            decoding="sync"
+            className="block h-[210px] w-full object-cover object-[left_35%] sm:h-[235px] lg:h-[275px]"
           />
         </Link>
       ) : (
-        <div className="relative flex items-center py-6 sm:h-[235px] sm:py-0 lg:h-[275px]">
+        <div className="relative flex h-[210px] items-center sm:h-[235px] lg:h-[275px]">
           <div className="absolute inset-0">
             <Image
               src={current.image}
@@ -98,12 +109,16 @@ export function HeroSection() {
             />
             <div
               aria-hidden
-              className="absolute inset-0 bg-gradient-to-r from-[#4B081B] via-[#681C2B]/88 to-[#D9A441]/15 lg:via-[#681C2B]/80 lg:to-transparent"
+              className="absolute inset-0 bg-gradient-to-r from-[#440515] via-[#4B081B]/72 via-45% to-transparent"
+            />
+            <div
+              aria-hidden
+              className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_78%_50%,rgba(248,214,102,0.18),transparent_58%)]"
             />
           </div>
 
           <Container className="relative z-10">
-            <div className="flex items-center justify-between gap-6 px-6 sm:px-8 lg:px-10">
+            <div className="flex items-center justify-between gap-6 px-9 pb-5 sm:px-10 sm:pb-0">
               <div className="max-w-xl space-y-2">
                 <p className="inline-block border-b border-brand-gold pb-0.5 text-[10px] font-semibold uppercase tracking-[0.22em] text-brand-gold-light sm:text-[11px]">
                   {current.eyebrow}

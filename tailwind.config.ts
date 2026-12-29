@@ -89,9 +89,14 @@ const config: Config = {
         pill: "999px",
       },
       boxShadow: {
-        soft: "0 4px 18px -4px rgb(138 77 84 / 0.10)",
-        "soft-lg": "0 16px 36px -10px rgb(138 77 84 / 0.18)",
-        "warm-hover": "0 16px 36px -10px rgb(138 77 84 / 0.18)",
+        soft: "0 1px 2px rgb(68 5 21 / 0.05), 0 6px 20px -6px rgb(91 11 31 / 0.11)",
+        "soft-lg":
+          "0 4px 12px -2px rgb(68 5 21 / 0.08), 0 18px 40px -12px rgb(91 11 31 / 0.18)",
+        "warm-hover":
+          "0 6px 16px -4px rgb(168 118 18 / 0.14), 0 20px 42px -12px rgb(91 11 31 / 0.20)",
+      },
+      transitionTimingFunction: {
+        luxury: "cubic-bezier(0.22, 1, 0.36, 1)",
       },
       keyframes: {
         "accordion-down": {

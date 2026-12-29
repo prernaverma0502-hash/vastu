@@ -21,7 +21,7 @@ const TAB_GROUPS: Array<{ value: ProductSummary["tabGroup"]; label: string }> = 
 
 export function PopularProductsTabs({ products }: PopularProductsTabsProps) {
   return (
-    <section className="border-t border-brand-border bg-brand-ivory/25 py-14 sm:py-16">
+    <section className="border-t border-brand-border bg-brand-ivory/25 py-7 sm:py-9">
       <Container>
         <Tabs defaultValue="vastu" className="w-full">
           <div className="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
@@ -38,8 +38,8 @@ export function PopularProductsTabs({ products }: PopularProductsTabsProps) {
           {TAB_GROUPS.map((tab) => {
             const groupItems = products.filter((p) => p.tabGroup === tab.value).slice(0, 4);
             return (
-              <TabsContent key={tab.value} value={tab.value} className="mt-8">
-                <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              <TabsContent key={tab.value} value={tab.value} className="mt-5">
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
                   {groupItems.map((product) => (
                     <ProductCard key={product.id} product={product} />
                   ))}
@@ -49,7 +49,7 @@ export function PopularProductsTabs({ products }: PopularProductsTabsProps) {
           })}
         </Tabs>
 
-        <div className="mt-8 text-center">
+        <div className="mt-5 text-center">
           <Button asChild variant="secondary">
             <Link href="/shop">Browse Full Catalogue →</Link>
           </Button>

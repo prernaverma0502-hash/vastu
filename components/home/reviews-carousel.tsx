@@ -36,7 +36,7 @@ export function ReviewsCarousel({ reviews }: ReviewsCarouselProps) {
   }, [emblaApi, onSelect]);
 
   return (
-    <section className="border-t border-brand-border py-14 sm:py-16">
+    <section className="border-t border-brand-border py-7 sm:py-9">
       <Container>
         <SectionHeading
           eyebrow="Community Voices"
@@ -67,30 +67,32 @@ export function ReviewsCarousel({ reviews }: ReviewsCarouselProps) {
           }
         />
 
-        <div ref={emblaRef} className="mt-8 overflow-hidden">
-          <div className="-ml-4 flex">
+        <div ref={emblaRef} className="mt-5 overflow-hidden">
+          <div className="-ml-4 flex items-stretch">
             {reviews.map((rev) => (
               <div
                 key={rev.id}
-                className="min-w-0 flex-[0_0_85%] pl-4 sm:flex-[0_0_50%] lg:flex-[0_0_33.333%]"
+                className="min-w-0 flex-[0_0_88%] pl-4 sm:flex-[0_0_50%] lg:flex-[0_0_33.333%]"
               >
-                <article className="flex h-full flex-col justify-between rounded-card border border-brand-border bg-brand-surface p-6 shadow-soft">
-                  <div className="space-y-3">
-                    <div className="flex items-center justify-between">
+                <article className="flex h-full min-w-0 flex-col justify-between gap-2.5 rounded-2xl border border-brand-border bg-brand-surface p-4 shadow-soft">
+                  <div className="min-w-0 space-y-2">
+                    <div className="flex items-center justify-between gap-2">
                       <RatingStars rating={rev.rating} />
-                      <Quote className="h-4 w-4 text-brand-gold" aria-hidden />
+                      <Quote className="h-4 w-4 shrink-0 text-brand-gold" aria-hidden />
                     </div>
-                    <h3 className="font-serif text-lg font-semibold text-brand-text">
+                    <h3 className="line-clamp-1 font-serif text-base font-semibold leading-snug text-brand-text sm:text-lg">
                       {rev.title}
                     </h3>
-                    <p className="text-sm leading-relaxed text-brand-muted">{rev.body}</p>
+                    <p className="line-clamp-3 text-xs leading-relaxed text-brand-muted sm:text-sm">
+                      {rev.body}
+                    </p>
                   </div>
 
-                  <div className="mt-5 border-t border-brand-border/70 pt-3 text-xs">
-                    <p className="font-medium text-brand-text">
+                  <div className="mt-auto border-t border-brand-border/70 pt-2.5 text-xs">
+                    <p className="truncate font-medium text-brand-text">
                       {rev.author} · <span className="text-brand-muted">{rev.location}</span>
                     </p>
-                    <p className="mt-0.5 text-brand-gold-dark">{rev.itemName}</p>
+                    <p className="mt-0.5 truncate text-brand-gold-dark">{rev.itemName}</p>
                   </div>
                 </article>
               </div>

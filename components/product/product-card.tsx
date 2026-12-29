@@ -21,11 +21,15 @@ interface ProductCardProps {
   className?: string;
 }
 
-export function ProductCard({ product, className }: ProductCardProps) {
+export const ProductCard = React.memo(function ProductCard({
+  product,
+  className,
+}: ProductCardProps) {
   const router = useRouter();
   const storeCurrency = useCurrencyStore((s) => s.currency);
   const addItem = useCartStore((s) => s.addItem);
-  const { toggle, has } = useWishlistStore();
+  const isWishlistedStore = useWishlistStore((s) => s.productIds.includes(product.id));
+  const toggle = useWishlistStore((s) => s.toggle);
   const [mounted, setMounted] = React.useState(false);
 
   React.useEffect(() => {
@@ -33,7 +37,7 @@ export function ProductCard({ product, className }: ProductCardProps) {
   }, []);
 
   const activeCurrency: CurrencyCode = mounted ? storeCurrency : "INR";
-  const wishlisted = mounted ? has(product.id) : false;
+  const wishlisted = mounted ? isWishlistedStore : false;
 
   const resolvedPrimary = productImage(product, 0);
   const resolvedSecondary = product.images?.[1] ? productImage(product, 1) : resolvedPrimary;
@@ -96,12 +100,12 @@ export function ProductCard({ product, className }: ProductCardProps) {
   return (
     <article
       className={cn(
-        "group flex h-full flex-col overflow-hidden rounded-2xl border border-brand-border bg-brand-surface shadow-soft transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-gold/70 hover:shadow-soft-lg",
+        "group flex h-full min-w-0 flex-col overflow-hidden rounded-2xl border border-brand-border bg-brand-surface shadow-soft transition-[transform,border-color,box-shadow] duration-300 ease-luxury hover:-translate-y-0.5 hover:border-brand-gold/70 hover:shadow-warm-hover",
         className
       )}
     >
       {/* Image */}
-      <div className="relative aspect-[4/3] w-full overflow-hidden bg-brand-ivory">
+      <div className="relative aspect-[4/3] w-full shrink-0 overflow-hidden bg-brand-ivory">
         <Link href={`/product/${product.slug}`} className="block h-full w-full">
           <Image
             src={primaryImage.url}
@@ -142,7 +146,7 @@ export function ProductCard({ product, className }: ProductCardProps) {
           onClick={handleToggleWishlist}
           aria-label={wishlisted ? `Remove ${product.name} from wishlist` : `Save ${product.name} to wishlist`}
           className={cn(
-            "absolute right-2.5 top-2.5 flex h-8 w-8 items-center justify-center rounded-full border bg-white/95 shadow-sm transition-all hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green",
+            "absolute right-2.5 top-2.5 flex h-8 w-8 items-center justify-center rounded-full border bg-white/95 shadow-sm transition-[transform,color,border-color] duration-200 hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green",
             wishlisted
               ? "border-brand-green text-brand-green"
               : "border-brand-border text-brand-muted hover:text-brand-green"
@@ -153,17 +157,19 @@ export function ProductCard({ product, className }: ProductCardProps) {
       </div>
 
       {/* Body */}
-      <div className="flex flex-1 flex-col justify-between gap-3 p-4 sm:p-5">
-        <div className="space-y-2">
+      <div className="flex min-w-0 flex-1 flex-col justify-between gap-2 p-3 sm:p-3.5">
+        <div className="min-w-0 space-y-1">
           <div className="flex items-center justify-between gap-2 text-[11px]">
-            <span className="inline-flex items-center gap-1 font-medium text-brand-muted">
-              <span aria-hidden>{traditionMeta.symbol}</span>
-              {traditionMeta.label}
+            <span className="inline-flex min-w-0 items-center gap-1 font-medium text-brand-muted">
+              <span aria-hidden className="shrink-0">{traditionMeta.symbol}</span>
+              <span className="truncate">{traditionMeta.label}</span>
             </span>
             <span
               className={cn(
-                "font-medium",
-                product.inStock ? "text-[#1E6B3A]" : "text-destructive"
+                "shrink-0 rounded-full border px-2 py-0.5 text-[10px] font-semibold leading-none",
+                product.inStock
+                  ? "border-[#BFE2CC] bg-[#E7F4EC] text-[#155E31]"
+                  : "border-[#F2C6C6] bg-[#FBEAEA] text-[#9E2424]"
               )}
             >
               {product.inStock ? "In Stock" : "Out of Stock"}
@@ -171,23 +177,23 @@ export function ProductCard({ product, className }: ProductCardProps) {
           </div>
 
           <Link href={`/product/${product.slug}`} className="block">
-            <h3 className="line-clamp-2 font-serif text-lg font-semibold leading-snug text-brand-text transition-colors group-hover:text-brand-green">
+            <h3 className="line-clamp-2 font-serif text-base font-semibold leading-snug text-brand-text transition-colors group-hover:text-brand-green">
               {product.name}
             </h3>
           </Link>
 
-          <div className="flex items-center gap-1">
-            <Star className="h-3.5 w-3.5 fill-brand-gold text-brand-gold" />
-            <span className="text-xs font-semibold text-brand-text">
+          <div className="flex flex-wrap items-center gap-1">
+            <Star className="h-3.5 w-3.5 shrink-0 fill-brand-gold text-brand-gold" />
+            <span className="text-xs font-bold text-brand-text">
               {product.rating.toFixed(1)}
             </span>
             <span className="text-xs text-brand-muted">({product.reviewCount} reviews)</span>
           </div>
         </div>
 
-        <div className="space-y-3 pt-1">
-          <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
-            <span className="font-sans text-xl font-bold tabular-nums text-brand-green-dark">
+        <div className="mt-auto space-y-2 border-t border-brand-border/60 pt-2">
+          <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+            <span className="font-sans text-lg font-bold tabular-nums text-brand-text">
               {formatMoney(product.pricePaise, activeCurrency)}
             </span>
             {hasDiscount && (
@@ -196,7 +202,7 @@ export function ProductCard({ product, className }: ProductCardProps) {
                   {formatMoney(product.compareAtPaise!, activeCurrency)}
                 </span>
                 {discountPercent > 0 && (
-                  <span className="rounded bg-brand-gold/25 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-brand-text">
+                  <span className="whitespace-nowrap rounded bg-brand-gold/25 px-1.5 py-0.5 text-[10px] font-bold text-brand-green-dark">
                     {discountPercent}% OFF
                   </span>
                 )}
@@ -204,30 +210,30 @@ export function ProductCard({ product, className }: ProductCardProps) {
             )}
           </div>
 
-          <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2 sm:gap-2.5">
+          <div className="grid grid-cols-[repeat(auto-fit,minmax(100px,1fr))] gap-1.5">
             <button
               type="button"
               onClick={handleQuickAdd}
               disabled={!product.inStock}
-              className="inline-flex h-8 items-center justify-center gap-1.5 rounded-lg border border-brand-border bg-brand-surface px-2 text-[11px] font-medium text-brand-text transition-colors hover:border-brand-green hover:bg-brand-ivory disabled:cursor-not-allowed disabled:opacity-50 sm:h-10 sm:px-3 sm:text-xs"
+              className="inline-flex h-8 min-w-0 items-center justify-center gap-1.5 rounded-lg border border-brand-green/35 bg-white px-2 text-xs font-semibold text-[#2B0C14] transition-colors hover:border-brand-green hover:bg-brand-ivory focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-green disabled:cursor-not-allowed disabled:opacity-45"
             >
-              <ShoppingCart className="h-3.5 w-3.5 shrink-0" />
-              <span className="whitespace-nowrap">Add to Cart</span>
+              <ShoppingCart className="h-3.5 w-3.5 shrink-0 text-brand-green" />
+              <span className="truncate">Add to Cart</span>
             </button>
             <button
               type="button"
               onClick={handleBuyNow}
               disabled={!product.inStock}
-              className="inline-flex h-8 items-center justify-center rounded-lg bg-brand-gold px-2 text-[11px] font-semibold text-brand-text shadow-sm transition-colors hover:bg-brand-gold-light disabled:cursor-not-allowed disabled:opacity-50 sm:h-10 sm:px-3 sm:text-xs"
+              className="inline-flex h-8 min-w-0 items-center justify-center rounded-lg bg-brand-green px-2 text-xs font-semibold text-[#FFFBF4] shadow-sm transition-colors hover:bg-brand-green-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold disabled:cursor-not-allowed disabled:opacity-45"
             >
-              Buy Now
+              <span className="truncate">Buy Now</span>
             </button>
           </div>
         </div>
       </div>
     </article>
   );
-}
+});
 
 export function ProductCardSkeleton() {
   return (

@@ -25,6 +25,9 @@ const Image = React.forwardRef<HTMLImageElement, ImageProps>(function Image(
 ) {
   const url = typeof src === "string" ? src : src.src;
   const [useFallback, setUseFallback] = React.useState(false);
+  React.useEffect(() => {
+    setUseFallback(false);
+  }, [url]);
   const hasTwin =
     !useFallback &&
     url.startsWith("/images/") &&

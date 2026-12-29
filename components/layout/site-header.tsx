@@ -48,9 +48,12 @@ const SEARCH_CATEGORIES = [
 export function SiteHeader({ menuItems, settings }: SiteHeaderProps) {
   const router = useRouter();
   const pathname = usePathname();
-  const { cartDrawerOpen, setCartDrawerOpen } = useUiStore();
-  const cartItems = useCartStore((s) => s.items);
-  const wishlistIds = useWishlistStore((s) => s.productIds);
+  const cartDrawerOpen = useUiStore((s) => s.cartDrawerOpen);
+  const setCartDrawerOpen = useUiStore((s) => s.setCartDrawerOpen);
+  const rawCartCount = useCartStore((s) =>
+    s.items.reduce((sum, item) => sum + item.qty, 0)
+  );
+  const rawWishlistCount = useWishlistStore((s) => s.productIds.length);
   const user = useAuthStore((s) => s.user);
 
   const [mounted, setMounted] = React.useState(false);
@@ -65,8 +68,8 @@ export function SiteHeader({ menuItems, settings }: SiteHeaderProps) {
     if (cartDrawerOpen) setCartEverOpened(true);
   }, [cartDrawerOpen]);
 
-  const cartCount = mounted ? cartItems.reduce((sum, item) => sum + item.qty, 0) : 0;
-  const wishlistCount = mounted ? wishlistIds.length : 0;
+  const cartCount = mounted ? rawCartCount : 0;
+  const wishlistCount = mounted ? rawWishlistCount : 0;
 
   const [scrolled, setScrolled] = React.useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = React.useState(false);
@@ -182,8 +185,9 @@ export function SiteHeader({ menuItems, settings }: SiteHeaderProps) {
 
       <header
         className={cn(
-          "sticky top-0 z-40 border-b border-brand-gold/40 bg-brand-green text-brand-cream transition-shadow",
-          scrolled && "shadow-soft-lg"
+          "sticky top-0 z-40 border-b border-brand-gold/40 bg-brand-green text-brand-cream transition-[background-color,box-shadow,border-color] duration-300 ease-out",
+          scrolled &&
+            "border-brand-gold/55 bg-brand-green/95 shadow-soft-lg backdrop-blur-md"
         )}
       >
         <Container>
@@ -194,7 +198,7 @@ export function SiteHeader({ menuItems, settings }: SiteHeaderProps) {
                 type="button"
                 onClick={() => setMobileMenuOpen(true)}
                 aria-label="Open navigation menu"
-                className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-brand-cream transition-colors hover:bg-brand-green-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold lg:hidden"
+                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-brand-cream transition-colors hover:bg-brand-green-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold lg:hidden"
               >
                 <Menu className="h-5 w-5" />
               </button>
@@ -279,13 +283,28 @@ export function SiteHeader({ menuItems, settings }: SiteHeaderProps) {
                             <Link
                               href={item.href}
                               onClick={() => setDropdownOpen(false)}
-                              className="flex items-center justify-between gap-3 px-4 py-2.5 text-left transition-colors hover:bg-brand-ivory/60"
+                              className="flex items-center justify-between gap-3 px-3.5 py-2 text-left transition-colors hover:bg-brand-ivory/60"
                             >
-                              <div>
-                                <p className="text-sm font-medium text-brand-text">{item.title}</p>
-                                <p className="text-xs text-brand-muted">{item.subtitle}</p>
+                              <div className="flex min-w-0 items-center gap-2.5">
+                                {item.image && (
+                                  <img
+                                    src={item.image}
+                                    alt=""
+                                    loading="lazy"
+                                    decoding="async"
+                                    className="h-10 w-10 shrink-0 rounded-lg border border-brand-border/70 bg-brand-ivory object-cover"
+                                  />
+                                )}
+                                <div className="min-w-0">
+                                  <p className="truncate text-sm font-medium text-brand-text">
+                                    {item.title}
+                                  </p>
+                                  <p className="truncate text-xs text-brand-muted">
+                                    {item.subtitle}
+                                  </p>
+                                </div>
                               </div>
-                              <span className="rounded-pill bg-brand-ivory px-2.5 py-0.5 text-[11px] font-medium text-brand-green">
+                              <span className="shrink-0 rounded-pill bg-brand-ivory px-2.5 py-0.5 text-[11px] font-medium text-brand-green">
                                 {item.type}
                               </span>
                             </Link>
@@ -349,7 +368,7 @@ export function SiteHeader({ menuItems, settings }: SiteHeaderProps) {
                   strokeLinecap="round"
                 />
               </svg>
-              <span className="whitespace-nowrap font-serif text-base font-semibold tracking-[0.14em] text-brand-gold-light sm:text-lg">
+              <span className="whitespace-nowrap font-serif text-sm font-semibold tracking-[0.1em] text-brand-gold-light sm:text-lg sm:tracking-[0.14em]">
                 SOUL &amp; HARMONY
               </span>
             </Link>
@@ -360,7 +379,7 @@ export function SiteHeader({ menuItems, settings }: SiteHeaderProps) {
                 type="button"
                 onClick={() => setMobileSearchOpen((prev) => !prev)}
                 aria-label="Toggle search"
-                className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-brand-cream transition-colors hover:bg-brand-green-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold lg:hidden"
+                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-brand-cream transition-colors hover:bg-brand-green-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold lg:hidden"
               >
                 <Search className="h-5 w-5" />
               </button>
@@ -464,24 +483,62 @@ export function SiteHeader({ menuItems, settings }: SiteHeaderProps) {
 
           {/* Mobile Expandable Search */}
           {mobileSearchOpen && (
-            <form onSubmit={handleSearchSubmit} className="pb-3 lg:hidden" role="search">
-              <div className="flex h-10 overflow-hidden rounded-lg border border-brand-gold/50 bg-white">
-                <input
-                  type="search"
-                  value={query}
-                  onChange={(e) => setQuery(e.target.value)}
-                  placeholder="Search Vastu products, kits, packages..."
-                  className="h-full flex-1 bg-white px-3.5 text-sm text-brand-text placeholder:text-brand-muted/75 focus:outline-none"
-                />
-                <button
-                  type="submit"
-                  aria-label="Search"
-                  className="inline-flex h-full w-11 items-center justify-center bg-brand-gold text-brand-text"
-                >
-                  <Search className="h-4 w-4" />
-                </button>
-              </div>
-            </form>
+            <div className="pb-3 lg:hidden">
+              <form onSubmit={handleSearchSubmit} role="search">
+                <div className="flex h-10 overflow-hidden rounded-lg border border-brand-gold/50 bg-white">
+                  <input
+                    type="search"
+                    value={query}
+                    onChange={(e) => setQuery(e.target.value)}
+                    placeholder="Search Vastu products, kits, packages..."
+                    className="h-full flex-1 bg-white px-3.5 text-sm text-brand-text placeholder:text-brand-muted/75 focus:outline-none"
+                  />
+                  <button
+                    type="submit"
+                    aria-label="Search"
+                    className="inline-flex h-full w-11 items-center justify-center bg-brand-gold text-brand-text"
+                  >
+                    <Search className="h-4 w-4" />
+                  </button>
+                </div>
+              </form>
+              {query.trim() && suggestions.length > 0 && (
+                <ul className="mt-1.5 divide-y divide-brand-border/60 overflow-hidden rounded-xl border border-brand-border bg-brand-surface text-brand-text shadow-soft-lg">
+                  {suggestions.map((item) => (
+                    <li key={`mobile-${item.id}`}>
+                      <Link
+                        href={item.href}
+                        onClick={() => setMobileSearchOpen(false)}
+                        className="flex items-center justify-between gap-2.5 px-3 py-2 text-left transition-colors hover:bg-brand-ivory/60"
+                      >
+                        <div className="flex min-w-0 items-center gap-2.5">
+                          {item.image && (
+                            <img
+                              src={item.image}
+                              alt=""
+                              loading="lazy"
+                              decoding="async"
+                              className="h-10 w-10 shrink-0 rounded-lg border border-brand-border/70 bg-brand-ivory object-cover"
+                            />
+                          )}
+                          <div className="min-w-0">
+                            <p className="truncate text-sm font-medium text-brand-text">
+                              {item.title}
+                            </p>
+                            <p className="truncate text-xs text-brand-muted">
+                              {item.subtitle}
+                            </p>
+                          </div>
+                        </div>
+                        <span className="shrink-0 rounded-pill bg-brand-ivory px-2 py-0.5 text-[10.5px] font-medium text-brand-green">
+                          {item.type}
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
           )}
         </Container>
 

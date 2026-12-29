@@ -13,7 +13,7 @@ const PLANS = [
 
 export function SubscriptionsStrip() {
   return (
-    <section className="border-y border-brand-border bg-brand-ivory/50 py-14 sm:py-16">
+    <section className="border-y border-brand-border bg-brand-ivory/50 py-7 sm:py-9">
       <Container>
         <SectionHeading
           eyebrow="Subscriptions"
@@ -29,20 +29,22 @@ export function SubscriptionsStrip() {
           }
         />
 
-        <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-5 grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
           {PLANS.map((plan) => (
             <Link
               key={plan.name}
               href="/subscriptions"
-              className="group rounded-card border border-brand-border bg-brand-surface p-5 shadow-soft transition-all hover:border-brand-gold hover:shadow-soft-lg"
+              className="group flex h-full min-w-0 flex-col rounded-2xl border border-brand-border bg-brand-surface p-3.5 shadow-soft transition-[transform,border-color,box-shadow] duration-300 ease-luxury hover:border-brand-gold hover:shadow-soft-lg"
             >
-              <span className="inline-block rounded-pill bg-brand-ivory px-2.5 py-0.5 text-[11px] font-medium text-brand-green">
+              <span className="inline-block w-fit rounded-pill bg-brand-ivory px-2.5 py-0.5 text-[11px] font-medium text-brand-green">
                 {plan.tag}
               </span>
-              <h3 className="mt-3 font-serif text-xl font-semibold text-brand-text group-hover:text-brand-green">
+              <h3 className="mt-2 line-clamp-1 font-serif text-lg font-semibold leading-snug text-brand-text group-hover:text-brand-green sm:text-xl">
                 {plan.name}
               </h3>
-              <p className="mt-1 text-xs leading-relaxed text-brand-muted">{plan.desc}</p>
+              <p className="mt-0.5 line-clamp-2 text-xs leading-snug text-brand-muted">
+                {plan.desc}
+              </p>
             </Link>
           ))}
         </div>

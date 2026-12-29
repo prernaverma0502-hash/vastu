@@ -34,7 +34,95 @@
     "shortDesc": "Hand-finished solid copper pyramid for North-East and entrance balance.",
     "inStock": true,
     "isBestseller": true,
-    "createdAt": "2026-10-01"
+    "createdAt": "2026-10-01",
+    "placementDirection": "NE",
+    "dimensions": "9 cm × 9 cm × 6.5 cm (Standard)",
+    "weight": "Approx. 380 g",
+    "trustBadges": [
+      { "label": "Vastu-Aligned", "sublabel": "Traditional geometry" },
+      { "label": "Pure Copper", "sublabel": "Artisan hand-finished" },
+      { "label": "7-Day Returns", "sublabel": "Hassle-free exchange" },
+      { "label": "COD & Secure Pay", "sublabel": "Fast dispatch" }
+    ],
+    "benefits": [
+      {
+        "title": "Balances Entrance & North-East Energy",
+        "description": "Traditionally placed near the main entrance or Ishan Kon (North-East) to support calm, unobstructed flow in the home."
+      },
+      {
+        "title": "Supports Focus & Grounded Decision-Making",
+        "description": "Ideal for home offices and study corners where clarity, stability, and steady momentum are valued."
+      },
+      {
+        "title": "Non-Structural Vastu Remedy",
+        "description": "Offers a simple, clutter-free Vastu placement option without renovations or structural changes."
+      },
+      {
+        "title": "Timeless Handcrafted Copper Finish",
+        "description": "Crafted from solid copper that develops a warm natural patina over time while elevating your interior decor."
+      }
+    ],
+    "whoShouldUse": [
+      "Homeowners seeking North-East or entrance Vastu balance",
+      "Families moving into a new flat or house (Griha Pravesh)",
+      "Business owners & professionals setting up a study or office desk",
+      "Anyone looking for a compact, non-structural Vastu accent"
+    ],
+    "howToUseSteps": [
+      {
+        "step": 1,
+        "title": "Unbox & Gently Wipe Clean",
+        "description": "Remove from the keepsake box and wipe the copper surface with a clean, soft dry cloth."
+      },
+      {
+        "step": 2,
+        "title": "Choose the Ideal Vastu Zone",
+        "description": "Place on a clean, uncluttered surface in the North-East corner, near the main entrance console, or on your work desk."
+      },
+      {
+        "step": 3,
+        "title": "Set a Calm Intention",
+        "description": "Morning after bath is traditionally preferred; spend a quiet moment setting your intention for harmony and clarity in the space."
+      },
+      {
+        "step": 4,
+        "title": "Keep the Area Clutter-Free",
+        "description": "Avoid stacking papers or heavy objects directly over the pyramid and dust lightly once a week."
+      }
+    ],
+    "careInstructions": [
+      "Dust gently once a week using a soft, dry cotton or microfiber cloth.",
+      "To restore natural copper shine, rub lightly with lemon and baking soda paste, rinse briefly, and dry immediately.",
+      "Avoid harsh chemical cleaners, abrasive scrubbers, or prolonged exposure to standing water."
+    ],
+    "specifications": {
+      "Material": "Solid Hand-Finished Pure Copper",
+      "Dimensions": "9 cm × 9 cm × 6.5 cm (Standard)",
+      "Weight": "Approx. 380 g",
+      "Recommended Zone": "North-East (NE) / Main Entrance / Study Desk",
+      "Tradition": "Vastu Shastra",
+      "Finish": "Polished Artisan Copper",
+      "Origin": "Handcrafted in India"
+    },
+    "authenticityNote": "Each Pure Copper Vastu Pyramid is individually inspected for geometric symmetry, solid copper gauge, and clean edge finishing before dispatch in protective, plastic-free packaging.",
+    "faqs": [
+      {
+        "question": "Where should I place the Pure Copper Vastu Pyramid at home?",
+        "answer": "It is traditionally placed in the North-East (Ishan Kon) corner, near the main entrance console, or on an office/study desk on a clean, elevated surface."
+      },
+      {
+        "question": "Is this pyramid made of pure copper or copper-plated metal?",
+        "answer": "It is crafted from solid hand-finished copper, not thin electroplated iron or plastic."
+      },
+      {
+        "question": "Do I need a complex ritual before placing it?",
+        "answer": "No complex ritual is required. Simply wipe it with a clean dry cloth, place it in a tidy North-East or entrance spot in the morning, and set a calm intention."
+      },
+      {
+        "question": "What if I want to return or exchange the item?",
+        "answer": "Unused items in original packaging are eligible for a hassle-free 7-day return or replacement."
+      }
+    ]
   },
   {
     "id": "prod-2",
@@ -103,7 +191,95 @@
     "shortDesc": "Classic grounding piece for North-facing living rooms and study desks.",
     "inStock": true,
     "isBestseller": true,
-    "createdAt": "2026-09-12"
+    "createdAt": "2026-09-12",
+    "placementDirection": "N",
+    "dimensions": "11 cm × 7.5 cm × 4.5 cm (with Engraved Plate)",
+    "weight": "Approx. 460 g",
+    "trustBadges": [
+      { "label": "Vastu-Aligned", "sublabel": "North-zone classic" },
+      { "label": "Solid Brass", "sublabel": "Artisan engraved" },
+      { "label": "7-Day Returns", "sublabel": "Hassle-free exchange" },
+      { "label": "COD & Secure Pay", "sublabel": "Fast dispatch" }
+    ],
+    "benefits": [
+      {
+        "title": "Symbol of Career Stability & Longevity",
+        "description": "In Vastu tradition, the brass tortoise represents steady, grounded progress in career, business, and long-term goals."
+      },
+      {
+        "title": "Anchors North & Living Room Zones",
+        "description": "Paired with its engraved brass plate, it sits neatly in the North zone of your living room, office cabin, or study desk."
+      },
+      {
+        "title": "Ready-to-Display Engraved Plate Included",
+        "description": "Comes with a matching solid brass plate so you can place it with a little clean water or dry as a dignified desk accent."
+      },
+      {
+        "title": "Heirloom-Grade Brass Craftsmanship",
+        "description": "Cast and hand-engraved by Indian metal artisans for reassuring weight and crisp shell detailing."
+      }
+    ],
+    "whoShouldUse": [
+      "Working professionals seeking steady career growth and focus",
+      "Business owners & entrepreneurs arranging an office desk or cabin",
+      "Students looking for a calm, grounding study-table companion",
+      "Homeowners wanting a traditional North-zone Vastu accent"
+    ],
+    "howToUseSteps": [
+      {
+        "step": 1,
+        "title": "Clean Gently Before Placement",
+        "description": "Wipe both the brass tortoise and engraved plate with a clean, soft cloth."
+      },
+      {
+        "step": 2,
+        "title": "Place in the North or Living Room Zone",
+        "description": "Position the plate on a clean table in the North direction of your living room, office, or study desk, facing inward toward the room."
+      },
+      {
+        "step": 3,
+        "title": "Optional Water Accent",
+        "description": "If placing with water as traditionally practiced, pour a thin layer of clean water in the plate (just touching the feet) and refresh it regularly."
+      },
+      {
+        "step": 4,
+        "title": "Maintain Weekly Care",
+        "description": "Keep the surface dust-free and dry thoroughly whenever refreshing water to preserve the brass sheen."
+      }
+    ],
+    "careInstructions": [
+      "Wipe with a soft dry cotton cloth to remove everyday dust.",
+      "If used with water in the plate, refresh the water every 2–3 days and wipe dry periodically to avoid mineral marks.",
+      "Use mild brass polish or pitambari occasionally; avoid harsh chemical detergents."
+    ],
+    "specifications": {
+      "Material": "Solid Cast & Hand-Engraved Brass",
+      "Dimensions": "11 cm × 7.5 cm × 4.5 cm (with Plate)",
+      "Weight": "Approx. 460 g",
+      "Recommended Zone": "North (N) / Living Room / Office Desk",
+      "Tradition": "Vastu Shastra",
+      "Includes": "1 Brass Tortoise + 1 Engraved Brass Plate",
+      "Origin": "Handcrafted in India"
+    },
+    "authenticityNote": "Every Brass Tortoise with Plate is solid-cast, hand-finished, and quality-checked for detailing, balance, and clean edges before protective dispatch.",
+    "faqs": [
+      {
+        "question": "Which direction should the Brass Vastu Tortoise face?",
+        "answer": "It is traditionally placed in the North zone of your home, living room, or office, with the tortoise facing inward toward the room."
+      },
+      {
+        "question": "Is the engraved brass plate included?",
+        "answer": "Yes, the matching engraved brass plate is included with every unit."
+      },
+      {
+        "question": "Do I have to keep water in the plate?",
+        "answer": "Keeping a small layer of clean water is optional. You can also display it dry on a study desk, console, or office shelf."
+      },
+      {
+        "question": "What is the shipping and return policy?",
+        "answer": "Orders dispatch within 24–48 business hours with free India shipping over ₹1,499 and a 7-day easy return window for unused items."
+      }
+    ]
   },
   {
     "id": "prod-5",
@@ -599,7 +775,7 @@
     "reviewCount": 18,
     "images": [
       {
-        "url": "/images/products/brass-wealth-bowl.webp",
+        "url": "/images/products/brass-wealth-bowl-raw.jpg",
         "alt": "Brass Wealth Bowl — wall art & home decor in brass"
       }
     ],

@@ -48,8 +48,8 @@ export function Reveal({ children, delay = 0, className }: RevealProps) {
       ref={ref}
       style={delay ? { transitionDelay: `${Math.round(delay * 1000)}ms` } : undefined}
       className={cn(
-        "transition-all duration-500 ease-out motion-reduce:transform-none motion-reduce:transition-none",
-        visible ? "translate-y-0 opacity-100" : "translate-y-[14px] opacity-0",
+        "transition-[transform,opacity] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transform-none motion-reduce:transition-none",
+        visible ? "translate-y-0 opacity-100" : "translate-y-[12px] opacity-0",
         className
       )}
     >

@@ -25,12 +25,21 @@ function toPath(href: Href): string {
 }
 
 const Link = React.forwardRef<HTMLAnchorElement, LinkProps>(function Link(
-  { href, prefetch: _prefetch, scroll, replace, onMouseEnter, onTouchStart, ...rest },
+  { href, prefetch: _prefetch, scroll, replace, onMouseEnter, onTouchStart, onFocus, ...rest },
   ref
 ) {
   const to = toPath(href);
   if (/^(https?:|mailto:|tel:|#)/.test(to) || rest.target === "_blank" || rest.download !== undefined) {
-    return <a ref={ref} href={to} onMouseEnter={onMouseEnter} onTouchStart={onTouchStart} {...rest} />;
+    return (
+      <a
+        ref={ref}
+        href={to}
+        onMouseEnter={onMouseEnter}
+        onTouchStart={onTouchStart}
+        onFocus={onFocus}
+        {...rest}
+      />
+    );
   }
   return (
     <RouterLink
@@ -45,6 +54,10 @@ const Link = React.forwardRef<HTMLAnchorElement, LinkProps>(function Link(
       onTouchStart={(e) => {
         preloadRoute(to);
         onTouchStart?.(e);
+      }}
+      onFocus={(e) => {
+        preloadRoute(to);
+        onFocus?.(e);
       }}
       {...rest}
     />

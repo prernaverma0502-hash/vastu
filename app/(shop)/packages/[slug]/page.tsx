@@ -9,8 +9,9 @@ import { Container } from "@/components/common/container";
 import { SectionHeading } from "@/components/common/section-heading";
 import { Breadcrumb } from "@/components/ui/breadcrumb";
 import { PackageDetailClient } from "@/components/package/package-detail-client";
-import { PackagesGridCard } from "@/components/package/packages-grid-card";
+import { getPackageRating, PackagesGridCard } from "@/components/package/packages-grid-card";
 import { DynamicPackageDetail } from "@/components/package/dynamic-package-detail";
+import { ProductReviewsSection } from "@/components/product/product-reviews-section";
 
 export async function generateStaticParams() {
   const slugs = await getAllPackageSlugs();
@@ -47,6 +48,7 @@ export default async function PackageDetailPage({
   }
 
   const similarPackages = await getSimilarPackages(pkg, 3);
+  const pkgRating = getPackageRating(pkg);
 
   const productJsonLd = {
     "@context": "https://schema.org",
@@ -80,6 +82,13 @@ export default async function PackageDetailPage({
         />
 
         <PackageDetailClient pkg={pkg} />
+
+        <ProductReviewsSection
+          productSlug={`package-${pkg.slug}`}
+          productName={pkg.name}
+          rating={pkgRating.rating}
+          reviewCount={pkgRating.reviewCount}
+        />
 
         {similarPackages.length > 0 && (
           <section className="space-y-6 border-t border-brand-border pt-12">

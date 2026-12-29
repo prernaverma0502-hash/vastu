@@ -3,7 +3,42 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 import productsData from "@/data/products.json";
+import packagesData from "@/data/packages.json";
 import type { ProductSummary } from "@/lib/types/catalog";
+
+const DEMO_PACKAGE_COMPONENT_IDS = [
+  "prod-1",
+  "prod-3",
+  "prod-5",
+  "prod-7",
+  "prod-14",
+  "prod-15",
+  "prod-17",
+  "prod-18",
+  "prod-22",
+  "prod-23",
+  "prod-24",
+  "prod-28",
+  "prod-76",
+  "prod-98",
+  "prod-118",
+  "prod-121",
+  "prod-122",
+  "prod-160",
+  "prod-161",
+  "prod-189",
+  "prod-191",
+  "prod-192",
+  "prod-240",
+  "prod-300",
+  "prod-302",
+  "prod-303",
+];
+
+const PACKAGE_COMPONENT_IDS = new Set<string>([
+  ...(packagesData as Array<{ productIds?: string[] }>).flatMap((p) => p.productIds ?? []),
+  ...DEMO_PACKAGE_COMPONENT_IDS,
+]);
 
 export interface DemoProductInventory {
   productId: string;
@@ -22,25 +57,40 @@ function buildSeedInventory(): Record<string, DemoProductInventory> {
   products.forEach((p, idx) => {
     const num = String(idx + 1).padStart(3, "0");
     // Deterministic simulated stock for demo (never modifies products.json)
-    const demoStock = p.inStock ? 15 + ((idx * 7) % 25) : 0;
+    // Ensure all active package components start with healthy stock > 0
+    const isPackageComponent = PACKAGE_COMPONENT_IDS.has(p.id);
+    const demoStock = p.inStock || isPackageComponent ? 15 + ((idx * 7) % 25) : 0;
     seed[p.id] = {
       productId: p.id,
       sku: `SH-PROD-${num}`,
       stock: demoStock,
     };
   });
+  // Ensure any package component referenced in packages.json (even non-standalone guides/inserts) has stock
+  for (const id of PACKAGE_COMPONENT_IDS) {
+    if (!seed[id]) {
+      seed[id] = {
+        productId: id,
+        sku: `SH-${id.toUpperCase()}`,
+        stock: 25,
+      };
+    }
+  }
   return seed;
 }
 
 interface InventoryState {
   /** Simulated demo inventory keyed by productId. */
   byProductId: Record<string, DemoProductInventory>;
+  /** Product IDs whose stock was explicitly modified in admin. */
+  manuallyEditedIds?: string[];
   getStock: (productId: string) => number;
   getSku: (productId: string) => string;
   setProductStock: (productId: string, stock: number) => void;
   getMaxPackageStock: (items: PackageComponentRef[]) => number;
   deductComponentStock: (items: PackageComponentRef[], packageQty: number) => boolean;
   restoreComponentStock: (items: PackageComponentRef[], packageQty: number) => void;
+  repairPackageStock: () => void;
   resetDemoInventory: () => void;
 }
 
@@ -48,12 +98,14 @@ export const useInventoryStore = create<InventoryState>()(
   persist(
     (set, get) => ({
       byProductId: buildSeedInventory(),
+      manuallyEditedIds: [],
 
       getStock: (productId) => {
         const entry = get().byProductId[productId];
         if (entry) return entry.stock;
         const p = (productsData as ProductSummary[]).find((x) => x.id === productId);
-        return p?.inStock ? 20 : 0;
+        if (!p) return 25;
+        return p.inStock || PACKAGE_COMPONENT_IDS.has(productId) ? 20 : 0;
       },
 
       getSku: (productId) => {
@@ -73,6 +125,9 @@ export const useInventoryStore = create<InventoryState>()(
               stock: safeStock,
             },
           },
+          manuallyEditedIds: Array.from(
+            new Set([...(state.manuallyEditedIds ?? []), productId])
+          ),
         }));
       },
 
@@ -125,8 +180,38 @@ export const useInventoryStore = create<InventoryState>()(
         });
       },
 
-      resetDemoInventory: () => set({ byProductId: buildSeedInventory() }),
+      repairPackageStock: () => {
+        const state = get();
+        const manual = new Set(state.manuallyEditedIds ?? []);
+        let changed = false;
+        const next = { ...state.byProductId };
+
+        for (const id of PACKAGE_COMPONENT_IDS) {
+          if (manual.has(id)) continue;
+          const existing = next[id];
+          if (!existing || existing.stock <= 0) {
+            next[id] = {
+              productId: id,
+              sku: existing?.sku ?? `SH-${id.toUpperCase()}`,
+              stock: 25,
+            };
+            changed = true;
+          }
+        }
+
+        if (changed) {
+          set({ byProductId: next });
+        }
+      },
+
+      resetDemoInventory: () =>
+        set({ byProductId: buildSeedInventory(), manuallyEditedIds: [] }),
     }),
-    { name: "sh-demo-inventory" }
+    {
+      name: "sh-demo-inventory",
+      onRehydrateStorage: () => (state) => {
+        state?.repairPackageStock();
+      },
+    }
   )
 );

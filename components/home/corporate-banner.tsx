@@ -5,9 +5,9 @@ import { Button } from "@/components/ui/button";
 
 export function CorporateBanner() {
   return (
-    <section className="py-6">
+    <section className="py-4 sm:py-5">
       <Container>
-        <div className="flex flex-col items-start justify-between gap-6 rounded-card border border-brand-border bg-brand-ivory px-6 py-8 shadow-soft sm:px-10 lg:flex-row lg:items-center">
+        <div className="flex flex-col items-start justify-between gap-4 rounded-card border border-brand-border bg-brand-ivory px-5 py-5 shadow-soft sm:px-7 lg:flex-row lg:items-center">
           <div className="flex items-start gap-4">
             <div className="hidden h-12 w-12 shrink-0 items-center justify-center rounded-full bg-brand-green text-brand-cream sm:flex">
               <Building2 className="h-5 w-5" aria-hidden />

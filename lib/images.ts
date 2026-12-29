@@ -206,10 +206,17 @@ function isPlaceholderUrl(url?: string): boolean {
   return !url || url.includes("/placeholders/");
 }
 
+const HERO_SRC_OVERRIDES: Partial<Record<PageHeroKey, string>> = {
+  corporate: "/images/hero/kit-builder.webp",
+  subscriptions: "/images/hero/wellness.webp",
+  learn: "/images/hero/consultation.webp",
+  "feng-shui": "/images/hero/vastu.webp",
+};
+
 export function pageHero(key: PageHeroKey): ImageAsset {
   const meta = HERO_META[key] ?? HERO_META.home;
   return {
-    src: `/images/hero/${key}.webp`,
+    src: HERO_SRC_OVERRIDES[key] ?? `/images/hero/${key}.webp`,
     alt: meta.alt,
     width: meta.width,
     height: meta.height,
@@ -329,8 +336,12 @@ export function productImage(
   if (index === 0 && product.slug) {
     const catAlt = product.categorySlug ? CATEGORY_ALTS[product.categorySlug] : undefined;
     const explicitAlt = product.images?.[0]?.alt;
+    const resolvedSrc =
+      product.slug === "brass-wealth-bowl"
+        ? "/images/products/brass-wealth-bowl-raw.jpg"
+        : `/images/products/${product.slug}.webp`;
     return {
-      src: `/images/products/${product.slug}.webp`,
+      src: resolvedSrc,
       alt:
         explicitAlt ||
         (catAlt ? `${product.name} — ${catAlt.toLowerCase()}` : `${product.name} — artisan Vastu & spiritual piece`),

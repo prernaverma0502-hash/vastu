@@ -8,8 +8,13 @@ import type {
   CompassDirection,
   GoalInfo,
   PackageSummary,
+  ProductBenefit,
   ProductDetail,
+  ProductFaq,
+  ProductHowToStep,
   ProductSummary,
+  ProductTrustBadge,
+  ProductVariant,
 } from "@/lib/types/catalog";
 import type { Tradition } from "@/lib/types/tradition";
 
@@ -210,18 +215,245 @@ export async function getProductsByIds(ids: string[]): Promise<ProductSummary[]>
   return all.filter((p) => idSet.has(p.id));
 }
 
+const GOAL_BENEFIT_MAP: Record<string, ProductBenefit> = {
+  "home-harmony": {
+    title: "Promotes Calm Home Harmony",
+    description:
+      "Traditionally chosen to bring a sense of visual order, warmth, and serene energy to shared living spaces.",
+  },
+  wealth: {
+    title: "Supports Abundance & Prosperity Mindset",
+    description:
+      "Serves as an intentional daily reminder of steady financial discipline, gratitude, and growth.",
+  },
+  business: {
+    title: "Ideal for Shops, Desks & Workspaces",
+    description:
+      "Compact, dignified proportions suited for office desks, reception consoles, and commercial counters.",
+  },
+  career: {
+    title: "Encourages Career Stability & Momentum",
+    description:
+      "Helps anchor a tidy, focused work zone that supports clarity and consistent progress.",
+  },
+  peace: {
+    title: "Creates a Grounded, Peaceful Corner",
+    description:
+      "Pairs effortlessly with daily mindfulness, breathing breaks, and uncluttered interior styling.",
+  },
+  "student-focus": {
+    title: "Supports Study & Concentration",
+    description:
+      "Designed to sit neatly on study tables without visual clutter, encouraging calm concentration.",
+  },
+  love: {
+    title: "Nurtures Warmth & Family Togetherness",
+    description:
+      "A thoughtful centerpiece or gift that celebrates harmony, affection, and mindful living.",
+  },
+  "spiritual-growth": {
+    title: "Respectful Daily Reflection Anchor",
+    description:
+      "Crafted to honour its cultural tradition cleanly and respectfully in your personal prayer or quiet space.",
+  },
+};
+
+const SPACE_AUDIENCE_MAP: Record<string, string> = {
+  home: "Homeowners & families looking to uplift everyday living spaces",
+  "living-room": "Families wanting a serene, welcoming living room accent",
+  entrance: "Households seeking a mindful main-entrance or foyer focal point",
+  office: "Professionals & business owners organizing an office cabin or desk",
+  study: "Students & remote workers building a focused study corner",
+  bedroom: "Individuals creating a restful, clutter-free personal sanctuary",
+  "prayer-room": "Devotees curating a clean, respectful personal altar",
+  shop: "Retailers & entrepreneurs enhancing shop counters and workspaces",
+};
+
+function buildDefaultTrustBadges(base: ProductSummary): ProductTrustBadge[] {
+  const firstBadge: ProductTrustBadge =
+    base.tradition === "VASTU"
+      ? { label: "Vastu-Aligned", sublabel: "Traditional guidance" }
+      : base.tradition === "UNIVERSAL"
+        ? { label: "Tradition-Safe", sublabel: "Universally welcomed" }
+        : { label: "Culturally Authentic", sublabel: "Respectful craft" };
+
+  return [
+    firstBadge,
+    { label: `Authentic ${base.material}`, sublabel: "Quality inspected" },
+    { label: "7-Day Returns", sublabel: "Hassle-free exchange" },
+    { label: "COD & Secure Pay", sublabel: "Fast 24–48h dispatch" },
+  ];
+}
+
+function buildDefaultBenefits(base: ProductSummary): ProductBenefit[] {
+  const fromGoals = base.goals
+    .map((g) => GOAL_BENEFIT_MAP[g])
+    .filter((b): b is ProductBenefit => Boolean(b));
+
+  const defaults: ProductBenefit[] = [
+    ...fromGoals,
+    {
+      title: `Hand-Selected ${base.material} Craftsmanship`,
+      description: `Finished in durable ${base.material.toLowerCase()} for clean detailing and lasting presence across ${base.spaces
+        .map((s) => s.replace(/-/g, " "))
+        .join(", ")} settings.`,
+    },
+    {
+      title: "Ready to Place or Gift",
+      description:
+        "Arrives in protective, plastic-free packaging with a clear placement and care note for effortless setup.",
+    },
+  ];
+
+  return defaults.slice(0, 4);
+}
+
+function buildDefaultWhoShouldUse(base: ProductSummary): string[] {
+  const mapped = base.spaces
+    .map((s) => SPACE_AUDIENCE_MAP[s])
+    .filter((v): v is string => Boolean(v));
+
+  if (mapped.length < 3) {
+    mapped.push(
+      "Anyone looking for a thoughtful housewarming, festive, or milestone gift",
+      "People who prefer clean, non-structural harmony accents for modern interiors"
+    );
+  }
+  return Array.from(new Set(mapped)).slice(0, 4);
+}
+
+function buildDefaultHowToUseSteps(
+  base: ProductSummary,
+  direction: CompassDirection
+): ProductHowToStep[] {
+  const primarySpace = (base.spaces[0] ?? "home").replace(/-/g, " ");
+  const zoneLabel =
+    direction === "ANY"
+      ? `a clean, well-lit corner of your ${primarySpace}`
+      : `the ${direction} zone of your ${primarySpace} on a clean, elevated surface`;
+
+  return [
+    {
+      step: 1,
+      title: "Unbox & Wipe Gently",
+      description: `Remove your ${base.name} from its protective packaging and wipe lightly with a clean, soft dry cloth.`,
+    },
+    {
+      step: 2,
+      title: "Place in the Recommended Zone",
+      description: `Position it neatly in ${zoneLabel}, keeping the surrounding surface tidy and uncluttered.`,
+    },
+    {
+      step: 3,
+      title: "Set a Calm Intention",
+      description:
+        "Morning hours after a fresh start are traditionally preferred — take a quiet minute to set a positive intention for your space.",
+    },
+    {
+      step: 4,
+      title: "Keep Clean & Dust-Free",
+      description:
+        "Dust gently once a week and avoid harsh chemical cleaners so the natural finish stays bright.",
+    },
+  ];
+}
+
+function buildDefaultFaqs(
+  base: ProductSummary,
+  direction: CompassDirection
+): ProductFaq[] {
+  const directionText =
+    direction === "ANY"
+      ? "any clean, well-lit corner of your living room, study desk, or quiet space"
+      : `the ${direction} zone on a clean, elevated surface`;
+
+  return [
+    {
+      question: `Where is the best place to keep the ${base.name}?`,
+      answer: `It is traditionally placed in ${directionText}. Always keep the surrounding area clean and uncluttered.`,
+    },
+    {
+      question: "How should I clean and maintain this item?",
+      answer: `Wipe gently with a soft dry cotton cloth. Avoid abrasive scrubbers, harsh chemical sprays, or prolonged moisture to protect the ${base.material.toLowerCase()} finish.`,
+    },
+    {
+      question: "Is it suitable for gifting?",
+      answer:
+        "Yes — every item is quality-checked and packed in protective, presentation-ready packaging along with a placement & care guide.",
+    },
+    {
+      question: "What are the delivery timelines and return policy?",
+      answer:
+        "Orders dispatch within 24–48 business hours with free India shipping above ₹1,499 and COD support. Unused items can be returned or exchanged within 7 days of delivery.",
+    },
+  ];
+}
+
 export async function getProductBySlug(slug: string): Promise<ProductDetail | null> {
   const all = productsData as ProductSummary[];
   const base = all.find((p) => p.slug === slug);
   if (!base) return null;
 
-  const authored = base as ProductSummary & Partial<
-    Pick<ProductDetail, "description" | "meaning" | "placementDirection" | "placementGuide" | "careGuide">
-  >;
+  const authored = base as ProductSummary &
+    Partial<
+      Pick<
+        ProductDetail,
+        | "description"
+        | "meaning"
+        | "placementDirection"
+        | "placementGuide"
+        | "careGuide"
+        | "careInstructions"
+        | "dimensions"
+        | "weight"
+        | "variants"
+        | "benefits"
+        | "whoShouldUse"
+        | "howToUseSteps"
+        | "specifications"
+        | "authenticityNote"
+        | "faqs"
+        | "trustBadges"
+      >
+    >;
   const direction = authored.placementDirection ?? inferDirection(base);
   const largePrice = Math.round(base.pricePaise * 1.35);
+  const defaultDimensions = authored.dimensions || "Approx. 10 cm × 10 cm × 12 cm";
+  const defaultWeight = authored.weight || "Approx. 420 g";
+  const defaultCareGuide =
+    authored.careGuide ||
+    "Dust gently with a soft dry cotton cloth. Avoid harsh chemical cleaners, abrasive sponges, or prolonged moisture.";
 
-  const generated = {
+  const defaultVariants: ProductVariant[] = [
+    {
+      id: `${base.id}-std`,
+      name: "Standard",
+      pricePaise: base.pricePaise,
+      compareAtPaise: base.compareAtPaise,
+      inStock: base.inStock,
+    },
+    {
+      id: `${base.id}-lg`,
+      name: "Large",
+      pricePaise: largePrice,
+      compareAtPaise: base.compareAtPaise
+        ? Math.round(base.compareAtPaise * 1.35)
+        : undefined,
+      inStock: base.inStock,
+    },
+  ];
+
+  const defaultSpecs: Record<string, string> = {
+    Material: base.material,
+    Dimensions: defaultDimensions,
+    Weight: defaultWeight,
+    "Recommended Zone":
+      direction === "ANY" ? "Flexible / Any Clean Space" : `${direction} Zone`,
+    Category: base.category,
+    Origin: "Handcrafted & Quality-Checked in India",
+  };
+
+  const generated: ProductDetail = {
     ...base,
     description: `${base.shortDesc} Thoughtfully crafted from ${base.material.toLowerCase()} with an emphasis on calm proportions and everyday durability. Suitable for ${base.spaces.join(", ").replace(/-/g, " ")}.`,
     meaning:
@@ -232,38 +464,63 @@ export async function getProductBySlug(slug: string): Promise<ProductDetail | nu
     placementGuide:
       direction === "ANY"
         ? "Place in a clean, well-lit corner of your living room, study desk, or personal quiet space."
-        : `Traditionally placed in the ${direction} zone of your ${base.spaces[0] ?? "home"} on a clean, elevated surface.`,
-    careGuide:
-      "Dust gently with a soft dry cotton cloth. Avoid harsh chemical cleaners, abrasive sponges, or prolonged moisture.",
-    dimensions: "Approx. 10 cm × 10 cm × 12 cm",
-    weight: "Approx. 420 g",
-    variants: [
-      {
-        id: `${base.id}-std`,
-        name: "Standard",
-        pricePaise: base.pricePaise,
-        compareAtPaise: base.compareAtPaise,
-        inStock: base.inStock,
-      },
-      {
-        id: `${base.id}-lg`,
-        name: "Large",
-        pricePaise: largePrice,
-        compareAtPaise: base.compareAtPaise
-          ? Math.round(base.compareAtPaise * 1.35)
-          : undefined,
-        inStock: base.inStock,
-      },
+        : `Traditionally placed in the ${direction} zone of your ${(base.spaces[0] ?? "home").replace(/-/g, " ")} on a clean, elevated surface.`,
+    careGuide: defaultCareGuide,
+    careInstructions: [
+      "Dust gently once a week with a soft, dry cotton or microfiber cloth.",
+      "Avoid harsh chemical cleaners, abrasive sponges, or prolonged moisture.",
+      "Keep on a clean, stable, and uncluttered surface away from direct dampness.",
     ],
+    dimensions: defaultDimensions,
+    weight: defaultWeight,
+    variants: defaultVariants,
+    benefits: buildDefaultBenefits(base),
+    whoShouldUse: buildDefaultWhoShouldUse(base),
+    howToUseSteps: buildDefaultHowToUseSteps(base, direction),
+    specifications: defaultSpecs,
+    authenticityNote: `Every ${base.name} is individually inspected for ${base.material.toLowerCase()} quality, clean artisan finishing, and secure plastic-free packaging before dispatch.`,
+    faqs: buildDefaultFaqs(base, direction),
+    trustBadges: buildDefaultTrustBadges(base),
   };
 
-  // Prefer texts written in data/products.json (generated or edited by the business team).
+  // Prefer texts and structured arrays written in data/products.json.
   return {
     ...generated,
     description: authored.description || generated.description,
     meaning: authored.meaning || generated.meaning,
     placementGuide: authored.placementGuide || generated.placementGuide,
     careGuide: authored.careGuide || generated.careGuide,
+    careInstructions:
+      authored.careInstructions && authored.careInstructions.length > 0
+        ? authored.careInstructions
+        : generated.careInstructions,
+    variants:
+      authored.variants && authored.variants.length > 0
+        ? authored.variants
+        : generated.variants,
+    benefits:
+      authored.benefits && authored.benefits.length > 0
+        ? authored.benefits
+        : generated.benefits,
+    whoShouldUse:
+      authored.whoShouldUse && authored.whoShouldUse.length > 0
+        ? authored.whoShouldUse
+        : generated.whoShouldUse,
+    howToUseSteps:
+      authored.howToUseSteps && authored.howToUseSteps.length > 0
+        ? authored.howToUseSteps
+        : generated.howToUseSteps,
+    specifications:
+      authored.specifications && Object.keys(authored.specifications).length > 0
+        ? authored.specifications
+        : generated.specifications,
+    authenticityNote: authored.authenticityNote || generated.authenticityNote,
+    faqs:
+      authored.faqs && authored.faqs.length > 0 ? authored.faqs : generated.faqs,
+    trustBadges:
+      authored.trustBadges && authored.trustBadges.length > 0
+        ? authored.trustBadges
+        : generated.trustBadges,
   };
 }
 

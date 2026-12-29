@@ -3,7 +3,7 @@
 import * as React from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Check, Heart, Package, ShoppingCart, Star } from "lucide-react";
+import { Check, Gift, Heart, ShoppingCart, Star } from "lucide-react";
 import { toast } from "sonner";
 import productsData from "@/data/products.json";
 import { cn } from "@/lib/utils/cn";
@@ -15,10 +15,39 @@ import { useWishlistStore } from "@/lib/stores/wishlist-store";
 import { useInventoryStore } from "@/lib/stores/inventory-store";
 import type { ManagedPackage } from "@/lib/stores/packages-store";
 import { getPackageRating } from "@/components/package/packages-grid-card";
+import { LotusDivider, PackageOrnateFrame } from "@/components/package/package-ornate-frame";
 
 const PRODUCT_NAME_BY_ID = new Map(
   (productsData as ProductSummary[]).map((p) => [p.id, p.name])
 );
+
+const PRODUCT_IMAGE_BY_ID = new Map(
+  (productsData as ProductSummary[])
+    .filter((p) => p.images?.[0]?.url && !p.images[0].url.includes("/placeholders/"))
+    .map((p) => [p.id, p.images[0]!.url])
+);
+
+const PACKAGE_BG_BY_SLUG: Record<string, string> = {
+  "retail-shop-vastu-package": "/images/spaces/office.webp",
+  "money-attraction-symbolism-package": "/images/collections/wealth-prosperity.webp",
+  "jain-navkar-mantra-package": "/images/traditions/jain.webp",
+  "eid-celebration-package": "/images/traditions/islamic.webp",
+  "tibetan-spiritual-package": "/images/traditions/buddhist.webp",
+  "christian-prayer-package": "/images/traditions/christian.webp",
+  "positive-thinking-package": "/images/hero/wellness.webp",
+  "birthday-blessing-package": "/images/hero/kit-builder.webp",
+  "wealth-and-prosperity-kit": "/images/products/brass-wealth-bowl-raw.jpg",
+  "office-energy-kit": "/images/products/brass-vastu-tortoise.webp",
+  "protection-and-positivity-kit": "/images/products/amethyst-cluster-geode.webp",
+  "peace-and-meditation-kit": "/images/products/bodhi-seed-mala.webp",
+  "spiritual-starter-kit": "/images/products/shri-yantra.webp",
+  "health-and-wellness-kit": "/images/products/meditation-mat.webp",
+  "relationship-harmony-kit": "/images/products/brass-tree-of-life-art.webp",
+  "premium-vastu-combo": "/images/products/copper-vastu-pyramid.webp",
+  "complete-spiritual-gift-box": "/images/hero/vastu.webp",
+  "rose-quartz-love-harmony-set": "/images/products/rose-quartz-sphere.webp",
+  "study-focus-desk-package": "/images/products/crystal-ball.webp",
+};
 
 const GOAL_SLIP_BACKGROUNDS: Record<string, string> = {
   "home-harmony": "/images/packages/slips/home-harmony.jpg",
@@ -30,6 +59,34 @@ const GOAL_SLIP_BACKGROUNDS: Record<string, string> = {
   career: "/images/packages/slips/career.jpg",
   "spiritual-growth": "/images/packages/slips/spiritual-growth.jpg",
 };
+
+const FALLBACK_PACKAGE_BG = "/images/packages/curated-gift-packages.webp";
+
+function resolvePackageBackgroundUrl(pkg: PackageSummary, activeGoal?: string): string {
+  const mappedBySlug = PACKAGE_BG_BY_SLUG[pkg.slug];
+  if (mappedBySlug) return mappedBySlug;
+
+  const ownUrl = pkg.image?.url;
+  if (ownUrl && !ownUrl.includes("/placeholders/") && !ownUrl.includes("/posters/")) {
+    return ownUrl;
+  }
+
+  // Fallback to the hero product photo included inside this package
+  const managed = pkg as Partial<ManagedPackage> & { productIds?: string[] };
+  const firstProductId = managed.items?.[0]?.productId ?? managed.productIds?.[0];
+  const heroProductImg = firstProductId ? PRODUCT_IMAGE_BY_ID.get(firstProductId) : undefined;
+  if (heroProductImg) return heroProductImg;
+
+  if (pkg.collectionSlug) {
+    return `/images/collections/${pkg.collectionSlug}.webp`;
+  }
+
+  const resolvedGoal =
+    activeGoal && activeGoal !== "all"
+      ? activeGoal
+      : pkg.goals[0] ?? "home-harmony";
+  return GOAL_SLIP_BACKGROUNDS[resolvedGoal] ?? FALLBACK_PACKAGE_BG;
+}
 
 function getSlipBadge(
   pkg: PackageSummary,
@@ -60,7 +117,7 @@ interface PackagesSlipCardProps {
  * Dynamically switches the vertical arch template background based on active/primary Goal
  * and renders package details inside the warm cream arch center.
  */
-export function PackagesSlipCard({
+export const PackagesSlipCard = React.memo(function PackagesSlipCard({
   pkg,
   activeGoal,
   className,
@@ -68,7 +125,7 @@ export function PackagesSlipCard({
   const router = useRouter();
   const storeCurrency = useCurrencyStore((s) => s.currency);
   const addItem = useCartStore((s) => s.addItem);
-  const wishlistIds = useWishlistStore((s) => s.productIds);
+  const isWishlistedStore = useWishlistStore((s) => s.productIds.includes(pkg.id));
   const toggleWishlist = useWishlistStore((s) => s.toggle);
   const getMaxPackageStock = useInventoryStore((s) => s.getMaxPackageStock);
   const byProductId = useInventoryStore((s) => s.byProductId);
@@ -79,15 +136,17 @@ export function PackagesSlipCard({
   }, []);
 
   const activeCurrency: CurrencyCode = mounted ? storeCurrency : "INR";
-  const isWishlisted = mounted && wishlistIds.includes(pkg.id);
+  const isWishlisted = mounted && isWishlistedStore;
 
-  // Resolve Goal-matched slip background image
-  const resolvedGoal =
-    activeGoal && activeGoal !== "all"
-      ? activeGoal
-      : pkg.goals[0] ?? "home-harmony";
-  const slipBgUrl =
-    GOAL_SLIP_BACKGROUNDS[resolvedGoal] ?? GOAL_SLIP_BACKGROUNDS["home-harmony"]!;
+  // Resolve single package-specific full-bleed background image
+  const resolvedBgUrl = React.useMemo(
+    () => resolvePackageBackgroundUrl(pkg, activeGoal),
+    [pkg, activeGoal]
+  );
+  const [bgSrc, setBgSrc] = React.useState(resolvedBgUrl);
+  React.useEffect(() => {
+    setBgSrc(resolvedBgUrl);
+  }, [resolvedBgUrl]);
 
   const managed = pkg as Partial<ManagedPackage>;
   const availableStock = React.useMemo(() => {
@@ -159,161 +218,213 @@ export function PackagesSlipCard({
   return (
     <article
       className={cn(
-        "group relative flex h-full min-h-[590px] flex-col justify-between overflow-hidden rounded-2xl border border-brand-gold/60 bg-[#440515] shadow-soft transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-gold hover:shadow-soft-lg",
+        "group relative flex h-full min-w-0 cursor-pointer flex-col overflow-hidden rounded-2xl border border-[#C9A04A]/65 bg-[#FFF9ED] shadow-[0_6px_20px_-6px_rgba(201,160,74,0.28),0_2px_8px_-2px_rgba(104,27,43,0.12)] transition-[transform,border-color,box-shadow] duration-300 ease-luxury hover:-translate-y-1 hover:border-[#C9A04A] hover:ring-2 hover:ring-[#C9A04A]/55 hover:shadow-[0_14px_30px_-6px_rgba(201,160,74,0.42),0_4px_12px_-2px_rgba(104,27,43,0.18)] active:scale-[0.99]",
         className
       )}
     >
-      {/* Goal-Specific Vertical Arch Template Background */}
-      <img
-        src={slipBgUrl}
-        alt={`${pkg.name} ${resolvedGoal} decorative frame`}
-        loading="lazy"
-        decoding="async"
-        className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-[1.02]"
-      />
+      {/* Entire Package Card Wrapped Inside Royal Ornamental Border Frame */}
+      <PackageOrnateFrame tradition={pkg.tradition}>
+        {/* Top Unobstructed Single Package / Product Image */}
+        <div className="relative aspect-[16/10] w-full shrink-0 overflow-hidden bg-brand-ivory">
+          <Link href={`/packages/${pkg.slug}`} className="block h-full w-full">
+            <img
+              src={bgSrc}
+              alt={`${pkg.name} curated harmony package`}
+              loading="lazy"
+              decoding="async"
+              onError={() => {
+                if (bgSrc !== FALLBACK_PACKAGE_BG) {
+                  setBgSrc(FALLBACK_PACKAGE_BG);
+                }
+              }}
+              className="h-full w-full object-cover object-center transition-transform duration-700 ease-luxury group-hover:scale-105"
+            />
+          </Link>
 
-      {/* Top Overlay Bar: Badge + Wishlist */}
-      <div className="relative z-10 flex items-center justify-between gap-2 px-3 pt-3">
-        {badge ? (
-          <span
+          {/* Subtle Top Edge Scrim for Badge Clarity */}
+          <div
+            aria-hidden
+            className="pointer-events-none absolute inset-x-0 top-0 h-14 bg-gradient-to-b from-black/35 to-transparent"
+          />
+
+          {/* Luxury Diagonal Antique-Gold Shimmer Sweep on Hover */}
+          <div
+            aria-hidden
+            className="pointer-events-none absolute inset-0 overflow-hidden"
+          >
+            <span className="absolute -inset-y-6 -left-1/2 w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-[#F8D666]/25 to-transparent opacity-0 transition-[transform,opacity] duration-700 ease-luxury group-hover:translate-x-[340%] group-hover:opacity-100" />
+          </div>
+
+          {/* Top-Left Badge */}
+          {badge && (
+            <span
+              className={cn(
+                "pointer-events-none absolute left-2.5 top-2.5 z-10 rounded-full px-2.5 py-0.5 text-[10.5px] font-bold tracking-wide shadow-sm ring-1 ring-black/10 transition-transform duration-300 ease-luxury group-hover:scale-[1.04]",
+                badge.className
+              )}
+            >
+              {badge.label}
+            </span>
+          )}
+
+          {/* Top-Right Wishlist Button */}
+          <button
+            type="button"
+            onClick={handleToggleWishlist}
+            aria-label={isWishlisted ? `Remove ${pkg.name} from wishlist` : `Save ${pkg.name} to wishlist`}
+            aria-pressed={isWishlisted}
             className={cn(
-              "rounded-md px-2.5 py-0.5 text-[11px] font-bold tracking-wide shadow-sm",
-              badge.className
+              "absolute right-2.5 top-2.5 z-10 flex h-8 w-8 items-center justify-center rounded-full border bg-[#FFFBF4]/95 shadow-sm transition-[transform,color,border-color] duration-200 hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-gold",
+              isWishlisted
+                ? "border-brand-green text-brand-green"
+                : "border-brand-gold/50 text-brand-muted hover:border-brand-gold hover:text-brand-green"
             )}
           >
-            {badge.label}
-          </span>
-        ) : (
-          <span />
-        )}
-
-        <button
-          type="button"
-          onClick={handleToggleWishlist}
-          aria-label={isWishlisted ? `Remove ${pkg.name} from wishlist` : `Save ${pkg.name} to wishlist`}
-          aria-pressed={isWishlisted}
-          className={cn(
-            "flex h-8 w-8 items-center justify-center rounded-full border bg-white/95 shadow-sm transition-all hover:scale-105",
-            isWishlisted
-              ? "border-brand-green text-brand-green"
-              : "border-brand-gold/50 text-brand-muted hover:text-brand-green"
-          )}
-        >
-          <Heart className={cn("h-4 w-4", isWishlisted && "fill-brand-green")} />
-        </button>
-      </div>
-
-      {/* Dynamic Content inside the Blank Warm Cream Arch Center */}
-      <div className="relative z-10 mx-4 mb-24 mt-8 flex flex-1 flex-col justify-between px-2.5 py-1.5 text-brand-text">
-        <div className="space-y-2 text-center">
-          <div className="rounded-xl border border-brand-gold/30 bg-[#FFF8EE]/90 px-2.5 py-2 backdrop-blur-[2px]">
-            <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-brand-green">
-              {pkg.collection}
-            </p>
-
-            <Link href={`/packages/${pkg.slug}`} className="mt-0.5 block">
-              <h3 className="line-clamp-2 font-serif text-[17px] font-bold leading-snug text-brand-green-dark transition-colors group-hover:text-brand-green sm:text-lg">
-                {pkg.name}
-              </h3>
-            </Link>
-          </div>
-
-          {/* Included Products List */}
-          <div className="mt-2 rounded-xl border border-brand-gold/40 bg-[#FFF8EE]/90 p-2.5 text-left backdrop-blur-[2px]">
-            <div className="mb-1.5 flex items-center justify-between text-[11px] font-semibold text-brand-green-dark">
-              <span className="inline-flex items-center gap-1">
-                <Package className="h-3.5 w-3.5 text-brand-gold-dark" />
-                {pkg.itemCount} Items Included
-              </span>
-              <span className={inStock ? "text-[#1E6B3A]" : "text-destructive"}>
-                {inStock ? "In Stock" : "Out of Stock"}
-              </span>
-            </div>
-
-            {visibleItems.length > 0 ? (
-              <ul className="space-y-1">
-                {visibleItems.map((line) => (
-                  <li
-                    key={line.id}
-                    className="flex items-center justify-between gap-2 text-[11px] text-brand-text"
-                  >
-                    <span className="flex min-w-0 items-center gap-1">
-                      <Check className="h-3 w-3 shrink-0 text-brand-green" />
-                      <span className="truncate">{line.name}</span>
-                    </span>
-                    <span className="shrink-0 font-semibold text-brand-muted">
-                      ×{line.qty}
-                    </span>
-                  </li>
-                ))}
-                {extraCount > 0 && (
-                  <li className="pl-4 text-[10px] font-semibold text-brand-green">
-                    +{extraCount} more item{extraCount > 1 ? "s" : ""}
-                  </li>
-                )}
-              </ul>
-            ) : (
-              <p className="line-clamp-3 text-[11px] text-brand-muted">{pkg.shortDesc}</p>
-            )}
-          </div>
+            <Heart className={cn("h-4 w-4", isWishlisted && "fill-brand-green")} />
+          </button>
         </div>
 
-        {/* Bottom Pricing, Rating & Actions inside Cream Arch */}
-        <div className="mt-3 space-y-2.5 rounded-xl bg-[#FFF8EE]/90 p-2.5 backdrop-blur-[2px]">
-          <div className="flex items-center justify-between gap-2">
-            <div className="flex items-center gap-1">
-              <Star className="h-3.5 w-3.5 fill-brand-gold text-brand-gold" />
-              <span className="text-xs font-semibold text-brand-text">{rating.toFixed(1)}</span>
-              <span className="text-[11px] text-brand-muted">({reviewCount})</span>
-            </div>
-            <Link
-              href={`/packages/${pkg.slug}`}
-              className="text-[11px] font-semibold text-brand-green hover:underline"
-            >
-              Details →
-            </Link>
-          </div>
+        {/* Unified Warm Ivory Content Body */}
+        <div className="relative z-10 flex flex-1 flex-col justify-between gap-1.5 border-t border-[#EAD7A5] bg-[#FFF9ED] px-2.5 pb-2.5 pt-1.5 text-[#240B12]">
+          <div className="space-y-1.5">
+            {/* Collection Eyebrow + Title + Lotus Divider */}
+            <div className="text-center">
+              <p className="truncate text-[10px] font-bold uppercase leading-tight tracking-[0.16em] text-[#8F6518]">
+                {pkg.collection}
+              </p>
 
-          <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
-            <span className="font-sans text-xl font-bold tabular-nums text-brand-green-dark">
-              {formatMoney(pkg.pricePaise, activeCurrency)}
-            </span>
-            {hasDiscount && (
-              <>
-                <span className="text-xs tabular-nums text-brand-muted line-through">
-                  {formatMoney(pkg.compareAtPaise, activeCurrency)}
+              <Link href={`/packages/${pkg.slug}`} className="block">
+                <h3 className="line-clamp-1 font-serif text-[17px] font-bold leading-tight tracking-[-0.01em] text-[#240B12] transition-colors group-hover:text-[#681B2B]">
+                  {pkg.name}
+                </h3>
+              </Link>
+
+              <LotusDivider className="mx-auto mt-0.5 max-w-[140px]" />
+            </div>
+
+            {/* Compact Included Items Section */}
+            <div className="rounded-xl border border-[#D9BE80] bg-white px-2.5 py-1.5 text-left shadow-[0_1px_2px_rgba(104,27,43,0.04)]">
+              <div className="mb-1 flex items-center justify-between gap-1.5 border-b border-[#EAD7A5]/80 pb-1">
+                <span className="inline-flex min-w-0 items-center gap-1 text-[11.5px] font-bold text-[#240B12]">
+                  <Gift className="h-3.5 w-3.5 shrink-0 text-[#9B6F1B]" />
+                  <span className="truncate">{pkg.itemCount} Items Included</span>
                 </span>
-                {discountPercent > 0 && (
-                  <span className="rounded bg-brand-gold/35 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-brand-text">
-                    {discountPercent}% OFF
-                  </span>
-                )}
-              </>
-            )}
+                <span
+                  className={cn(
+                    "inline-flex shrink-0 items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-bold leading-none",
+                    inStock
+                      ? "border-[#A7D9BA] bg-[#E6F6EC] text-[#11532B]"
+                      : "border-[#EEBABA] bg-[#FCE8E8] text-[#8E1C1C]"
+                  )}
+                >
+                  <span
+                    aria-hidden
+                    className={cn(
+                      "h-1.5 w-1.5 rounded-full",
+                      inStock ? "bg-[#16733B]" : "bg-[#C43434]"
+                    )}
+                  />
+                  {inStock ? "In Stock" : "Out of Stock"}
+                </span>
+              </div>
+
+              {visibleItems.length > 0 ? (
+                <ul className="space-y-0.5">
+                  {visibleItems.map((line) => (
+                    <li
+                      key={line.id}
+                      className="flex items-center justify-between gap-1.5 text-[11.5px] leading-snug text-[#1F1215]"
+                    >
+                      <span className="flex min-w-0 items-center gap-1.5">
+                        <Check className="h-3 w-3 shrink-0 stroke-[2.4] text-[#681B2B]" />
+                        <span className="truncate font-medium">{line.name}</span>
+                      </span>
+                      <span className="shrink-0 text-[11px] font-bold tabular-nums text-[#4A252E]">
+                        ×{line.qty}
+                      </span>
+                    </li>
+                  ))}
+                  {extraCount > 0 && (
+                    <li className="pl-4 pt-0.5 text-[11px] font-bold leading-none text-[#681B2B]">
+                      +{extraCount} More Item{extraCount > 1 ? "s" : ""}
+                    </li>
+                  )}
+                </ul>
+              ) : (
+                <p className="line-clamp-2 text-[11.5px] leading-snug text-[#3D2229]">
+                  {pkg.shortDesc}
+                </p>
+              )}
+            </div>
           </div>
 
-          <div className="grid grid-cols-2 gap-1.5">
-            <button
-              type="button"
-              onClick={handleAddToCart}
-              disabled={!inStock}
-              className="inline-flex h-9 items-center justify-center gap-1 whitespace-nowrap rounded-lg border border-brand-green/40 bg-white px-1.5 text-[11px] font-semibold text-brand-text transition-colors hover:border-brand-green hover:bg-brand-ivory disabled:cursor-not-allowed disabled:opacity-50"
-            >
-              <ShoppingCart className="h-3 w-3 shrink-0 text-brand-green" />
-              <span>Add to Cart</span>
-            </button>
-            <button
-              type="button"
-              onClick={handleBuyNow}
-              disabled={!inStock}
-              className="inline-flex h-9 items-center justify-center whitespace-nowrap rounded-lg bg-brand-green px-1.5 text-[11px] font-semibold text-white shadow-sm transition-colors hover:bg-brand-green-dark disabled:cursor-not-allowed disabled:opacity-50"
-            >
-              Buy Now
-            </button>
+          {/* Bottom Rating, Pricing & Dual CTA Buttons */}
+          <div className="mt-auto space-y-1.5 border-t border-[#EAD7A5] pt-1.5">
+            <div className="flex items-center justify-between gap-2 leading-none">
+              <div className="flex items-center gap-1">
+                <Star className="h-3.5 w-3.5 fill-[#C9A04A] text-[#C9A04A] transition-transform duration-300 ease-luxury group-hover:scale-110" />
+                <span className="text-[12px] font-bold tabular-nums text-[#240B12]">
+                  {rating.toFixed(1)}
+                </span>
+                <span className="text-[11.5px] font-medium text-[#4A2F35]">({reviewCount})</span>
+              </div>
+              <Link
+                href={`/packages/${pkg.slug}`}
+                className="group/details inline-flex items-center gap-0.5 text-[11.5px] font-bold text-[#681B2B] transition-colors hover:underline"
+              >
+                <span>Details</span>
+                <span
+                  aria-hidden
+                  className="inline-block transition-transform duration-200 group-hover/details:translate-x-0.5"
+                >
+                  →
+                </span>
+              </Link>
+            </div>
+
+            {/* Highlighted Selling Price + Subtle MRP & Discount */}
+            <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+              <span className="font-sans text-[20px] font-extrabold leading-none tracking-tight tabular-nums text-[#5A0E20]">
+                {formatMoney(pkg.pricePaise, activeCurrency)}
+              </span>
+              {hasDiscount && (
+                <>
+                  <span className="text-[12px] font-medium tabular-nums text-[#5C4449] line-through">
+                    {formatMoney(pkg.compareAtPaise, activeCurrency)}
+                  </span>
+                  {discountPercent > 0 && (
+                    <span className="rounded bg-[#E8CE8C] px-1.5 py-0.5 text-[10.5px] font-bold uppercase leading-none tracking-wide text-[#4A0D1C]">
+                      {discountPercent}% OFF
+                    </span>
+                  )}
+                </>
+              )}
+            </div>
+
+            {/* Consistent Dual CTA Buttons */}
+            <div className="grid grid-cols-[repeat(auto-fit,minmax(90px,1fr))] gap-1.5 pt-0.5">
+              <button
+                type="button"
+                onClick={handleAddToCart}
+                disabled={!inStock}
+                className="inline-flex h-[32px] min-w-0 items-center justify-center gap-1 rounded-lg border border-[#C9A04A] bg-white px-2 text-[11.5px] font-bold text-[#681B2B] transition-[transform,background-color,border-color] duration-200 hover:-translate-y-[1px] hover:bg-[#EAD7A5]/35 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A04A] disabled:cursor-not-allowed disabled:opacity-45"
+              >
+                <ShoppingCart className="h-3.5 w-3.5 shrink-0 text-[#681B2B]" />
+                <span className="truncate">Add to Cart</span>
+              </button>
+              <button
+                type="button"
+                onClick={handleBuyNow}
+                disabled={!inStock}
+                className="inline-flex h-[32px] min-w-0 items-center justify-center rounded-lg border border-[#C9A04A]/60 bg-[#681B2B] px-2 text-[11.5px] font-bold text-white shadow-sm transition-[transform,background-color,box-shadow] duration-200 hover:-translate-y-[1px] hover:bg-[#521220] hover:shadow-soft active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C9A04A] disabled:cursor-not-allowed disabled:opacity-45"
+              >
+                <span className="truncate">Buy Now</span>
+              </button>
+            </div>
           </div>
         </div>
-      </div>
+      </PackageOrnateFrame>
     </article>
   );
-}
+});
 
